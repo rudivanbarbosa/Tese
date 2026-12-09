@@ -1,0 +1,40 @@
+Version identifier: 20.1.0.0 | 2020-11-10 | 9bedb6d68
+CPXPARAM_LPMethod                                2
+CPXPARAM_QPMethod                                2
+CPXPARAM_Threads                                 1
+CPXPARAM_MIP_Strategy_StartAlgorithm             2
+CPXPARAM_TimeLimit                               7200
+Tried aggregator 1 time.
+LP Presolve eliminated 165686 rows and 156417 columns.
+Aggregator did 3407 substitutions.
+Reduced LP has 32116 rows, 43421 columns, and 175230 nonzeros.
+Presolve time = 0.27 sec. (164.78 ticks)
+Initializing dual steep norms . . .
+
+Iteration log . . .
+Iteration:     1   Dual objective     =       4469109.360000
+Perturbation started.
+Iteration:   202   Dual objective     =       1175892.000000
+Iteration:   675   Dual objective     =       1175891.999951
+Iteration:  1209   Dual objective     =       1175891.999823
+Iteration:  1682   Dual objective     =       1175891.999315
+Iteration:  2183   Dual objective     =       1075916.999927
+Iteration:  2682   Dual objective     =       1075916.999899
+Iteration:  3072   Dual objective     =       1075916.999898
+Iteration:  3437   Dual objective     =       1075916.999897
+Iteration:  3745   Dual objective     =       1075916.999897
+Iteration:  4051   Dual objective     =       1075916.999896
+Iteration:  4357   Dual objective     =       1075916.999896
+Iteration:  4636   Dual objective     =       1075916.999895
+Iteration:  4902   Dual objective     =       1075916.999895
+Iteration:  5188   Dual objective     =       1075916.999893
+Iteration:  5431   Dual objective     =       1075916.999893
+Iteration:  5663   Dual objective     =       1075916.999893
+Iteration:  5876   Dual objective     =       1075916.999893
+Iteration:  6071   Dual objective     =       1075916.999893
+Iteration:  6295   Dual objective     =       1075916.999893
+Iteration:  6492   Dual objective     =       1075916.999893
+Iteration:  6695   Dual objective     =       1075916.999893
+Iteration:  6876   Dual objective     =       1075916.999893
+Removing perturbation.
+RELAXACAO_LINEAR 1075917.000000

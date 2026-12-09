@@ -1,0 +1,180 @@
+Version identifier: 20.1.0.0 | 2020-11-10 | 9bedb6d68
+CPXPARAM_Threads                                 1
+CPXPARAM_TimeLimit                               3600
+Tried aggregator 3 times.
+Aggregator has done 8921 substitutions...
+MIP Presolve eliminated 3133253 rows and 1052189 columns.
+MIP Presolve modified 50660 coefficients.
+Aggregator did 8921 substitutions.
+Reduced MIP has 1186366 rows, 791107 columns, and 4470072 nonzeros.
+Reduced MIP has 264908 binaries, 6219 generals, 0 SOSs, and 0 indicators.
+Presolve time = 13.52 sec. (10300.62 ticks)
+Found incumbent of value 487192.845917 after 20.72 sec. (15629.79 ticks)
+Probing fixed 0 vars, tightened 60 bounds.
+Probing time = 1.13 sec. (689.93 ticks)
+Tried aggregator 1 time.
+Detecting symmetries...
+MIP Presolve modified 89 coefficients.
+Reduced MIP has 1186366 rows, 791107 columns, and 4470072 nonzeros.
+Reduced MIP has 264908 binaries, 6219 generals, 0 SOSs, and 0 indicators.
+Presolve time = 5.85 sec. (3193.90 ticks)
+Probing fixed 0 vars, tightened 35 bounds.
+Probing time = 0.58 sec. (577.99 ticks)
+Clique table members: 141496.
+MIP emphasis: balance optimality and feasibility.
+MIP search method: dynamic search.
+Parallel mode: none, using 1 thread.
+Root relaxation solution time = 440.92 sec. (330141.18 ticks)
+
+        Nodes                                         Cuts/
+   Node  Left     Objective  IInf  Best Integer    Best Bound    ItCnt     Gap
+
+*     0+    0                       487192.8459  7614922.2127              --- 
+      0     0   979318.6821   574   487192.8459   979318.6821    81368  101.01%
+      0     0   967949.8526   614   487192.8459     Cuts: 622   226932   98.68%
+
+Clique cuts applied:  32
+Implied bound cuts applied:  237
+Flow cuts applied:  87
+Mixed integer rounding cuts applied:  379
+Zero-half cuts applied:  73
+Gomory fractional cuts applied:  74
+
+Root node processing (before b&c):
+  Real time             = 3600.59 sec. (3343199.84 ticks)
+Sequential b&c:
+  Real time             =    0.00 sec. (0.00 ticks)
+                          ------------
+Total (root+branch&cut) = 3600.59 sec. (3343199.84 ticks)
+Demanda total do estado:  989343
+Capacidade de atendimento = 1155618
+Demanda provavelmente atendida = 487192.845917
+Demanda maxima possivel de atender = 528598
+
+-------------------------------------------------------------
+Bagé tem 2.000000 mamografos alocados e atende as seguintes municipios: 
+Aceguá(347.000000/347.000000)
+Bagé(10356.000000/10356.000000)
+Hulha Negra(456.000000/456.000000)
+Taxa de utilizacao: 82.561409%
+Distancia total ate a sede: 74.108795
+Distancia media: 37.054398
+-------------------------------------------------------------
+Bento Gonçalves tem 8.000000 mamografos alocados e atende as seguintes municipios: 
+Bento Gonçalves(10677.000000/10677.000000)
+Caxias do Sul(41436.000000/41436.000000)
+Taxa de utilizacao: 96.391314%
+Distancia total ate a sede: 41.322498
+Distancia media: 41.322498
+-------------------------------------------------------------
+Cachoeira do Sul tem 2.000000 mamografos alocados e atende as seguintes municipios: 
+Cachoeira do Sul(7707.000000/7707.000000)
+Candelária(2673.000000/2673.000000)
+Cerro Branco(436.000000/436.000000)
+Novo Cabrais(373.000000/373.000000)
+Taxa de utilizacao: 82.783368%
+Distancia total ate a sede: 146.974701
+Distancia media: 48.991566
+-------------------------------------------------------------
+Erechim tem 2.000000 mamografos alocados e atende as seguintes municipios: 
+Erechim(9347.000000/9347.000000)
+Taxa de utilizacao: 69.155075%
+Distancia total ate a sede: 0.000000
+Distancia media: 0
+-------------------------------------------------------------
+Ijuí tem 3.000000 mamografos alocados e atende as seguintes municipios: 
+Ijuí(7496.000000/7496.000000)
+Santo Ângelo(6919.000000/6919.000000)
+Taxa de utilizacao: 71.100917%
+Distancia total ate a sede: 45.320999
+Distancia media: 45.320999
+-------------------------------------------------------------
+Lajeado tem 2.000000 mamografos alocados e atende as seguintes municipios: 
+Lajeado(7203.000000/7203.000000)
+Taxa de utilizacao: 53.292394%
+Distancia total ate a sede: 0.000000
+Distancia media: 0
+-------------------------------------------------------------
+Passo Fundo tem 3.000000 mamografos alocados e atende as seguintes municipios: 
+Passo Fundo(17191.000000/17191.000000)
+Taxa de utilizacao: 84.793331%
+Distancia total ate a sede: 0.000000
+Distancia media: 0
+-------------------------------------------------------------
+Porto Alegre tem 45.000000 mamografos alocados e atende as seguintes municipios: 
+Alvorada(15987.000000/15987.000000)
+Cachoeirinha(11152.000000/11152.000000)
+Canoas(28732.000000/28732.000000)
+Esteio(7354.000000/7354.000000)
+Gravataí(22986.000000/22986.000000)
+Guaíba(8588.000000/8588.000000)
+Novo Hamburgo(21758.000000/21758.000000)
+Porto Alegre(135581.000000/135581.000000)
+São Leopoldo(19596.000000/19596.000000)
+Sapucaia do Sul(11429.000000/11429.000000)
+Viamão(20507.000000/20507.000000)
+Taxa de utilizacao: 99.855316%
+Distancia total ate a sede: 283.529297
+Distancia media: 28.352930
+-------------------------------------------------------------
+Rio Grande tem 8.000000 mamografos alocados e atende as seguintes municipios: 
+Pelotas(30937.000000/30937.000000)
+Rio Grande(17680.000000/17680.000000)
+Taxa de utilizacao: 89.924904%
+Distancia total ate a sede: 59.226799
+Distancia media: 59.226799
+-------------------------------------------------------------
+Santa Cruz do Sul tem 2.000000 mamografos alocados e atende as seguintes municipios: 
+Santa Cruz do Sul(11871.000000/11871.000000)
+Taxa de utilizacao: 87.829239%
+Distancia total ate a sede: 0.000000
+Distancia media: 0
+-------------------------------------------------------------
+Santa Maria tem 4.000000 mamografos alocados e atende as seguintes municipios: 
+Santa Maria(24950.000000/24950.000000)
+Taxa de utilizacao: 92.298017%
+Distancia total ate a sede: 0.000000
+Distancia media: 0
+-------------------------------------------------------------
+Sant'Ana do Livramento tem 2.000000 mamografos alocados e atende as seguintes municipios: 
+Sant'Ana do Livramento(7017.000000/7017.000000)
+Taxa de utilizacao: 51.916247%
+Distancia total ate a sede: 0.000000
+Distancia media: 0
+-------------------------------------------------------------
+Uruguaiana tem 2.000000 mamografos alocados e atende as seguintes municipios: 
+Uruguaiana(9856.000000/9856.000000)
+Taxa de utilizacao: 72.920983%
+Distancia total ate a sede: 0.000000
+Distancia media: 0
+
+
+
+Distancia da rota realizada pela MMU do deposito Caxias do Sul: 0.000000
+Distancia da rota realizada pela MMU do deposito Passo Fundo: 0.000000
+Distancia da rota realizada pela MMU do deposito Pelotas: 0.000000
+Distancia da rota realizada pela MMU do deposito Porto Alegre: 0.000000
+Distancia da rota realizada pela MMU do deposito Santa Maria: 0.000000
+Distancia total: 0.000000
+
+
+A carreta da municipio Caxias do Sul faz a seguinte rota: 
+
+taxa de utilizacao da MMU: 0.000000%
+-------------------------------------------
+A carreta da municipio Passo Fundo faz a seguinte rota: 
+
+taxa de utilizacao da MMU: 0.000000%
+-------------------------------------------
+A carreta da municipio Pelotas faz a seguinte rota: 
+
+taxa de utilizacao da MMU: 0.000000%
+-------------------------------------------
+A carreta da municipio Porto Alegre faz a seguinte rota: 
+
+taxa de utilizacao da MMU: 0.000000%
+-------------------------------------------
+A carreta da municipio Santa Maria faz a seguinte rota: 
+
+taxa de utilizacao da MMU: 0.000000%
+-------------------------------------------

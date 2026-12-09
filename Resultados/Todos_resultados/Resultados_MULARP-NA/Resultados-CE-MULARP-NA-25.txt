@@ -1,0 +1,725 @@
+
+=====================================================
+Executando modelo com L = 25
+=====================================================
+
+Version identifier: 20.1.0.0 | 2020-11-10 | 9bedb6d68
+CPXPARAM_TimeLimit                               3600
+Tried aggregator 3 times.
+MIP Presolve eliminated 815861 rows and 416502 columns.
+MIP Presolve modified 118388 coefficients.
+Aggregator did 4028 substitutions.
+Reduced MIP has 232709 rows, 156406 columns, and 873998 nonzeros.
+Reduced MIP has 53802 binaries, 2665 generals, 0 SOSs, and 0 indicators.
+Presolve time = 3.88 sec. (2130.86 ticks)
+Probing fixed 0 vars, tightened 72 bounds.
+Probing time = 3.87 sec. (275.52 ticks)
+Tried aggregator 1 time.
+Detecting symmetries...
+MIP Presolve eliminated 81 rows and 27 columns.
+MIP Presolve modified 182 coefficients.
+Reduced MIP has 232628 rows, 156379 columns, and 873809 nonzeros.
+Reduced MIP has 53802 binaries, 2665 generals, 0 SOSs, and 0 indicators.
+Presolve time = 1.17 sec. (603.12 ticks)
+Probing fixed 0 vars, tightened 27 bounds.
+Probing time = 1.40 sec. (202.81 ticks)
+Clique table members: 99069.
+MIP emphasis: balance optimality and feasibility.
+MIP search method: dynamic search.
+Parallel mode: deterministic, using up to 32 threads.
+Root relaxation solution time = 21.48 sec. (9058.89 ticks)
+
+        Nodes                                         Cuts/
+   Node  Left     Objective  IInf  Best Integer    Best Bound    ItCnt     Gap
+
+*     0+    0                       418969.5143  4725735.6374              --- 
+*     0+    0                       419712.8605  4725735.6374              --- 
+*     0+    0                       420413.4111  4725735.6374              --- 
+*     0+    0                       421113.9617  4725735.6374              --- 
+*     0+    0                       421806.9532  4725735.6374              --- 
+*     0+    0                       422456.2004  4725735.6374              --- 
+*     0+    0                       423105.4476  4725735.6374              --- 
+*     0+    0                       423754.6948  4725735.6374              --- 
+*     0+    0                       424403.9420  4725735.6374              --- 
+      0     0   647693.0000   416   424403.9420   647693.0000    44716   52.61%
+*     0+    0                       572247.8844   647693.0000            13.18%
+*     0+    0                       572436.8605   647693.0000            13.15%
+      0     0   647693.0000  1079   572436.8605     Cuts: 223    78926   13.15%
+*     0+    0                       596874.6822   647693.0000             8.51%
+      0     0   647693.0000   987   596874.6822     Cuts: 358   198471    8.51%
+*     0+    0                       614992.4942   647693.0000             5.32%
+*     0+    0                       615110.7145   647693.0000             5.30%
+      0     0   647230.2796   947   615110.7145     Cuts: 187   333271    5.22%
+      0     0   647228.6030  1034   615110.7145     Cuts: 361   369698    5.22%
+Heuristic still looking.
+*     0+    0                       630191.7798   647228.6030             2.70%
+*     0+    0                       630191.8217   647228.6030             2.70%
+Detecting symmetries...
+      0     2   647228.6030  1034   630191.8217   647228.6030   369698    2.70%
+Elapsed time = 1359.55 sec. (953488.84 ticks, tree = 0.02 MB, solutions = 16)
+      1     3   647224.8823  1026   630191.8217   647228.6030   395233    2.70%
+      2     4   647221.3475  1074   630191.8217   647228.6030   396197    2.70%
+      3     5   647220.3329  1058   630191.8217   647228.6030   398756    2.70%
+      4     3   647189.5530  1062   630191.8217   647228.6030   392871    2.70%
+      5     6   647220.3035  1035   630191.8217   647228.6030   400265    2.70%
+      6     7   647189.5056  1010   630191.8217   647220.3328   423350    2.70%
+      7     8   647220.1349   977   630191.8217   647220.3328   425152    2.70%
+      8     9   647189.4285  1005   630191.8217   647220.3328   428257    2.70%
+      9     4   647218.8935  1023   630191.8217   647220.3328   403518    2.70%
+     11    11   647189.4087   983   630191.8217   647220.3328   431797    2.70%
+Elapsed time = 1590.58 sec. (1062776.58 ticks, tree = 0.08 MB, solutions = 16)
+     12    12   647210.4941  1089   630191.8217   647220.3328   439920    2.70%
+     13    13   647220.0056  1046   630191.8217   647220.3328   444337    2.70%
+     14    14   647189.3929  1016   630191.8217   647220.3328   446508    2.70%
+*    15+    8                       641280.1153   647220.3328             0.93%
+     15     6   647220.3060  1009   641280.1153   647220.3328   412690    0.93%
+     18    10   647220.1132   972   641280.1153   647220.3328   433214    0.93%
+     19    19   647150.3712  1033   641280.1153   647220.3060   466212    0.93%
+     20    17   647189.3316  1006   641280.1153   647220.3060   451664    0.93%
+     22    18   647220.1380   951   641280.1153   647220.3051   465433    0.93%
+     23    15   647207.7536  1090   641280.1153   647220.3051   446849    0.93%
+     24    21   647220.0503   933   641280.1153   647220.3051   476454    0.93%
+Elapsed time = 1778.61 sec. (1101707.20 ticks, tree = 0.09 MB, solutions = 17)
+     25    20   647219.8749  1003   641280.1153   647220.3051   470858    0.93%
+     27     5   647058.9860  1046   641280.1153   647220.3051   429231    0.93%
+     29    24   647189.2975   982   641280.1153   647220.3051   493077    0.93%
+     30    13   647220.0322   972   641280.1153   647220.3051   450290    0.93%
+     31    21   647220.1059   984   641280.1153   647220.3051   475168    0.93%
+     33    25   647220.0787   980   641280.1153   647220.3051   495063    0.93%
+     34    12   647152.1486  1007   641280.1153   647220.3051   447660    0.93%
+     35    30   647055.7212  1036   641280.1153   647220.3051   534971    0.93%
+     37    32   647189.2369   974   641280.1153   647220.3051   541081    0.93%
+     39    24   647189.3445   943   641280.1153   647220.3051   495175    0.93%
+Elapsed time = 1920.86 sec. (1118692.30 ticks, tree = 0.02 MB, solutions = 18)
+     42    29   647189.2704   938   641280.1153   647220.3051   502284    0.93%
+     44    31   647150.2738  1060   641280.1153   647220.3051   537479    0.93%
+     45    14   647189.3371   970   641280.1153   647220.3051   458139    0.93%
+     46    34   647220.0570   989   641280.1153   647220.3051   552067    0.93%
+     49    26   647206.1653  1060   641280.1153   647220.3051   500328    0.93%
+     51    39   647220.0089  1003   641280.1153   647220.3051   577560    0.93%
+*    52+   23                       641432.8313   647220.3051             0.90%
+     53    26   647205.9356  1099   641432.8313   647220.3051   500686    0.90%
+*    55+    6                       642454.1686   647220.3051             0.74%
+     55    25   647220.1256   939   642454.1686   647220.3051   499469    0.74%
+     57    19   647131.2427  1064   642454.1686   647220.3051   475481    0.74%
+     59     8   647220.2095  1028   642454.1686   647220.3051   449307    0.74%
+Elapsed time = 2081.26 sec. (1136317.42 ticks, tree = 0.02 MB, solutions = 21)
+     60    47   647150.2481  1115   642454.1686   647220.3051   611622    0.74%
+     62    48   647189.3145   982   642454.1686   647220.3051   625492    0.74%
+     64    44   647219.7910   967   642454.1686   647220.3051   606311    0.74%
+     66    43   647189.2808  1017   642454.1686   647220.3051   587462    0.74%
+     68    49   647220.0316  1016   642454.1686   647220.3051   630616    0.74%
+     71    22   647150.2148   983   642454.1686   647220.3051   481739    0.74%
+     72    50   647219.9038   961   642454.1686   647220.3051   638064    0.74%
+     76    53   647219.8838  1016   642454.1686   647220.3051   655851    0.74%
+     78    45   647219.6517   958   642454.1686   647220.3051   608909    0.74%
+     80    52   647219.8632   966   642454.1686   647220.3051   647693    0.74%
+Elapsed time = 2246.47 sec. (1152146.59 ticks, tree = 7.51 MB, solutions = 21)
+     81    48   647150.2394  1119   642454.1686   647220.3051   613553    0.74%
+     82    47   647189.3826  1028   642454.1686   647220.3051   612752    0.74%
+     84    18   647220.2096  1006   642454.1686   647220.3051   476594    0.74%
+     87    58   647220.1837  1013   642454.1686   647220.3051   713662    0.74%
+     89    55   647152.0202  1075   642454.1686   647220.3051   671836    0.74%
+     91    59   647189.3087   996   642454.1686   647220.3051   724745    0.74%
+     94    50   647219.9617   985   642454.1686   647220.3051   633135    0.74%
+     96    54   647219.8825  1023   642454.1686   647220.3051   658178    0.74%
+    100    52   647205.0188  1038   642454.1686   647220.2096   646892    0.74%
+    101    86   647150.2103   967   642454.1686   647220.2096   843018    0.74%
+Elapsed time = 2308.72 sec. (1167095.65 ticks, tree = 42.86 MB, solutions = 21)
+    102    53   647219.8389   888   642454.1686   647220.2096   650880    0.74%
+    104    66   647219.9838   980   642454.1686   647220.2096   753679    0.74%
+    105    57   647220.1064   951   642454.1686   647220.2096   680204    0.74%
+    107    90   647189.0485   968   642454.1686   647220.2096   852592    0.74%
+    109    97   647219.8122   809   642454.1686   647220.2096   868218    0.74%
+    110    68   647219.6180   926   642454.1686   647220.2096   759751    0.74%
+    113    61   647219.8230   908   642454.1686   647220.2095   731876    0.74%
+*   117+   29                       643896.0278   647220.2095             0.52%
+    117    79   647151.9876  1022   643896.0278   647220.2095   820057    0.52%
+    118    86   647219.9504   941   643896.0278   647220.2095   833644    0.52%
+    121    67   647219.9828   988   643896.0278   647220.2095   756251    0.52%
+Elapsed time = 2395.30 sec. (1180013.74 ticks, tree = 16.84 MB, solutions = 21)
+    123   108   647189.3189   894   643896.0278   647220.2095   896721    0.52%
+    129    73   647189.3028   990   643896.0278   647220.2095   776322    0.52%
+    131   104   647220.1511  1026   643896.0278   647220.2095   887838    0.52%
+    134    71   647150.1352  1103   643896.0278   647220.2095   772686    0.52%
+    138   102   647219.8042   918   643896.0278   647220.2095   884341    0.52%
+    140    80   647151.9834   995   643896.0278   647220.2095   821264    0.52%
+    143   101   647129.2773  1006   643896.0278   647220.2095   881190    0.52%
+    148   112   647189.2200   974   643896.0278   647220.2095   926487    0.52%
+    152   110   647219.7939   967   643896.0278   647220.2095   904123    0.52%
+    155    82   647188.9958   979   643896.0278   647220.2095   830826    0.52%
+Elapsed time = 2530.86 sec. (1195796.51 ticks, tree = 33.65 MB, solutions = 22)
+    156    96   647204.9476   998   643896.0278   647220.2095   868844    0.52%
+    157   117   647189.0330   996   643896.0278   647220.2095   963550    0.52%
+    159   110   647189.2619   877   643896.0278   647220.2095   900646    0.52%
+    163   120   647219.5614   957   643896.0278   647220.2095   977453    0.52%
+    166   117   647189.1077   938   643896.0278   647220.2095   942278    0.52%
+    167   115   647219.5030   875   643896.0278   647220.2095   934650    0.52%
+    170    93   647189.2681   977   643896.0278   647220.2095   875820    0.52%
+    174   126   647219.7699   895   643896.0278   647220.2095   992835    0.52%
+    179   100   647219.7113   818   643896.0278   647220.2095   874449    0.52%
+    180   103   647219.7456   944   643896.0278   647220.2095   888052    0.52%
+Elapsed time = 2665.33 sec. (1208726.27 ticks, tree = 57.66 MB, solutions = 23)
+    182   129   647219.8916   921   643896.0278   647220.2095   995588    0.52%
+    184   113   647043.0696  1022   643896.0278   647220.2095   923568    0.52%
+    186   138   647188.9487   924   643896.0278   647220.2095  1023840    0.52%
+    188   122   647151.9478   997   643896.0278   647220.2095   982818    0.52%
+    191   118   647189.0504   936   643896.0278   647220.2095   944629    0.52%
+    193   127   647219.7645   895   643896.0278   647220.2095   994439    0.52%
+    196   150   647219.9592   966   643896.0278   647220.2095  1106349    0.52%
+    197   145   647048.2576   935   643896.0278   647220.2095  1051425    0.52%
+    201   132   647150.1912   989   643896.0278   647220.2095  1003710    0.52%
+    212   130   647219.9229   881   643896.0278   647220.2095   997600    0.52%
+Elapsed time = 2775.51 sec. (1224227.30 ticks, tree = 57.76 MB, solutions = 23)
+    221   174   647150.1912   988   643896.0278   647220.2095  1160427    0.52%
+    234   172   647188.8749   886   643896.0278   647220.2095  1154176    0.52%
+    251   195   647188.5168   874   643896.0278   647220.2095  1261184    0.52%
+    264   142   647219.4904   954   643896.0278   647220.2095  1041006    0.52%
+    283   199   647129.1918   984   643896.0278   647220.2095  1281997    0.52%
+    305   197   647219.5266   886   643896.0278   647220.2095  1260571    0.52%
+    333   263   647219.4568   907   643896.0278   647220.2095  1425072    0.52%
+    353   225   647219.3322   895   643896.0278   647220.2095  1353981    0.52%
+    372   228   647219.1475   831   643896.0278   647220.2095  1354843    0.52%
+    390   288   647205.4698  1024   643896.0278   647220.2095  1462954    0.52%
+Elapsed time = 3147.54 sec. (1266337.02 ticks, tree = 198.78 MB, solutions = 23)
+    401   268   647219.5969   777   643896.0278   647220.2095  1431436    0.52%
+    412   296   647188.8565   945   643896.0278   647220.2095  1477683    0.52%
+    425   313   647219.5670   955   643896.0278   647220.2095  1492686    0.52%
+    433   339   647188.7453   898   643896.0278   647220.2095  1521901    0.52%
+    441   366   647219.4026   930   643896.0278   647220.2095  1544527    0.52%
+    450   377   647189.1028   936   643896.0278   647220.2095  1565520    0.52%
+    458   396   647187.5662   692   643896.0278   647220.2095  1592652    0.52%
+    465   408   647219.8817   975   643896.0278   647220.2095  1600479    0.52%
+    472   407   647218.5294   880   643896.0278   647220.2095  1610413    0.52%
+    480   350   647219.5097   782   643896.0278   647220.2095  1547116    0.52%
+Elapsed time = 3570.21 sec. (1310542.44 ticks, tree = 251.28 MB, solutions = 23)
+    490   344   647002.4346  1029   643896.0278   647220.2095  1534216    0.52%
+    499   417   647150.0133   916   643896.0278   647220.2095  1629460    0.52%
+    505   397   647220.0143   969   643896.0278   647220.2095  1594195    0.52%
+    506   379   647188.7320   910   643896.0278   647220.2095  1578538    0.52%
+    507   401   647188.6344   799   643896.0278   647220.2095  1610349    0.52%
+
+Clique cuts applied:  6
+Implied bound cuts applied:  47
+Flow cuts applied:  404
+Mixed integer rounding cuts applied:  321
+Zero-half cuts applied:  77
+Gomory fractional cuts applied:  13
+
+Root node processing (before b&c):
+  Real time             = 1352.21 sec. (950286.03 ticks)
+Parallel b&c, 32 threads:
+  Real time             = 2250.64 sec. (405504.93 ticks)
+  Sync time (average)   =  823.79 sec.
+  Wait time (average)   =    0.00 sec.
+                          ------------
+Total (root+branch&cut) = 3602.85 sec. (1355790.95 ticks)
+Demanda total do estado:  647693
+Capacidade de atendimento = 547398
+Demanda provavelmente atendida = 643896.027804
+Demanda maxima possivel de atender = 646036
+
+2.000000 mamografos foram adquiridos e localizados no municipio Aracati como MMUs
+3.000000 mamografos foram adquiridos e localizados no municipio Crateús como MMUs
+5.000000 mamografos foram adquiridos e localizados no municipio Fortaleza como MMUs
+2.000000 mamografos foram adquiridos e localizados no municipio Iguatu como MMUs
+4.000000 mamografos foram adquiridos e localizados no municipio Juazeiro do Norte como MMUs
+2.000000 mamografos foram adquiridos e localizados no municipio Quixadá como MMUs
+7.000000 mamografos foram adquiridos e localizados no municipio Sobral como MMUs
+-------------------------------------------------------------
+Acaraú tem 1.000000 mamografos alocados e atende aos seguintes municipios: 
+Acaraú (3685.000000/3685.000000)
+Cruz (1462.000000/1625.000000)
+Taxa de utilizacao: 76.161586%
+Distancia total ate a sede: 9.929700
+Distancia media: 9.929700
+-------------------------------------------------------------
+Acopiara tem 1.000000 mamografos alocados e atende aos seguintes municipios: 
+Acopiara (3991.000000/3991.000000)
+Deputado Irapuan Pinheiro (196.000000/744.000000)
+Taxa de utilizacao: 61.956200%
+Distancia total ate a sede: 34.436001
+Distancia media: 34.436001
+-------------------------------------------------------------
+Aquiraz tem 1.000000 mamografos alocados e atende aos seguintes municipios: 
+Aquiraz (5119.000000/5119.000000)
+Eusébio (1639.000000/3322.000000)
+Taxa de utilizacao: 100.000000%
+Distancia total ate a sede: 9.132100
+Distancia media: 9.132100
+-------------------------------------------------------------
+Aracati tem 1.000000 mamografos alocados e atende aos seguintes municipios: 
+Aracati (5226.000000/5226.000000)
+Itaiçaba (569.000000/633.000000)
+Taxa de utilizacao: 85.750222%
+Distancia total ate a sede: 22.177799
+Distancia media: 22.177799
+-------------------------------------------------------------
+Barbalha tem 1.000000 mamografos alocados e atende aos seguintes municipios: 
+Barbalha (4091.000000/4091.000000)
+Missão Velha (2005.000000/2228.000000)
+Taxa de utilizacao: 90.204202%
+Distancia total ate a sede: 22.933001
+Distancia media: 22.933001
+-------------------------------------------------------------
+Beberibe tem 1.000000 mamografos alocados e atende aos seguintes municipios: 
+Beberibe (3762.000000/3762.000000)
+Taxa de utilizacao: 55.667357%
+Distancia total ate a sede: 0.000000
+Distancia media: 0
+-------------------------------------------------------------
+Boa Viagem tem 1.000000 mamografos alocados e atende aos seguintes municipios: 
+Boa Viagem (3857.000000/3857.000000)
+Madalena (954.000000/1229.000000)
+Pedra Branca (1947.000000/3020.000000)
+Taxa de utilizacao: 100.000000%
+Distancia total ate a sede: 78.628304
+Distancia media: 39.314152
+-------------------------------------------------------------
+Camocim tem 1.000000 mamografos alocados e atende aos seguintes municipios: 
+Camocim (4121.000000/4121.000000)
+Taxa de utilizacao: 60.979580%
+Distancia total ate a sede: 0.000000
+Distancia media: 0
+-------------------------------------------------------------
+Canindé tem 1.000000 mamografos alocados e atende aos seguintes municipios: 
+Canindé (5128.000000/5128.000000)
+Taxa de utilizacao: 75.880438%
+Distancia total ate a sede: 0.000000
+Distancia media: 0
+-------------------------------------------------------------
+Cascavel tem 1.000000 mamografos alocados e atende aos seguintes municipios: 
+Cascavel (5164.000000/5164.000000)
+Pindoretama (1261.000000/1402.000000)
+Taxa de utilizacao: 95.072507%
+Distancia total ate a sede: 16.643200
+Distancia media: 16.643200
+-------------------------------------------------------------
+Caucaia tem 4.000000 mamografos alocados e atende aos seguintes municipios: 
+Caucaia (25492.000000/25492.000000)
+Guaiúba (13.000000/1570.000000)
+Taxa de utilizacao: 94.351139%
+Distancia total ate a sede: 41.443802
+Distancia media: 41.443802
+-------------------------------------------------------------
+Crateús tem 1.000000 mamografos alocados e atende aos seguintes municipios: 
+Crateús (5814.000000/5814.000000)
+Taxa de utilizacao: 86.031370%
+Distancia total ate a sede: 0.000000
+Distancia media: 0
+-------------------------------------------------------------
+Crato tem 2.000000 mamografos alocados e atende aos seguintes municipios: 
+Crato (9445.000000/9445.000000)
+Taxa de utilizacao: 69.880142%
+Distancia total ate a sede: 0.000000
+Distancia media: 0
+-------------------------------------------------------------
+Fortaleza tem 32.000000 mamografos alocados e atende aos seguintes municipios: 
+Eusébio (1067.000000/3322.000000)
+Fortaleza (213692.000000/213692.000000)
+Guaiúba (13.000000/1570.000000)
+Taxa de utilizacao: 99.313776%
+Distancia total ate a sede: 71.701797
+Distancia media: 35.850899
+-------------------------------------------------------------
+Horizonte tem 1.000000 mamografos alocados e atende aos seguintes municipios: 
+Guaiúba (13.000000/1570.000000)
+Horizonte (3616.000000/3616.000000)
+Taxa de utilizacao: 53.699319%
+Distancia total ate a sede: 42.890800
+Distancia media: 42.890800
+-------------------------------------------------------------
+Icó tem 1.000000 mamografos alocados e atende aos seguintes municipios: 
+Icó (5022.000000/5022.000000)
+Taxa de utilizacao: 74.311927%
+Distancia total ate a sede: 0.000000
+Distancia media: 0
+-------------------------------------------------------------
+Iguatu tem 2.000000 mamografos alocados e atende aos seguintes municipios: 
+Cariús (1112.000000/1446.000000)
+Iguatu (7785.000000/7785.000000)
+Quixelô (1143.000000/1271.000000)
+Taxa de utilizacao: 74.282332%
+Distancia total ate a sede: 56.198601
+Distancia media: 28.099300
+-------------------------------------------------------------
+Itapipoca tem 2.000000 mamografos alocados e atende aos seguintes municipios: 
+Itapipoca (7496.000000/7496.000000)
+Taxa de utilizacao: 55.460195%
+Distancia total ate a sede: 0.000000
+Distancia media: 0
+-------------------------------------------------------------
+Juazeiro do Norte tem 3.000000 mamografos alocados e atende aos seguintes municipios: 
+Juazeiro do Norte (18121.000000/18121.000000)
+Taxa de utilizacao: 89.380487%
+Distancia total ate a sede: 0.000000
+Distancia media: 0
+-------------------------------------------------------------
+Limoeiro do Norte tem 1.000000 mamografos alocados e atende aos seguintes municipios: 
+Limoeiro do Norte (4652.000000/4652.000000)
+Tabuleiro do Norte (2106.000000/2546.000000)
+Taxa de utilizacao: 100.000000%
+Distancia total ate a sede: 14.632100
+Distancia media: 14.632100
+-------------------------------------------------------------
+Maracanaú tem 4.000000 mamografos alocados e atende aos seguintes municipios: 
+Guaiúba (13.000000/1570.000000)
+Maracanaú (16106.000000/16106.000000)
+Maranguape (8524.000000/8524.000000)
+Taxa de utilizacao: 91.162326%
+Distancia total ate a sede: 32.796402
+Distancia media: 16.398201
+-------------------------------------------------------------
+Morada Nova tem 1.000000 mamografos alocados e atende aos seguintes municipios: 
+Morada Nova (4808.000000/4808.000000)
+Taxa de utilizacao: 71.145309%
+Distancia total ate a sede: 0.000000
+Distancia media: 0
+-------------------------------------------------------------
+Pacajus tem 1.000000 mamografos alocados e atende aos seguintes municipios: 
+Guaiúba (13.000000/1570.000000)
+Pacajus (4409.000000/4409.000000)
+Taxa de utilizacao: 65.433560%
+Distancia total ate a sede: 46.108299
+Distancia media: 46.108299
+-------------------------------------------------------------
+Pacatuba tem 1.000000 mamografos alocados e atende aos seguintes municipios: 
+Guaiúba (1462.000000/1570.000000)
+Pacatuba (5296.000000/5296.000000)
+Taxa de utilizacao: 100.000000%
+Distancia total ate a sede: 9.660900
+Distancia media: 9.660900
+-------------------------------------------------------------
+Quixadá tem 1.000000 mamografos alocados e atende aos seguintes municipios: 
+Quixadá (5819.000000/5819.000000)
+Taxa de utilizacao: 86.105357%
+Distancia total ate a sede: 0.000000
+Distancia media: 0
+-------------------------------------------------------------
+Quixeramobim tem 1.000000 mamografos alocados e atende aos seguintes municipios: 
+Quixeramobim (5457.000000/5457.000000)
+Taxa de utilizacao: 80.748742%
+Distancia total ate a sede: 0.000000
+Distancia media: 0
+-------------------------------------------------------------
+Russas tem 1.000000 mamografos alocados e atende aos seguintes municipios: 
+Russas (5399.000000/5399.000000)
+Taxa de utilizacao: 79.890500%
+Distancia total ate a sede: 0.000000
+Distancia media: 0
+-------------------------------------------------------------
+Sobral tem 2.000000 mamografos alocados e atende aos seguintes municipios: 
+Groaíras (153.000000/846.000000)
+Sobral (13363.000000/13363.000000)
+Taxa de utilizacao: 100.000000%
+Distancia total ate a sede: 28.882900
+Distancia media: 28.882900
+-------------------------------------------------------------
+Tauá tem 1.000000 mamografos alocados e atende aos seguintes municipios: 
+Tauá (4381.000000/4381.000000)
+Taxa de utilizacao: 64.826872%
+Distancia total ate a sede: 0.000000
+Distancia media: 0
+-------------------------------------------------------------
+Tianguá tem 1.000000 mamografos alocados e atende aos seguintes municipios: 
+Tianguá (4497.000000/4497.000000)
+Taxa de utilizacao: 66.543356%
+Distancia total ate a sede: 0.000000
+Distancia media: 0
+-------------------------------------------------------------
+Viçosa do Ceará tem 1.000000 mamografos alocados e atende aos seguintes municipios: 
+Viçosa do Ceará (3444.000000/3444.000000)
+Taxa de utilizacao: 50.961823%
+Distancia total ate a sede: 0.000000
+Distancia media: 0
+
+
+
+Distancia da rota realizada pela MMU da sede de MMUs Aracati: 3220.863037
+Distancia da rota realizada pela MMU da sede de MMUs Crateús: 4288.365723
+Distancia da rota realizada pela MMU da sede de MMUs Fortaleza: 2995.097900
+Distancia da rota realizada pela MMU da sede de MMUs Iguatu: 1631.140625
+Distancia da rota realizada pela MMU da sede de MMUs Juazeiro do Norte: 3512.009033
+Distancia da rota realizada pela MMU da sede de MMUs Quixadá: 1252.830078
+Distancia da rota realizada pela MMU da sede de MMUs Sobral: 2184.020020
+Distancia total: 19084.324219
+
+
+A carreta do municipio Aracati faz a seguinte rota: 
+
+Icapuí (1377.000000/1377.000000)
+Fortim (1127.000000/1127.000000)
+Itaiçaba (64.000001/633.000000)
+Jaguaruana (2390.000000/2390.000000)
+Eusébio (616.000012/3322.000000)
+São Gonçalo do Amarante (300.999992/3002.000000)
+Pentecoste (287.000006/2527.000000)
+Amontada (221.000001/2202.000000)
+Paracuru (238.000008/2379.000000)
+Novo Oriente (1976.999938/2197.000000)
+Ipaporanga (799.000013/888.000000)
+Carnaubal (122.999999/1223.000000)
+Croatá (1160.999967/1291.000000)
+Ipueiras (2524.000032/2805.000000)
+Palhano (692.000000/692.000000)
+Quixeré (1392.000000/1392.000000)
+Tabuleiro do Norte (439.999990/2546.000000)
+Potiretama (390.999994/435.000000)
+Jaguaribe (2146.999972/2725.000000)
+Jucás (1619.000020/1799.000000)
+Abaiara (76.999998/763.000000)
+Da Abaiara voltou para a base
+Da Ipueiras voltou para a base
+Da Paracuru voltou para a base
+Taxa de utilizacao da MMU: 295.310638%
+-------------------------------------------
+A carreta do municipio Crateús faz a seguinte rota: 
+
+Ararendá (78.999999/783.000000)
+Poranga (858.000000/858.000000)
+Croatá (130.000004/1291.000000)
+Ipaporanga (89.000000/888.000000)
+Independência (1999.000000/1999.000000)
+Pedra Branca (1072.999998/3020.000000)
+Madalena (123.000003/1229.000000)
+Itatira (119.000004/1183.000000)
+Monsenhor Tabosa (1213.000000/1213.000000)
+Tamboril (188.999996/1885.000000)
+Nova Russas (886.000016/2475.000000)
+Cedro (869.000028/1907.000000)
+Aiuaba (1161.000000/1161.000000)
+Arneiroz (544.000000/544.000000)
+Parambu (2391.000000/2391.000000)
+Quiterianópolis (1573.000000/1573.000000)
+Novo Oriente (219.999997/2197.000000)
+Ipueiras (281.000010/2805.000000)
+Ipu (2895.000000/2895.000000)
+Hidrolândia (145.000001/1443.000000)
+Santa Quitéria (304.000011/3033.000000)
+Catunda (74.999998/746.000000)
+Miraíma (78.999999/783.000000)
+Marco (139.999997/1394.000000)
+Jijoca de Jericoacoara (110.000000/1094.000000)
+Barroquinha (570.000000/960.000000)
+Coreaú (148.000001/1474.000000)
+Uruburetama (127.999998/1275.000000)
+Paraipaba (207.999993/2075.000000)
+Cruz (163.000005/1625.000000)
+Itarema (1450.000051/2066.000000)
+Potengi (634.000014/705.000000)
+Cariús (334.000002/1446.000000)
+Aurora (177.000001/1761.000000)
+Várzea Alegre (1477.999963/3070.000000)
+Catarina (1575.000000/1575.000000)
+Saboeiro (112.000004/1117.000000)
+Antonina do Norte (56.999999/566.000000)
+Salitre (877.000000/877.000000)
+Campos Sales (945.000005/1974.000000)
+Assaré (164.999997/1643.000000)
+Da Assaré voltou para a base
+Da Itarema voltou para a base
+Da Nova Russas voltou para a base
+Da Novo Oriente voltou para a base
+Taxa de utilizacao da MMU: 392.930023%
+-------------------------------------------
+A carreta do municipio Fortaleza faz a seguinte rota: 
+
+Acarape (1016.000000/1016.000000)
+Redenção (2041.000000/2041.000000)
+Barreira (1507.000000/1507.000000)
+Chorozinho (1297.000000/1297.000000)
+Ocara (756.000026/1815.000000)
+Pindoretama (140.999998/1402.000000)
+Caridade (1257.999981/1398.000000)
+Paramoti (756.000000/756.000000)
+General Sampaio (465.000000/465.000000)
+Tejuçuoca (1051.000000/1051.000000)
+Apuiarés (988.000000/988.000000)
+Pentecoste (2239.999937/2527.000000)
+Itaitinga (2190.000000/2190.000000)
+Paracuru (2140.999975/2379.000000)
+Paraipaba (1867.000037/2075.000000)
+São Gonçalo do Amarante (2700.999918/3002.000000)
+Potiretama (44.000000/435.000000)
+Iracema (530.000017/1057.000000)
+Jaguaribara (78.000003/772.000000)
+Cedro (656.000009/1907.000000)
+Porteiras (403.999991/1027.000000)
+Barro (894.000038/1664.000000)
+Jucás (179.999993/1799.000000)
+Senador Pompeu (193.000004/1926.000000)
+Ibaretama (84.000001/836.000000)
+Choró (750.999992/835.000000)
+Santa Quitéria (304.000011/3033.000000)
+Aratuba (72.000001/720.000000)
+Mulungu (640.999997/713.000000)
+Guaramiranga (318.000000/318.000000)
+Pacoti (785.000000/785.000000)
+Palmácia (824.000000/824.000000)
+São Luís do Curu (922.000000/922.000000)
+Umirim (1150.000000/1150.000000)
+Uruburetama (127.999998/1275.000000)
+Tururu (1047.000000/1047.000000)
+Trairi (3253.000000/3253.000000)
+Da Itaitinga voltou para a base
+Da Palmácia voltou para a base
+Da Pentecoste voltou para a base
+Da Pindoretama voltou para a base
+Da São Gonçalo do Amarante voltou para a base
+Da Trairi voltou para a base
+Taxa de utilizacao da MMU: 527.473022%
+-------------------------------------------
+A carreta do municipio Iguatu faz a seguinte rota: 
+
+Jardim (166.000001/1657.000000)
+Ipaumirim (809.999979/900.000000)
+Baixio (455.000000/455.000000)
+Umari (601.000000/601.000000)
+Cedro (190.999996/1907.000000)
+Orós (1261.999967/1786.000000)
+Jaguaribara (78.000003/772.000000)
+Quixelô (128.000001/1271.000000)
+Solonópole (1460.000000/1460.000000)
+Milhã (1059.000000/1059.000000)
+Deputado Irapuan Pinheiro (548.000010/744.000000)
+Mombaça (3062.000000/3062.000000)
+Senador Pompeu (1732.999996/1926.000000)
+Piquet Carneiro (1242.000000/1242.000000)
+Tarrafas (631.000000/631.000000)
+Saboeiro (1004.999971/1117.000000)
+Antonina do Norte (451.999986/566.000000)
+Assaré (1313.000006/1643.000000)
+Aurora (1406.999997/1761.000000)
+Granjeiro (358.000000/358.000000)
+Várzea Alegre (1592.000037/3070.000000)
+Da Deputado Irapuan Pinheiro voltou para a base
+Da Piquet Carneiro voltou para a base
+Da Várzea Alegre voltou para a base
+Taxa de utilizacao da MMU: 289.245544%
+-------------------------------------------
+A carreta do municipio Juazeiro do Norte faz a seguinte rota: 
+
+Aurora (177.000001/1761.000000)
+Ipaumirim (90.000001/900.000000)
+Barro (770.000011/1664.000000)
+Milagres (1980.000000/1980.000000)
+Mauriti (3055.000000/3055.000000)
+Abaiara (685.999979/763.000000)
+Chaval (755.999991/841.000000)
+Senador Sá (387.999988/432.000000)
+Martinópole (618.999988/688.000000)
+Moraújo (458.999988/510.000000)
+Carnaubal (122.999999/1223.000000)
+Catunda (671.000019/746.000000)
+Tamboril (1695.999976/1885.000000)
+Ararendá (704.000018/783.000000)
+Cariré (1182.000034/1314.000000)
+Ereré (523.000000/523.000000)
+Pereiro (1001.000012/1165.000000)
+Jaguaribe (273.000002/2725.000000)
+Jaguaribara (78.000003/772.000000)
+Orós (523.999980/1786.000000)
+Cedro (190.999996/1907.000000)
+Lavras da Mangabeira (2274.000000/2274.000000)
+Caririaçu (1894.000000/1894.000000)
+Farias Brito (1363.000000/1363.000000)
+Altaneira (527.000000/527.000000)
+Assaré (164.999997/1643.000000)
+Antonina do Norte (56.999999/566.000000)
+Campos Sales (1028.000006/1974.000000)
+Araripe (1300.000000/1300.000000)
+Potengi (71.000002/705.000000)
+Santana do Cariri (1074.000000/1074.000000)
+Nova Olinda (926.000000/926.000000)
+Jardim (1491.000012/1657.000000)
+Penaforte (581.000000/581.000000)
+Jati (560.000000/560.000000)
+Porteiras (622.999978/1027.000000)
+Brejo Santo (3280.000000/3280.000000)
+Missão Velha (222.999999/2228.000000)
+Da Abaiara voltou para a base
+Da Cariré voltou para a base
+Da Caririaçu voltou para a base
+Da Missão Velha voltou para a base
+Da Nova Olinda voltou para a base
+Taxa de utilizacao da MMU: 493.685303%
+-------------------------------------------
+A carreta do municipio Quixadá faz a seguinte rota: 
+
+Aratuba (647.999983/720.000000)
+Capistrano (1148.000000/1148.000000)
+Itapiúna (1301.000000/1301.000000)
+Ibaretama (751.999999/836.000000)
+Choró (84.000002/835.000000)
+Madalena (152.000004/1229.000000)
+Itatira (1063.999996/1183.000000)
+Caridade (139.999998/1398.000000)
+Mulungu (71.999998/713.000000)
+Baturité (2362.000000/2362.000000)
+Aracoiaba (1825.000000/1825.000000)
+Ocara (1058.999974/1815.000000)
+Ibicuitinga (810.000000/810.000000)
+São João do Jaguaribe (698.000000/698.000000)
+Alto Santo (1152.000000/1152.000000)
+Iracema (527.000014/1057.000000)
+Pereiro (164.000005/1165.000000)
+Jaguaribe (305.000006/2725.000000)
+Jaguaribara (537.999998/772.000000)
+Jaguaretama (1373.000000/1373.000000)
+Banabuiú (1191.000000/1191.000000)
+Da Banabuiú voltou para a base
+Da Ibaretama voltou para a base
+Da Ocara voltou para a base
+Taxa de utilizacao da MMU: 256.878723%
+-------------------------------------------
+A carreta do municipio Sobral faz a seguinte rota: 
+
+Alcântaras (751.000000/751.000000)
+Uruburetama (1018.999985/1275.000000)
+Itapajé (3156.000000/3156.000000)
+Irauçuba (1427.000000/1427.000000)
+Frecheirinha (896.000000/896.000000)
+Ubajara (2136.000000/2136.000000)
+Ibiapina (1730.000000/1730.000000)
+Mucambo (1141.000000/1141.000000)
+Itarema (616.000010/2066.000000)
+Jijoca de Jericoacoara (984.000000/1094.000000)
+Bela Cruz (2038.000000/2038.000000)
+Marco (1253.999982/1394.000000)
+Santana do Acaraú (1866.000000/1866.000000)
+Miraíma (704.000018/783.000000)
+Amontada (1980.999982/2202.000000)
+Morrinhos (1229.000000/1229.000000)
+Massapê (2330.000000/2330.000000)
+Santa Quitéria (2425.000069/3033.000000)
+Hidrolândia (1298.000020/1443.000000)
+Forquilha (1552.000000/1552.000000)
+São Benedito (3093.000000/3093.000000)
+Carnaubal (976.999965/1223.000000)
+Graça (1000.000000/1000.000000)
+Pacujá (491.000000/491.000000)
+Senador Sá (44.000000/432.000000)
+Uruoca (805.000000/805.000000)
+Martinópole (69.000002/688.000000)
+Granja (3004.000000/3004.000000)
+Barroquinha (390.000000/960.000000)
+Chaval (85.000003/841.000000)
+Moraújo (51.000001/510.000000)
+Coreaú (1325.999988/1474.000000)
+Meruoca (984.000000/984.000000)
+Varjota (1238.000000/1238.000000)
+Pires Ferreira (761.000000/761.000000)
+Reriutaba (1304.000000/1304.000000)
+Guaraciaba do Norte (2629.999936/2654.000000)
+Groaíras (693.000018/846.000000)
+Cariré (131.999996/1314.000000)
+Da Cariré voltou para a base
+Da Forquilha voltou para a base
+Da Irauçuba voltou para a base
+Da Massapê voltou para a base
+Da Meruoca voltou para a base
+Da Mucambo voltou para a base
+Da Pacujá voltou para a base
+Da Santana do Acaraú voltou para a base
+Taxa de utilizacao da MMU: 733.333374%
+-------------------------------------------

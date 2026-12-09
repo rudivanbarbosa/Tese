@@ -1,0 +1,70 @@
+Boa Vista tem 4 mamografos fixos e atende os municipios:
+
+Boa Vista (22475/22475) 
+Cantá (970/970) 
+Mucajaí (822/822) 
+Taxa de utilizacao 89.7714%
+
+-------------------------------------------------
+
+Cobertura possivel 31046 exames
+
+
+
+Cobertura provavel de 30697.225781 exames
+
+Distância da rota realizada pela MMU 1 da sede de MMUs Amajari: 288.212000
+Distância da rota realizada pela MMU 1 da sede de MMUs Boa Vista: 352.613600
+Distância da rota realizada pela MMU 1 da sede de MMUs Bonfim: 0.000000
+Distância da rota realizada pela MMU 1 da sede de MMUs Caracaraí: 0.000000
+Distância da rota realizada pela MMU 1 da sede de MMUs Normandia: 0.000000
+Distância da rota realizada pela MMU 1 da sede de MMUs Pacaraima: 0.000000
+Distância da rota realizada pela MMU 1 da sede de MMUs Rorainópolis: 0.000000
+Distância total: 640.825600
+
+
+============================================================
+ROTAS DAS MMUs (exames realizados pela MMU / demanda do municipio)
+============================================================
+A MMU 1 do municipio Amajari faz a seguinte rota:
+  Amajari (base)
+  Amajari (481/481)
+  Alto Alegre (645/645)
+  Iracema (538/538)
+Distância: 288.21 km  |  Utilizacao: 24.74% (capacidade efetiva: 6726.79)
+============================================================
+A MMU 1 do municipio Boa Vista faz a seguinte rota:
+  Boa Vista (base)
+  São Luiz (396/396)
+  São João da Baliza (357/357)
+  Caroebe (477/477)
+Distância: 352.61 km  |  Utilizacao: 18.30% (capacidade efetiva: 6722.49)
+============================================================
+A MMU 1 do municipio Bonfim faz a seguinte rota:
+  Bonfim (base)
+  Bonfim (561/561)
+Distância: 0.00 km  |  Utilizacao: 8.31% (capacidade efetiva: 6754.00)
+============================================================
+A MMU 1 do municipio Caracaraí faz a seguinte rota:
+  Caracaraí (base)
+  Caracaraí (1001/1001)
+Distância: 0.00 km  |  Utilizacao: 14.82% (capacidade efetiva: 6754.00)
+============================================================
+A MMU 1 do municipio Normandia faz a seguinte rota:
+  Normandia (base)
+  Normandia (342/342)
+Distância: 0.00 km  |  Utilizacao: 5.06% (capacidade efetiva: 6754.00)
+============================================================
+A MMU 1 do municipio Pacaraima faz a seguinte rota:
+  Pacaraima (base)
+  Pacaraima (713/713)
+Distância: 0.00 km  |  Utilizacao: 10.56% (capacidade efetiva: 6754.00)
+============================================================
+A MMU 1 do municipio Rorainópolis faz a seguinte rota:
+  Rorainópolis (base)
+  Rorainópolis (1268/1268)
+Distância: 0.00 km  |  Utilizacao: 18.77% (capacidade efetiva: 6754.00)
+============================================================
+
+SOLUCAO VIAVEL: todas as restricoes foram satisfeitas.
+

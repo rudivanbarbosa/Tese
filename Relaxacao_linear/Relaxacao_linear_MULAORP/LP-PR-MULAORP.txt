@@ -1,0 +1,39 @@
+Version identifier: 20.1.0.0 | 2020-11-10 | 9bedb6d68
+CPXPARAM_LPMethod                                2
+CPXPARAM_QPMethod                                2
+CPXPARAM_Threads                                 1
+CPXPARAM_MIP_Strategy_StartAlgorithm             2
+CPXPARAM_TimeLimit                               7200
+Tried aggregator 1 time.
+LP Presolve eliminated 147671 rows and 135263 columns.
+Aggregator did 2662 substitutions.
+Reduced LP has 46366 rows, 61591 columns, and 248909 nonzeros.
+Presolve time = 0.38 sec. (181.76 ticks)
+Initializing dual steep norms . . .
+
+Iteration log . . .
+Iteration:     1   Dual objective     =       5951174.000000
+Perturbation started.
+Iteration:   606   Dual objective     =        936152.000000
+Iteration:  1022   Dual objective     =        936151.999996
+Iteration:  1404   Dual objective     =        936151.999993
+Iteration:  1950   Dual objective     =        936151.999988
+Iteration:  2406   Dual objective     =        936151.999987
+Iteration:  2770   Dual objective     =        936151.999986
+Iteration:  3140   Dual objective     =        936151.999986
+Iteration:  3509   Dual objective     =        936151.999985
+Iteration:  3838   Dual objective     =        936151.999985
+Iteration:  4143   Dual objective     =        936151.999985
+Iteration:  4438   Dual objective     =        936151.999985
+Iteration:  4779   Dual objective     =        919087.999988
+Iteration:  5133   Dual objective     =        919087.999987
+Iteration:  5367   Dual objective     =        919087.999987
+Iteration:  5663   Dual objective     =        919087.999987
+Iteration:  5938   Dual objective     =        919087.999987
+Iteration:  6162   Dual objective     =        919087.999987
+Iteration:  6389   Dual objective     =        919087.999987
+Iteration:  6602   Dual objective     =        919087.999987
+Iteration:  6791   Dual objective     =        919087.999987
+Iteration:  6984   Dual objective     =        919087.999987
+Removing perturbation.
+RELAXACAO_LINEAR 919088.000000

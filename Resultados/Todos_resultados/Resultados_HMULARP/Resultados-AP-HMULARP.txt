@@ -1,0 +1,61 @@
+Macapá tem 6 mamografos fixos e atende os municipios:
+
+Macapá (27049/27049) 
+Mazagão (843/843) 
+Santana (6085/6085) 
+Taxa de utilizacao 83.7945%
+
+-------------------------------------------------
+
+Cobertura possivel 42403 exames
+
+
+
+Cobertura provavel de 41660.381490 exames
+
+Distância da rota realizada pela MMU 1 da sede de MMUs Laranjal do Jari: 54.131600
+Distância da rota realizada pela MMU 1 da sede de MMUs Macapá: 921.534000
+Distância da rota realizada pela MMU 1 da sede de MMUs Oiapoque: 0.000000
+Distância da rota realizada pela MMU 1 da sede de MMUs Porto Grande: 0.000000
+Distância total: 975.665600
+
+
+============================================================
+ROTAS DAS MMUs (exames realizados pela MMU / demanda do municipio)
+============================================================
+A MMU 1 do municipio Laranjal do Jari faz a seguinte rota:
+  Laranjal do Jari (base)
+  Vitória do Jari (657/657)
+  Laranjal do Jari (2232/2232)
+  Laranjal do Jari (base)
+Distância: 54.13 km  |  Utilizacao: 42.82% (capacidade efetiva: 6746.39)
+============================================================
+A MMU 1 do municipio Macapá faz a seguinte rota:
+  Macapá (base)
+  Pedra Branca do Amapari (529/529)
+  Serra do Navio (286/286)
+  Ferreira Gomes (349/349)
+  Tartarugalzinho (737/737)
+  Amapá (424/424)
+  Calçoene (470/470)
+  Pracuúba (173/173)
+  Cutias (247/247)
+  Itaubal (226/226)
+  Macapá (base)
+Distância: 921.53 km  |  Utilizacao: 51.66% (capacidade efetiva: 6660.56)
+============================================================
+A MMU 1 do municipio Oiapoque faz a seguinte rota:
+  Oiapoque (base)
+  Oiapoque (1095/1095)
+  Oiapoque (base)
+Distância: 0.00 km  |  Utilizacao: 16.21% (capacidade efetiva: 6754.00)
+============================================================
+A MMU 1 do municipio Porto Grande faz a seguinte rota:
+  Porto Grande (base)
+  Porto Grande (1001/1001)
+  Porto Grande (base)
+Distância: 0.00 km  |  Utilizacao: 14.82% (capacidade efetiva: 6754.00)
+============================================================
+
+SOLUCAO VIAVEL: todas as restricoes foram satisfeitas.
+

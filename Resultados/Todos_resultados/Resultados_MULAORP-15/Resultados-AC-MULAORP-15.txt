@@ -1,0 +1,100 @@
+Version identifier: 20.1.0.0 | 2020-11-10 | 9bedb6d68
+CPXPARAM_Threads                                 1
+CPXPARAM_TimeLimit                               3600
+Tried aggregator 2 times.
+MIP Presolve eliminated 9058 rows and 4627 columns.
+MIP Presolve modified 50 coefficients.
+Aggregator did 199 substitutions.
+Reduced MIP has 2028 rows, 1321 columns, and 7061 nonzeros.
+Reduced MIP has 535 binaries, 85 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.03 sec. (13.55 ticks)
+Found incumbent of value 12915.000000 after 0.05 sec. (22.42 ticks)
+Probing fixed 0 vars, tightened 8 bounds.
+Probing time = 0.01 sec. (4.03 ticks)
+Tried aggregator 1 time.
+Detecting symmetries...
+MIP Presolve modified 70 coefficients.
+Reduced MIP has 2028 rows, 1321 columns, and 7057 nonzeros.
+Reduced MIP has 535 binaries, 85 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.01 sec. (5.29 ticks)
+Probing fixed 0 vars, tightened 334 bounds.
+Probing time = 0.01 sec. (5.49 ticks)
+Clique table members: 688.
+MIP emphasis: balance optimality and feasibility.
+MIP search method: dynamic search.
+Parallel mode: none, using 1 thread.
+Root relaxation solution time = 0.01 sec. (3.95 ticks)
+
+        Nodes                                         Cuts/
+   Node  Left     Objective  IInf  Best Integer    Best Bound    ItCnt     Gap
+
+*     0+    0                        12915.0000    72905.0000           464.50%
+      0     0    24913.0000     8    12915.0000    24913.0000      252   92.90%
+*     0+    0                        24913.0000    24913.0000             0.00%
+      0     0        cutoff          24913.0000    24913.0000      252    0.00%
+Elapsed time = 0.10 sec. (47.75 ticks, tree = 0.01 MB, solutions = 2)
+
+Root node processing (before b&c):
+  Real time             =    0.10 sec. (48.00 ticks)
+Sequential b&c:
+  Real time             =    0.00 sec. (0.00 ticks)
+                          ------------
+Total (root+branch&cut) =    0.10 sec. (48.00 ticks)
+Demanda total do estado:  24913
+Capacidade de atendimento = 33790
+Demanda provavelmente atendida = 24913.000000
+Demanda maxima possivel de atender = 24913
+
+
+
+
+Distancia da rota realizada pela MMU do deposito Brasiléia: 304.620605
+Distancia da rota realizada pela MMU do deposito Cruzeiro do Sul: 443.751007
+Distancia da rota realizada pela MMU do deposito Rio Branco: 370.660431
+Distancia da rota realizada pela MMU do deposito Sena Madureira: 641.294312
+Distancia da rota realizada pela MMU do deposito Tarauacá: 193.903000
+Distancia total: 1954.229248
+
+
+A carreta da municipio Brasiléia faz a seguinte rota: 
+
+Epitaciolândia(1004.000000/1004.000000)
+Assis Brasil(346.000000/346.000000)
+Brasiléia(1385.000000/1385.000000)
+Xapuri(957.000000/957.000000)
+taxa de utilizacao da MMU: 54.631550%
+-------------------------------------------
+A carreta da municipio Cruzeiro do Sul faz a seguinte rota: 
+
+Porto Walter(295.000000/295.000000)
+Marechal Thaumaturgo(494.000000/494.000000)
+Cruzeiro do Sul(4076.000000/4076.000000)
+Jordão(178.000000/178.000000)
+Rodrigues Alves(635.000000/635.000000)
+Mâncio Lima(827.000000/827.000000)
+taxa de utilizacao da MMU: 96.256287%
+-------------------------------------------
+A carreta da municipio Rio Branco faz a seguinte rota: 
+
+Capixaba(676.000000/676.000000)
+Porto Acre(986.000000/986.000000)
+Rio Branco(3957.000000/3957.000000)
+Plácido de Castro(1094.000000/1094.000000)
+taxa de utilizacao da MMU: 99.334122%
+-------------------------------------------
+A carreta da municipio Sena Madureira faz a seguinte rota: 
+
+Senador Guiomard(1290.000000/1290.000000)
+Acrelândia(781.000000/781.000000)
+Bujari(563.000000/563.000000)
+Sena Madureira(1975.000000/1975.000000)
+Manoel Urbano(370.000000/370.000000)
+taxa de utilizacao da MMU: 73.675644%
+-------------------------------------------
+A carreta da municipio Tarauacá faz a seguinte rota: 
+
+Feijó(1302.000000/1302.000000)
+Tarauacá(1522.000000/1522.000000)
+Santa Rosa do Purus(200.000000/200.000000)
+taxa de utilizacao da MMU: 44.746964%
+-------------------------------------------

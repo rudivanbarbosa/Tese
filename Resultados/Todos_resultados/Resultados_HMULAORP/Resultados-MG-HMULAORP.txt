@@ -1,0 +1,1496 @@
+Abaeté tem 2 mamografos fixos e atende os municipios:
+
+Abaeté (2137/2137) 
+Biquinhas (251/251) 
+Cedro do Abaeté (100/100) 
+Dores do Indaiá (1298/1298) 
+Martinho Campos (1115/1115) 
+Paineiras (447/447) 
+Pompéu (2366/2366) 
+Quartel Geral (284/284) 
+Taxa de utilizacao 59.1743%
+
+-------------------------------------------------
+Águas Formosas tem 1 mamografos fixos e atende os municipios:
+
+Águas Formosas (1320/1320) 
+Bertópolis (281/281) 
+Crisólita (405/405) 
+Fronteira dos Vales (330/330) 
+Machacalis (472/472) 
+Pavão (592/592) 
+Santa Helena de Minas (382/382) 
+Umburatiba (184/184) 
+Taxa de utilizacao 58.686%
+
+-------------------------------------------------
+Além Paraíba tem 1 mamografos fixos e atende os municipios:
+
+Além Paraíba (3125/3125) 
+Chiador (229/229) 
+Estrela Dalva (206/206) 
+Mar de Espanha (1078/1078) 
+Pirapetinga (914/914) 
+Santo Antônio do Aventureiro (317/317) 
+Senador Cortes (141/141) 
+Volta Grande (428/428) 
+Taxa de utilizacao 95.2649%
+
+-------------------------------------------------
+Alfenas tem 3 mamografos fixos e atende os municipios:
+
+Alfenas (6890/6890) 
+Areado (1233/1233) 
+Campo do Meio (1033/1033) 
+Campos Gerais (2312/2312) 
+Divisa Nova (432/432) 
+Fama (245/245) 
+Machado (37/3354) 
+Paraguaçu (1759/1759) 
+Serrania (608/608) 
+Taxa de utilizacao 71.7619%
+
+-------------------------------------------------
+Almenara tem 2 mamografos fixos e atende os municipios:
+
+Almenara (3039/3039) 
+Bandeira (397/397) 
+Jacinto (906/906) 
+Jequitinhonha (1743/1743) 
+Rubim (780/780) 
+Taxa de utilizacao 50.7917%
+
+-------------------------------------------------
+Alvinópolis tem 1 mamografos fixos e atende os municipios:
+
+Acaiaca (349/349) 
+Alvinópolis (1298/1298) 
+Barra Longa (497/497) 
+Catas Altas (441/441) 
+Dom Silvério (532/532) 
+Rio Doce (243/243) 
+Santa Cruz do Escalvado (412/412) 
+Sem-Peixe (236/236) 
+Taxa de utilizacao 59.3075%
+
+-------------------------------------------------
+Cachoeira de Pajeú tem 1 mamografos fixos e atende os municipios:
+
+Águas Vermelhas (941/941) 
+Cachoeira de Pajeú (682/682) 
+Curral de Dentro (507/507) 
+Divisa Alegre (424/424) 
+Medina (1453/1453) 
+Pedra Azul (1726/1726) 
+Santa Cruz de Salinas (299/299) 
+Taxa de utilizacao 89.2572%
+
+-------------------------------------------------
+Araçuaí tem 1 mamografos fixos e atende os municipios:
+
+Araçuaí (2572/2572) 
+Berilo (391/825) 
+Coronel Murta (640/640) 
+Francisco Badaró (723/723) 
+Itinga (931/931) 
+Jenipapo de Minas (443/443) 
+Virgem da Lapa (1058/1058) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Araguari tem 2 mamografos fixos e atende os municipios:
+
+Araguari (10249/10249) 
+Cascalho Rico (260/260) 
+Indianópolis (489/489) 
+Taxa de utilizacao 81.3702%
+
+-------------------------------------------------
+Araporã tem 1 mamografos fixos e atende os municipios:
+
+Araporã (454/454) 
+Centralina (846/846) 
+Tupaciguara (2174/2174) 
+Taxa de utilizacao 51.4057%
+
+-------------------------------------------------
+Araxá tem 2 mamografos fixos e atende os municipios:
+
+Araxá (8661/8661) 
+Perdizes (1075/1075) 
+Tapira (364/364) 
+Taxa de utilizacao 74.7263%
+
+-------------------------------------------------
+Baependi tem 2 mamografos fixos e atende os municipios:
+
+Aiuruoca (546/546) 
+Baependi (1624/1624) 
+Caxambu (2040/2040) 
+Conceição do Rio Verde (1030/1030) 
+Cruzília (1310/1310) 
+Minduri (350/350) 
+São Tomé das Letras (208/522) 
+Taxa de utilizacao 52.5895%
+
+-------------------------------------------------
+Barbacena tem 3 mamografos fixos e atende os municipios:
+
+Alfredo Vasconcelos (545/545) 
+Antônio Carlos (256/986) 
+Barbacena (12715/12715) 
+Desterro do Melo (262/262) 
+Ibertioga (420/420) 
+Taxa de utilizacao 70.0306%
+
+-------------------------------------------------
+Belo Horizonte tem 34 mamografos fixos e atende os municipios:
+
+Belo Horizonte (228401/228401) 
+São José da Lapa (1371/1862) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Betim tem 6 mamografos fixos e atende os municipios:
+
+Betim (32803/32803) 
+Brumadinho (2901/3340) 
+Igarapé (1861/3356) 
+Taxa de utilizacao 92.6433%
+
+-------------------------------------------------
+Bom Despacho tem 2 mamografos fixos e atende os municipios:
+
+Araújos (648/648) 
+Bom Despacho (4261/4261) 
+Leandro Ferreira (269/269) 
+Nova Serrana (1912/4655) 
+Taxa de utilizacao 52.4563%
+
+-------------------------------------------------
+Bom Jardim de Minas tem 1 mamografos fixos e atende os municipios:
+
+Andrelândia (1118/1118) 
+Arantina (266/266) 
+Bocaina de Minas (435/435) 
+Bom Jardim de Minas (616/616) 
+Carvalhos (419/419) 
+Liberdade (474/474) 
+Lima Duarte (1504/1504) 
+Olaria (162/162) 
+Passa Vinte (174/174) 
+Santa Rita de Jacutinga (418/418) 
+São Vicente de Minas (669/669) 
+Seritinga (159/159) 
+Serranos (149/149) 
+Taxa de utilizacao 97.1145%
+
+-------------------------------------------------
+Caetanópolis tem 1 mamografos fixos e atende os municipios:
+
+Araçaí (215/215) 
+Caetanópolis (1016/1016) 
+Cordisburgo (755/755) 
+Maravilhas (589/589) 
+Papagaios (1089/1089) 
+Paraopeba (1962/1962) 
+Taxa de utilizacao 83.2495%
+
+-------------------------------------------------
+Cambuí tem 3 mamografos fixos e atende os municipios:
+
+Bom Repouso (851/851) 
+Bueno Brandão (911/939) 
+Camanducaia (1674/1674) 
+Cambuí (2609/2609) 
+Consolação (144/144) 
+Córrego do Bom Jesus (356/356) 
+Estiva (973/973) 
+Extrema (2638/2638) 
+Gonçalves (376/376) 
+Itapeva (771/771) 
+Munhoz (502/502) 
+Paraisópolis (963/1739) 
+Sapucaí-Mirim (537/537) 
+Senador Amaral (364/364) 
+Tocos do Moji (384/384) 
+Toledo (472/472) 
+Taxa de utilizacao 71.6435%
+
+-------------------------------------------------
+Campanha tem 1 mamografos fixos e atende os municipios:
+
+Cambuquira (586/1099) 
+Campanha (1358/1358) 
+Cordislândia (32/268) 
+Elói Mendes (220/2260) 
+Jesuânia (119/421) 
+Lambari (1781/1781) 
+Monsenhor Paulo (646/646) 
+São Gonçalo do Sapucaí (2016/2016) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Campo Belo tem 1 mamografos fixos e atende os municipios:
+
+Campo Belo (4865/4865) 
+Cana Verde (474/474) 
+Candeias (1312/1312) 
+Santana do Jacaré (107/387) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Campos Altos tem 1 mamografos fixos e atende os municipios:
+
+Campos Altos (1057/1057) 
+Ibiá (1969/1969) 
+Medeiros (267/267) 
+Pratinha (318/318) 
+Santa Rosa da Serra (267/267) 
+Tapiraí (157/157) 
+Taxa de utilizacao 59.707%
+
+-------------------------------------------------
+Capelinha tem 2 mamografos fixos e atende os municipios:
+
+Água Boa (911/911) 
+Angelândia (530/530) 
+Aricanduva (338/338) 
+Capelinha (2312/2312) 
+Itamarandiba (2148/2148) 
+Setubinha (631/631) 
+Taxa de utilizacao 50.8286%
+
+-------------------------------------------------
+Carandaí tem 1 mamografos fixos e atende os municipios:
+
+Capela Nova (446/446) 
+Caranaíba (283/283) 
+Carandaí (2233/2233) 
+Casa Grande (180/180) 
+Dores de Campos (878/878) 
+Lagoa Dourada (751/949) 
+Ressaquinha (406/406) 
+Rio Espera (395/473) 
+Santana dos Montes (306/306) 
+Senhora dos Remédios (880/880) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Carangola tem 1 mamografos fixos e atende os municipios:
+
+Carangola (2876/2876) 
+Divino (1523/1523) 
+Espera Feliz (1435/1971) 
+Faria Lemos (272/272) 
+Tombos (652/652) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Caratinga tem 3 mamografos fixos e atende os municipios:
+
+Bom Jesus do Galho (1237/1237) 
+Caratinga (7288/7288) 
+Entre Folhas (430/430) 
+Imbé de Minas (506/506) 
+Inhapim (1828/1994) 
+Piedade de Caratinga (608/608) 
+Santa Bárbara do Leste (635/635) 
+Santa Rita de Minas (535/535) 
+São Sebastião do Anta (481/481) 
+Ubaporanga (955/955) 
+Vargem Alegre (542/542) 
+Vermelho Novo (367/367) 
+Taxa de utilizacao 76.0185%
+
+-------------------------------------------------
+Carmésia tem 1 mamografos fixos e atende os municipios:
+
+Carmésia (202/202) 
+Conceição do Mato Dentro (1209/1209) 
+Dom Joaquim (342/342) 
+Dores de Guanhães (397/397) 
+Ferros (813/813) 
+Morro do Pilar (248/248) 
+Passabém (145/145) 
+Santo Antônio do Rio Abaixo (153/153) 
+Taxa de utilizacao 51.9236%
+
+-------------------------------------------------
+Carmo do Rio Claro tem 1 mamografos fixos e atende os municipios:
+
+Alpinópolis (1579/1579) 
+Alterosa (1174/1174) 
+Carmo do Rio Claro (1757/1757) 
+Conceição da Aparecida (774/774) 
+Ilicínea (948/948) 
+Taxa de utilizacao 92.2166%
+
+-------------------------------------------------
+Cataguases tem 1 mamografos fixos e atende os municipios:
+
+Cataguases (6730/6730) 
+Dona Euzébia (28/563) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Coluna tem 1 mamografos fixos e atende os municipios:
+
+Coluna (611/611) 
+Frei Lagonegro (227/227) 
+Materlândia (275/335) 
+Paulistas (367/367) 
+Rio Vermelho (916/916) 
+São José do Jacuri (478/478) 
+São Pedro do Suaçuí (402/402) 
+São Sebastião do Maranhão (673/673) 
+Serra Azul de Minas (252/252) 
+Taxa de utilizacao 62.1634%
+
+-------------------------------------------------
+Congonhas tem 2 mamografos fixos e atende os municipios:
+
+Belo Vale (689/689) 
+Congonhas (4400/4400) 
+Itaverava (58/437) 
+Jeceaba (428/428) 
+Moeda (421/421) 
+Ouro Branco (1222/3081) 
+São Brás do Suaçuí (341/341) 
+Taxa de utilizacao 55.9263%
+
+-------------------------------------------------
+Conselheiro Lafaiete tem 2 mamografos fixos e atende os municipios:
+
+Conselheiro Lafaiete (11076/11076) 
+Cristiano Otoni (391/391) 
+Ouro Branco (1859/3081) 
+Queluzito (190/190) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Contagem tem 9 mamografos fixos e atende os municipios:
+
+Contagem (54305/54305) 
+Igarapé (1135/3356) 
+Mário Campos (1160/1160) 
+São Joaquim de Bicas (1939/1939) 
+Sarzedo (2283/2283) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Coronel Fabriciano tem 2 mamografos fixos e atende os municipios:
+
+Antônio Dias (713/713) 
+Belo Oriente (1493/1917) 
+Bugre (290/290) 
+Coronel Fabriciano (9355/9355) 
+Iapu (848/893) 
+Marliéria (339/339) 
+Naque (478/478) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Cristais tem 1 mamografos fixos e atende os municipios:
+
+Aguanil (393/393) 
+Boa Esperança (2674/3333) 
+Cristais (923/923) 
+Santana do Jacaré (280/387) 
+Taxa de utilizacao 63.1844%
+
+-------------------------------------------------
+Curvelo tem 2 mamografos fixos e atende os municipios:
+
+Corinto (1973/1973) 
+Curvelo (6526/6526) 
+Felixlândia (1239/1239) 
+Inimutaba (613/613) 
+Morro da Garça (199/199) 
+Presidente Juscelino (280/280) 
+Taxa de utilizacao 80.1273%
+
+-------------------------------------------------
+Datas tem 2 mamografos fixos e atende os municipios:
+
+Congonhas do Norte (370/370) 
+Datas (456/456) 
+Diamantina (3566/3566) 
+Gouveia (1010/1010) 
+Presidente Kubitschek (189/189) 
+Serro (1484/1484) 
+Taxa de utilizacao 52.3454%
+
+-------------------------------------------------
+Divinópolis tem 4 mamografos fixos e atende os municipios:
+
+Carmo do Cajuru (1819/1819) 
+Divinópolis (21058/21058) 
+Igaratinga (738/738) 
+Nova Serrana (977/4655) 
+Pedra do Indaiá (335/335) 
+Perdigão (697/697) 
+São Gonçalo do Pará (952/952) 
+São Sebastião do Oeste (456/456) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Esmeraldas tem 1 mamografos fixos e atende os municipios:
+
+Cachoeira da Prata (353/353) 
+Esmeraldas (5503/5503) 
+Fortuna de Minas (211/211) 
+Igarapé (154/3356) 
+Inhaúma (537/537) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Formiga tem 1 mamografos fixos e atende os municipios:
+
+Arcos (96/3538) 
+Córrego Fundo (498/498) 
+Formiga (6164/6164) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Frutal tem 2 mamografos fixos e atende os municipios:
+
+Campo Florido (469/469) 
+Comendador Gomes (223/223) 
+Fronteira (1100/1100) 
+Frutal (4625/4625) 
+Itapagipe (1215/1215) 
+Pirajuba (271/271) 
+Planura (784/784) 
+Taxa de utilizacao 64.272%
+
+-------------------------------------------------
+Governador Valadares tem 5 mamografos fixos e atende os municipios:
+
+Alpercata (587/587) 
+Capitão Andrade (414/414) 
+Engenheiro Caldas (869/869) 
+Frei Inocêncio (761/761) 
+Governador Valadares (23316/23316) 
+Jampruca (361/361) 
+Marilac (299/299) 
+Periquito (485/485) 
+Sobrália (375/459) 
+Tumiritinga (475/475) 
+Mathias Lobato (225/225) 
+Taxa de utilizacao 83.359%
+
+-------------------------------------------------
+Guanhães tem 2 mamografos fixos e atende os municipios:
+
+Braúnas (389/389) 
+Cantagalo (304/304) 
+Divinolândia de Minas (568/568) 
+Guanhães (2635/2635) 
+Materlândia (60/335) 
+Sabinópolis (1148/1148) 
+São João Evangelista (1223/1223) 
+Senhora do Porto (236/236) 
+Virginópolis (888/888) 
+Taxa de utilizacao 55.1273%
+
+-------------------------------------------------
+Guaxupé tem 1 mamografos fixos e atende os municipios:
+
+Guaranésia (1571/1571) 
+Guaxupé (4513/4513) 
+Juruaia (674/764) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Ibirité tem 2 mamografos fixos e atende os municipios:
+
+Brumadinho (439/3340) 
+Ibirité (13077/13077) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Iguatama tem 1 mamografos fixos e atende os municipios:
+
+Arcos (3442/3538) 
+Bambuí (2180/2180) 
+Iguatama (765/765) 
+Luz (371/1592) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Ipanema tem 1 mamografos fixos e atende os municipios:
+
+Chalé (463/463) 
+Conceição de Ipanema (371/371) 
+Ipanema (1694/1694) 
+Lajinha (895/1480) 
+Mutum (2099/2099) 
+Pocrane (740/740) 
+São José do Mantimento (219/219) 
+Taparuba (277/277) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Ipatinga tem 5 mamografos fixos e atende os municipios:
+
+Belo Oriente (424/1917) 
+Iapu (45/893) 
+Ipaba (1285/1285) 
+Ipatinga (22536/22536) 
+Jaguaraçu (268/268) 
+Joanésia (416/416) 
+Mesquita (457/457) 
+Santana do Paraíso (2441/2441) 
+Taxa de utilizacao 82.4859%
+
+-------------------------------------------------
+Itabira tem 3 mamografos fixos e atende os municipios:
+
+Barão de Cocais (2502/2502) 
+Bom Jesus do Amparo (485/485) 
+Itabira (10255/10255) 
+Itambé do Mato Dentro (188/188) 
+Nova União (483/483) 
+Nova Era (1218/1488) 
+Santa Bárbara (214/2453) 
+Santa Maria de Itabira (788/788) 
+São Gonçalo do Rio Abaixo (770/770) 
+Taxa de utilizacao 83.3728%
+
+-------------------------------------------------
+Itaguara tem 1 mamografos fixos e atende os municipios:
+
+Bonfim (695/695) 
+Cláudio (2088/2088) 
+Crucilândia (409/409) 
+Igarapé (206/3356) 
+Itaguara (1091/1091) 
+Passa Tempo (739/739) 
+Piedade dos Gerais (431/431) 
+Piracema (580/580) 
+Rio Manso (519/519) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Itaipé tem 2 mamografos fixos e atende os municipios:
+
+Caraí (1504/1504) 
+Catuji (404/404) 
+Itaipé (691/691) 
+Ladainha (1061/1061) 
+Novo Cruzeiro (1893/1893) 
+Padre Paraíso (1363/1363) 
+Taxa de utilizacao 51.169%
+
+-------------------------------------------------
+Itajubá tem 3 mamografos fixos e atende os municipios:
+
+Brazópolis (1207/1207) 
+Conceição das Pedras (234/234) 
+Delfim Moreira (357/690) 
+Itajubá (8136/8136) 
+Maria da Fé (1147/1147) 
+Pedralva (960/960) 
+Piranguçu (442/442) 
+Piranguinho (704/704) 
+São José do Alegre (360/360) 
+Wenceslau Braz (203/203) 
+Taxa de utilizacao 67.8209%
+
+-------------------------------------------------
+Itaúna tem 2 mamografos fixos e atende os municipios:
+
+Florestal (211/663) 
+Itatiaiuçu (847/847) 
+Itaúna (7977/7977) 
+Juatuba (2001/2001) 
+Mateus Leme (2480/2480) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Ituiutaba tem 2 mamografos fixos e atende os municipios:
+
+Cachoeira Dourada (220/220) 
+Canápolis (889/889) 
+Capinópolis (1278/1278) 
+Gurinhatã (540/540) 
+Ituiutaba (8775/8775) 
+Taxa de utilizacao 86.5789%
+
+-------------------------------------------------
+Iturama tem 1 mamografos fixos e atende os municipios:
+
+Carneirinho (784/784) 
+Iturama (2930/2930) 
+Limeira do Oeste (554/554) 
+São Francisco de Sales (458/458) 
+União de Minas (293/293) 
+Taxa de utilizacao 74.2675%
+
+-------------------------------------------------
+Janaúba tem 2 mamografos fixos e atende os municipios:
+
+Janaúba (5007/5007) 
+Nova Porteirinha (497/497) 
+Porteirinha (2944/2944) 
+Verdelândia (463/463) 
+Taxa de utilizacao 65.9293%
+
+-------------------------------------------------
+Januária tem 1 mamografos fixos e atende os municipios:
+
+Bonito de Minas (612/612) 
+Cônego Marinho (482/482) 
+Ibiracatu (229/333) 
+Januária (4579/4579) 
+Pedras de Maria da Cruz (856/856) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+João Monlevade tem 2 mamografos fixos e atende os municipios:
+
+Bela Vista de Minas (840/840) 
+João Monlevade (7329/7329) 
+Nova Era (270/1488) 
+Rio Piracicaba (1329/1329) 
+Santa Bárbara (2239/2453) 
+São Domingos do Prata (1509/1509) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+João Pinheiro tem 1 mamografos fixos e atende os municipios:
+
+João Pinheiro (3257/3257) 
+Lagoa Grande (658/658) 
+Taxa de utilizacao 57.9313%
+
+-------------------------------------------------
+Juiz de Fora tem 9 mamografos fixos e atende os municipios:
+
+Belmiro Braga (256/256) 
+Chácara (324/324) 
+Juiz de Fora (52925/52925) 
+Matias Barbosa (1306/1306) 
+Pequeri (292/292) 
+Santana do Deserto (357/357) 
+Simão Pereira (234/234) 
+Taxa de utilizacao 91.5688%
+
+-------------------------------------------------
+Lagoa da Prata tem 2 mamografos fixos e atende os municipios:
+
+Córrego Danta (272/272) 
+Japaraíba (317/317) 
+Lagoa da Prata (4173/4173) 
+Luz (1221/1592) 
+Moema (594/594) 
+Santo Antônio do Monte (2126/2126) 
+Taxa de utilizacao 64.3904%
+
+-------------------------------------------------
+Lavras tem 3 mamografos fixos e atende os municipios:
+
+Bom Sucesso (1573/1573) 
+Carmo da Cachoeira (919/919) 
+Ibituruna (220/220) 
+Ijaci (511/511) 
+Ingaí (214/214) 
+Itumirim (509/509) 
+Itutinga (346/346) 
+Lavras (8937/8937) 
+Luminárias (418/418) 
+Nazareno (674/674) 
+Nepomuceno (2188/2188) 
+Perdões (1838/1838) 
+Ribeirão Vermelho (365/365) 
+Santo Antônio do Amparo (1440/1472) 
+São Bento Abade (122/329) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Leopoldina tem 1 mamografos fixos e atende os municipios:
+
+Argirita (240/240) 
+Dona Euzébia (318/563) 
+Itamarati de Minas (401/401) 
+Laranjal (207/612) 
+Leopoldina (4631/4631) 
+Recreio (961/961) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Manga tem 1 mamografos fixos e atende os municipios:
+
+Itacarambi (1127/1127) 
+Manga (1290/1290) 
+Matias Cardoso (598/598) 
+Miravânia (294/294) 
+São João das Missões (551/551) 
+Taxa de utilizacao 57.1175%
+
+-------------------------------------------------
+Manhuaçu tem 1 mamografos fixos e atende os municipios:
+
+Manhuaçu (6508/6508) 
+Reduto (250/506) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Manhumirim tem 2 mamografos fixos e atende os municipios:
+
+Alto Caparaó (435/435) 
+Caiana (369/369) 
+Caparaó (338/338) 
+Durandé (538/538) 
+Espera Feliz (536/1971) 
+Lajinha (585/1480) 
+Luisburgo (436/436) 
+Manhumirim (1749/1749) 
+Martins Soares (586/586) 
+Alto Jequitibá (694/694) 
+Reduto (256/506) 
+Santana do Manhuaçu (605/605) 
+Simonésia (1261/1261) 
+Taxa de utilizacao 62.0598%
+
+-------------------------------------------------
+Matozinhos tem 2 mamografos fixos e atende os municipios:
+
+Baldim (697/697) 
+Capim Branco (811/811) 
+Funilândia (355/355) 
+Jaboticatubas (1740/1740) 
+Jequitibá (412/412) 
+Matozinhos (2942/2942) 
+Pedro Leopoldo (2195/5576) 
+Prudente de Morais (648/887) 
+Taxa de utilizacao 72.5067%
+
+-------------------------------------------------
+Minas Novas tem 1 mamografos fixos e atende os municipios:
+
+Berilo (434/825) 
+Chapada do Norte (956/956) 
+Leme do Prado (334/334) 
+Minas Novas (1932/1932) 
+Turmalina (1281/1281) 
+Veredinha (415/415) 
+Taxa de utilizacao 79.195%
+
+-------------------------------------------------
+Monte Azul tem 1 mamografos fixos e atende os municipios:
+
+Catuti (391/391) 
+Espinosa (2303/2303) 
+Gameleiras (392/392) 
+Mamonas (576/576) 
+Mato Verde (1026/1026) 
+Monte Azul (1822/1822) 
+Taxa de utilizacao 96.3303%
+
+-------------------------------------------------
+Monte Carmelo tem 2 mamografos fixos e atende os municipios:
+
+Abadia dos Dourados (600/600) 
+Coromandel (2427/2427) 
+Douradoquara (161/161) 
+Estrela do Sul (603/603) 
+Grupiara (122/122) 
+Iraí de Minas (504/504) 
+Monte Carmelo (4010/4010) 
+Romaria (317/317) 
+Taxa de utilizacao 64.6937%
+
+-------------------------------------------------
+Montes Claros tem 6 mamografos fixos e atende os municipios:
+
+Bocaiúva (3606/3606) 
+Francisco Sá (1767/1767) 
+Glaucilândia (234/234) 
+Juramento (326/326) 
+Montes Claros (30425/30425) 
+Taxa de utilizacao 89.6666%
+
+-------------------------------------------------
+Muriaé tem 3 mamografos fixos e atende os municipios:
+
+Antônio Prado de Minas (151/151) 
+Barão de Monte Alto (485/485) 
+Eugenópolis (919/919) 
+Laranjal (405/612) 
+Miradouro (849/849) 
+Miraí (1181/1181) 
+Muriaé (9301/9301) 
+Palma (557/557) 
+Patrocínio do Muriaé (498/498) 
+Pedra Dourada (175/175) 
+Rosário da Limeira (375/375) 
+Santana de Cataguases (363/363) 
+São Francisco do Glória (400/400) 
+São Sebastião da Vargem Alegre (230/230) 
+Vieiras (310/310) 
+Taxa de utilizacao 79.9004%
+
+-------------------------------------------------
+Muzambinho tem 1 mamografos fixos e atende os municipios:
+
+Arceburgo (776/776) 
+Bom Jesus da Penha (350/368) 
+Cabo Verde (991/991) 
+Juruaia (90/764) 
+Monte Belo (1069/1069) 
+Muzambinho (1806/1806) 
+Nova Resende (1201/1201) 
+São Pedro da União (406/406) 
+Taxa de utilizacao 98.979%
+
+-------------------------------------------------
+Nanuque tem 1 mamografos fixos e atende os municipios:
+
+Carlos Chagas (1510/1510) 
+Nanuque (3090/3090) 
+Serra dos Aimorés (590/590) 
+Taxa de utilizacao 76.7979%
+
+-------------------------------------------------
+Nova Lima tem 2 mamografos fixos e atende os municipios:
+
+Caeté (3583/3841) 
+Itabirito (1818/4087) 
+Nova Lima (8115/8115) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Oliveira tem 2 mamografos fixos e atende os municipios:
+
+Camacho (228/228) 
+Carmo da Mata (977/977) 
+Carmópolis de Minas (1518/1518) 
+Itapecerica (2028/2028) 
+Oliveira (3675/3675) 
+Santo Antônio do Amparo (32/1472) 
+São Francisco de Paula (556/556) 
+Taxa de utilizacao 66.6913%
+
+-------------------------------------------------
+Ouro Fino tem 2 mamografos fixos e atende os municipios:
+
+Albertina (228/228) 
+Andradas (1059/3580) 
+Borda da Mata (1658/1658) 
+Bueno Brandão (28/939) 
+Ibitiúra de Minas (293/293) 
+Inconfidentes (647/647) 
+Ipuiúna (863/863) 
+Jacutinga (2041/2041) 
+Monte Sião (1974/1974) 
+Ouro Fino (2952/2952) 
+Santa Rita de Caldas (805/805) 
+Senador José Bento (144/144) 
+Taxa de utilizacao 93.9035%
+
+-------------------------------------------------
+Ouro Preto tem 2 mamografos fixos e atende os municipios:
+
+Diogo de Vasconcelos (303/303) 
+Itabirito (2269/4087) 
+Itaverava (379/437) 
+Mariana (4453/4453) 
+Ouro Preto (6112/6112) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Paracatu tem 1 mamografos fixos e atende os municipios:
+
+Paracatu (6355/6355) 
+Taxa de utilizacao 94.0367%
+
+-------------------------------------------------
+Pará de Minas tem 2 mamografos fixos e atende os municipios:
+
+Conceição do Pará (450/450) 
+Florestal (452/663) 
+Nova Serrana (1766/4655) 
+Onça de Pitangui (237/237) 
+Pará de Minas (7641/7641) 
+Pequi (386/386) 
+Pitangui (2205/2205) 
+São José da Varginha (379/379) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Passos tem 2 mamografos fixos e atende os municipios:
+
+Bom Jesus da Penha (18/368) 
+Fortaleza de Minas (352/352) 
+Itaú de Minas (1494/1494) 
+Passos (9606/9606) 
+Pratápolis (801/801) 
+São João Batista do Glória (661/661) 
+São José da Barra (584/584) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Patos de Minas tem 3 mamografos fixos e atende os municipios:
+
+Guimarânia (623/623) 
+Lagoa Formosa (1542/1542) 
+Patos de Minas (13728/13728) 
+Presidente Olegário (1564/1564) 
+Taxa de utilizacao 86.1054%
+
+-------------------------------------------------
+Patrocínio tem 2 mamografos fixos e atende os municipios:
+
+Cruzeiro da Fortaleza (258/258) 
+Patrocínio (7004/7004) 
+Serra do Salitre (801/801) 
+Taxa de utilizacao 59.6552%
+
+-------------------------------------------------
+Pirapora tem 2 mamografos fixos e atende os municipios:
+
+Buritizeiro (1745/1745) 
+Pirapora (4228/4228) 
+Várzea da Palma (2775/2775) 
+Taxa de utilizacao 64.7233%
+
+-------------------------------------------------
+Piumhi tem 1 mamografos fixos e atende os municipios:
+
+Capitólio (762/762) 
+Doresópolis (118/118) 
+Guapé (1130/1130) 
+Pains (709/709) 
+Pimenta (726/726) 
+Piumhi (3039/3039) 
+Vargem Bonita (167/167) 
+Taxa de utilizacao 98.4167%
+
+-------------------------------------------------
+Poço Fundo tem 2 mamografos fixos e atende os municipios:
+
+Campestre (1680/1680) 
+Careaçu (514/514) 
+Carvalhópolis (306/306) 
+Cordislândia (236/268) 
+Espírito Santo do Dourado (328/397) 
+Machado (3317/3354) 
+Poço Fundo (1440/1440) 
+São João da Mata (248/248) 
+Silvianópolis (502/502) 
+Turvolândia (381/381) 
+Taxa de utilizacao 66.2326%
+
+-------------------------------------------------
+Poços de Caldas tem 3 mamografos fixos e atende os municipios:
+
+Andradas (2521/3580) 
+Bandeira do Sul (455/455) 
+Botelhos (1286/1286) 
+Caldas (1304/1304) 
+Poços de Caldas (14708/14708) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Ponte Nova tem 2 mamografos fixos e atende os municipios:
+
+Amparo do Serra (417/417) 
+Jequeri (29/1034) 
+Oratórios (375/375) 
+Ponte Nova (5306/5306) 
+Urucânia (660/815) 
+Taxa de utilizacao 50.2146%
+
+-------------------------------------------------
+Pouso Alegre tem 3 mamografos fixos e atende os municipios:
+
+Congonhal (1070/1070) 
+Espírito Santo do Dourado (69/397) 
+Heliodora (551/551) 
+Pouso Alegre (12377/12377) 
+Taxa de utilizacao 69.3844%
+
+-------------------------------------------------
+Presidente Bernardes tem 1 mamografos fixos e atende os municipios:
+
+Alto Rio Doce (942/942) 
+Brás Pires (388/388) 
+Catas Altas da Noruega (256/256) 
+Cipotânea (526/526) 
+Guaraciaba (883/883) 
+Lamim (270/270) 
+Piranga (1234/1234) 
+Porto Firme (149/937) 
+Presidente Bernardes (421/421) 
+Rio Espera (78/473) 
+Senador Firmino (700/700) 
+Senhora de Oliveira (452/452) 
+Taxa de utilizacao 93.208%
+
+-------------------------------------------------
+Resende Costa tem 1 mamografos fixos e atende os municipios:
+
+Desterro de Entre Rios (644/644) 
+Entre Rios de Minas (1304/1304) 
+Resende Costa (1051/1051) 
+São Tiago (892/892) 
+Taxa de utilizacao 57.5762%
+
+-------------------------------------------------
+Resplendor tem 1 mamografos fixos e atende os municipios:
+
+Aimorés (2125/2125) 
+Conselheiro Pena (1925/1925) 
+Goiabeira (269/269) 
+Itueta (514/514) 
+Resplendor (1423/1423) 
+Santa Rita do Itueto (432/432) 
+Taxa de utilizacao 98.9642%
+
+-------------------------------------------------
+Ribeirão das Neves tem 4 mamografos fixos e atende os municipios:
+
+Pedro Leopoldo (2640/5576) 
+Ribeirão das Neves (24392/24392) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Rio Casca tem 1 mamografos fixos e atende os municipios:
+
+Abre Campo (1104/1104) 
+Jequeri (1005/1034) 
+Piedade de Ponte Nova (315/315) 
+Raul Soares (2062/2062) 
+Rio Casca (1110/1110) 
+Santo Antônio do Grama (334/334) 
+São Pedro dos Ferros (673/673) 
+Urucânia (155/815) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Rio Paranaíba tem 1 mamografos fixos e atende os municipios:
+
+Arapuá (264/264) 
+Carmo do Paranaíba (2640/2640) 
+Rio Paranaíba (956/956) 
+São Gotardo (2523/2523) 
+Taxa de utilizacao 94.451%
+
+-------------------------------------------------
+Rio Pomba tem 1 mamografos fixos e atende os municipios:
+
+Astolfo Dutra (1179/1179) 
+Dona Euzébia (217/563) 
+Dores do Turvo (363/363) 
+Guarani (124/750) 
+Mercês (886/886) 
+Piraúba (939/939) 
+Rio Pomba (1529/1529) 
+Silveirânia (201/201) 
+Tabuleiro (343/343) 
+Visconde do Rio Branco (977/3399) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Sabará tem 2 mamografos fixos e atende os municipios:
+
+Caeté (258/3841) 
+Raposos (1387/1387) 
+Rio Acima (781/781) 
+Sabará (11090/11090) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Salinas tem 1 mamografos fixos e atende os municipios:
+
+Fruta de Leite (339/339) 
+Novorizonte (350/350) 
+Rubelita (424/424) 
+Salinas (3145/3145) 
+Taiobeiras (2417/2417) 
+Taxa de utilizacao 98.7718%
+
+-------------------------------------------------
+Santa Luzia tem 3 mamografos fixos e atende os municipios:
+
+Lagoa Santa (2530/5503) 
+Santa Luzia (16940/16940) 
+São José da Lapa (491/1862) 
+Taquaraçu de Minas (313/313) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Santa Margarida tem 1 mamografos fixos e atende os municipios:
+
+Caputira (708/708) 
+Fervedouro (729/729) 
+Matipó (1301/1301) 
+Orizânia (533/533) 
+Pedra Bonita (416/416) 
+Santa Margarida (1171/1171) 
+São João do Manhuaçu (760/760) 
+Sericita (499/499) 
+Taxa de utilizacao 90.5149%
+
+-------------------------------------------------
+Santa Rita do Sapucaí tem 1 mamografos fixos e atende os municipios:
+
+Cachoeira de Minas (945/945) 
+Conceição dos Ouros (870/870) 
+Natércia (421/421) 
+Paraisópolis (776/1739) 
+Santa Rita do Sapucaí (3348/3348) 
+São Sebastião da Bela Vista (398/398) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Santos Dumont tem 1 mamografos fixos e atende os municipios:
+
+Antônio Carlos (730/986) 
+Aracitaba (206/206) 
+Coronel Pacheco (288/288) 
+Ewbank da Câmara (306/306) 
+Oliveira Fortes (186/186) 
+Paiva (155/155) 
+Piau (256/256) 
+Santa Bárbara do Tugúrio (358/358) 
+Santos Dumont (4220/4220) 
+Taxa de utilizacao 99.2157%
+
+-------------------------------------------------
+São Francisco tem 2 mamografos fixos e atende os municipios:
+
+Brasília de Minas (2290/2290) 
+Luislândia (394/394) 
+Pintópolis (450/450) 
+São Francisco (3484/3484) 
+São Romão (699/699) 
+Taxa de utilizacao 54.1358%
+
+-------------------------------------------------
+São João da Ponte tem 1 mamografos fixos e atende os municipios:
+
+Ibiracatu (104/333) 
+Japonvar (533/533) 
+Lontra (623/623) 
+São João da Ponte (1666/1666) 
+Varzelândia (1189/1189) 
+Taxa de utilizacao 60.8908%
+
+-------------------------------------------------
+São João del Rei tem 3 mamografos fixos e atende os municipios:
+
+Barroso (1832/1832) 
+Conceição da Barra de Minas (313/313) 
+Coronel Xavier Chaves (286/286) 
+Lagoa Dourada (198/949) 
+Madre de Deus de Minas (448/448) 
+Piedade do Rio Grande (467/467) 
+Prados (765/765) 
+Ritápolis (467/467) 
+Santa Cruz de Minas (732/732) 
+São João del Rei (8522/8522) 
+Tiradentes (714/714) 
+Taxa de utilizacao 72.7237%
+
+-------------------------------------------------
+São João do Manteninha tem 1 mamografos fixos e atende os municipios:
+
+Central de Minas (623/623) 
+Cuparaque (383/383) 
+Divino das Laranjeiras (403/403) 
+Itabirinha (875/875) 
+Mantena (2315/2315) 
+Mendes Pimentel (550/550) 
+São Geraldo do Baixio (312/312) 
+São João do Manteninha (497/497) 
+Taxa de utilizacao 88.1622%
+
+-------------------------------------------------
+São João Nepomuceno tem 1 mamografos fixos e atende os municipios:
+
+Bicas (1332/1332) 
+Descoberto (412/412) 
+Goianá (392/392) 
+Guarani (626/750) 
+Guarará (341/341) 
+Maripá de Minas (254/254) 
+Rio Novo (763/763) 
+Rochedo de Minas (209/209) 
+São João Nepomuceno (2429/2429) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+São Lourenço tem 1 mamografos fixos e atende os municipios:
+
+Carmo de Minas (1128/1128) 
+Dom Viçoso (26/271) 
+Pouso Alto (560/560) 
+São Lourenço (4370/4370) 
+São Sebastião do Rio Verde (196/196) 
+Soledade de Minas (478/478) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+São Sebastião do Paraíso tem 2 mamografos fixos e atende os municipios:
+
+Cássia (1489/1489) 
+Itamogi (895/895) 
+Jacuí (644/644) 
+Monte Santo de Minas (1894/1894) 
+São Sebastião do Paraíso (5826/5826) 
+São Tomás de Aquino (519/519) 
+Taxa de utilizacao 83.3605%
+
+-------------------------------------------------
+Sete Lagoas tem 3 mamografos fixos e atende os municipios:
+
+Prudente de Morais (239/887) 
+Sete Lagoas (20035/20035) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Tarumirim tem 1 mamografos fixos e atende os municipios:
+
+Alvarenga (311/311) 
+Dom Cavati (471/471) 
+Fernandes Tourinho (292/292) 
+Inhapim (166/1994) 
+Itanhomi (1023/1023) 
+São Domingos das Dores (381/381) 
+São João do Oriente (639/639) 
+Sobrália (84/459) 
+Tarumirim (1104/1104) 
+Taxa de utilizacao 66.1586%
+
+-------------------------------------------------
+Teófilo Otoni tem 3 mamografos fixos e atende os municipios:
+
+Campanário (305/305) 
+Frei Gaspar (377/377) 
+Itambacuri (1666/1666) 
+Ouro Verde de Minas (389/389) 
+Poté (1185/1185) 
+Teófilo Otoni (10918/10918) 
+Taxa de utilizacao 73.1972%
+
+-------------------------------------------------
+Timóteo tem 2 mamografos fixos e atende os municipios:
+
+Córrego Novo (213/213) 
+Dionísio (671/671) 
+Pingo-d'Água (386/386) 
+São José do Goiabal (486/486) 
+Timóteo (7930/7930) 
+Taxa de utilizacao 71.6632%
+
+-------------------------------------------------
+Três Corações tem 2 mamografos fixos e atende os municipios:
+
+Cambuquira (513/1099) 
+Jesuânia (302/421) 
+São Bento Abade (207/329) 
+São Tomé das Letras (314/522) 
+Três Corações (6245/6245) 
+Taxa de utilizacao 56.0891%
+
+-------------------------------------------------
+Três Pontas tem 1 mamografos fixos e atende os municipios:
+
+Boa Esperança (659/3333) 
+Coqueiral (763/763) 
+Santana da Vargem (602/602) 
+Três Pontas (4734/4734) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Ubá tem 2 mamografos fixos e atende os municipios:
+
+Divinésia (299/299) 
+Guidoval (638/638) 
+Rodeiro (561/561) 
+Tocantins (1394/1394) 
+Ubá (9070/9070) 
+Visconde do Rio Branco (1554/3399) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Uberaba tem 5 mamografos fixos e atende os municipios:
+
+Água Comprida (169/169) 
+Conceição das Alagoas (1595/1595) 
+Conquista (559/559) 
+Delta (416/416) 
+Uberaba (27928/27928) 
+Veríssimo (323/323) 
+Taxa de utilizacao 91.7135%
+
+-------------------------------------------------
+Uberlândia tem 9 mamografos fixos e atende os municipios:
+
+Uberlândia (57304/57304) 
+Taxa de utilizacao 94.2159%
+
+-------------------------------------------------
+Unaí tem 2 mamografos fixos e atende os municipios:
+
+Cabeceira Grande (510/510) 
+Unaí (6350/6350) 
+Taxa de utilizacao 50.7547%
+
+-------------------------------------------------
+Varginha tem 2 mamografos fixos e atende os municipios:
+
+Elói Mendes (2040/2260) 
+Varginha (11476/11476) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Vespasiano tem 2 mamografos fixos e atende os municipios:
+
+Confins (553/553) 
+Lagoa Santa (2973/5503) 
+Pedro Leopoldo (741/5576) 
+Vespasiano (9249/9249) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Viçosa tem 3 mamografos fixos e atende os municipios:
+
+Araponga (573/573) 
+Cajuri (316/316) 
+Canaã (369/369) 
+Coimbra (617/617) 
+Ervália (1421/1421) 
+Guiricema (706/706) 
+Paula Cândido (744/744) 
+Pedra do Anta (261/261) 
+Porto Firme (788/937) 
+São Geraldo (964/964) 
+São Miguel do Anta (570/570) 
+Teixeiras (1093/1093) 
+Viçosa (7003/7003) 
+Visconde do Rio Branco (868/3399) 
+Taxa de utilizacao 80.364%
+
+-------------------------------------------------
+Virgínia tem 1 mamografos fixos e atende os municipios:
+
+Cristina (839/839) 
+Delfim Moreira (333/690) 
+Dom Viçoso (245/271) 
+Itamonte (1251/1251) 
+Itanhandu (1310/1310) 
+Marmelópolis (254/254) 
+Olímpio Noronha (241/241) 
+Passa Quatro (1450/1450) 
+Virgínia (764/764) 
+Taxa de utilizacao 98.9494%
+
+-------------------------------------------------
+
+Cobertura possivel 1664354 exames
+
+
+
+Cobertura provavel de 1580648.384646 exames
+
+Distância da rota realizada pela MMU 1 da sede de MMUs Belo Horizonte: 828.296600
+Distância da rota realizada pela MMU 1 da sede de MMUs Ipatinga: 433.395700
+Distância da rota realizada pela MMU 1 da sede de MMUs Juiz de Fora: 504.446300
+Distância da rota realizada pela MMU 1 da sede de MMUs Montes Claros: 622.794800
+Distância da rota realizada pela MMU 1 da sede de MMUs Patos de Minas: 565.472900
+Distância da rota realizada pela MMU 1 da sede de MMUs Uberlândia: 376.465600
+Distância total: 3330.871900
+
+
+============================================================
+ROTAS DAS MMUs (exames realizados pela MMU / demanda do municipio)
+============================================================
+A MMU 1 do municipio Belo Horizonte faz a seguinte rota:
+  Belo Horizonte (base)
+  Santana do Riacho (366/366)
+  Santana de Pirapama (632/632)
+  Monjolos (161/161)
+  Santo Hipólito (261/261)
+  Augusto de Lima (368/368)
+  Buenópolis (777/777)
+  Joaquim Felício (333/333)
+  Engenheiro Navarro (523/523)
+  Francisco Dumont (319/319)
+  Jequitaí (603/603)
+  Claro dos Poções (588/588)
+  São João da Lagoa (344/344)
+  Lagoa dos Patos (250/250)
+  Ibiaí (535/535)
+  Ponto Chique (251/251)
+  Campo Azul (250/250)
+Distância: 828.30 km  |  Utilizacao: 98.83% (capacidade efetiva: 6638.78)
+============================================================
+A MMU 1 do municipio Ipatinga faz a seguinte rota:
+  Ipatinga (base)
+  Açucena (713/713)
+  Gonzaga (455/455)
+  Santa Efigênia de Minas (327/327)
+  Sardoá (450/450)
+  São Geraldo da Piedade (334/334)
+  Coroaci (744/744)
+  Virgolândia (442/442)
+  Nacip Raydan (222/222)
+  São José da Safira (255/255)
+  Peçanha (1174/1174)
+  José Raydan (330/330)
+  Santa Maria do Suaçuí (1047/1047)
+Distância: 433.40 km  |  Utilizacao: 97.18% (capacidade efetiva: 6681.11)
+============================================================
+A MMU 1 do municipio Juiz de Fora faz a seguinte rota:
+  Juiz de Fora (base)
+  Santa Bárbara do Monte Verde (252/252)
+  Rio Preto (496/496)
+  Pedro Teixeira (137/137)
+  Bias Fortes (294/294)
+  Santa Rita de Ibitipoca (285/285)
+  Santana do Garambéu (192/192)
+  Carrancas (351/351)
+  Alagoa (238/238)
+Distância: 504.45 km  |  Utilizacao: 33.55% (capacidade efetiva: 6692.37)
+============================================================
+A MMU 1 do municipio Montes Claros faz a seguinte rota:
+  Montes Claros (base)
+  Capitão Enéas (914/914)
+  Mirabela (962/962)
+  Patis (368/368)
+  Ubaí (738/738)
+  Icaraí de Minas (639/639)
+  Santa Fé de Minas (245/245)
+  Brasilândia de Minas (926/926)
+  Bonfinópolis de Minas (458/458)
+  Riachinho (575/575)
+  Urucuia (849/849)
+Distância: 622.79 km  |  Utilizacao: 99.96% (capacidade efetiva: 6676.48)
+============================================================
+A MMU 1 do municipio Patos de Minas faz a seguinte rota:
+  Patos de Minas (base)
+  Varjão de Minas (406/406)
+  São Gonçalo do Abaeté (541/541)
+  Três Marias (2513/2513)
+  Morada Nova de Minas (738/738)
+  Estrela do Indaiá (327/327)
+  Serra da Saudade (64/64)
+  Matutina (375/375)
+  Tiros (576/576)
+Distância: 565.47 km  |  Utilizacao: 82.83% (capacidade efetiva: 6688.30)
+============================================================
+A MMU 1 do municipio Uberlândia faz a seguinte rota:
+  Uberlândia (base)
+  Monte Alegre de Minas (1708/1708)
+  Prata (2099/2099)
+  Campina Verde (1778/1778)
+  Ipiaçu (343/343)
+Distância: 376.47 km  |  Utilizacao: 88.25% (capacidade efetiva: 6716.90)
+============================================================
+
+SOLUCAO VIAVEL: todas as restricoes foram satisfeitas.
+

@@ -1,0 +1,108 @@
+Version identifier: 20.1.0.0 | 2020-11-10 | 9bedb6d68
+CPXPARAM_Threads                                 1
+CPXPARAM_TimeLimit                               3600
+Tried aggregator 2 times.
+MIP Presolve eliminated 437 rows and 456 columns.
+MIP Presolve modified 20 coefficients.
+Aggregator did 12 substitutions.
+Reduced MIP has 51 rows, 48 columns, and 169 nonzeros.
+Reduced MIP has 30 binaries, 0 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.00 sec. (0.63 ticks)
+Found incumbent of value 1190.097700 after 0.00 sec. (0.75 ticks)
+Probing time = 0.00 sec. (0.05 ticks)
+Tried aggregator 1 time.
+Detecting symmetries...
+Reduced MIP has 51 rows, 48 columns, and 169 nonzeros.
+Reduced MIP has 30 binaries, 0 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.00 sec. (0.11 ticks)
+Probing time = 0.00 sec. (0.05 ticks)
+Clique table members: 25.
+MIP emphasis: balance optimality and feasibility.
+MIP search method: dynamic search.
+Parallel mode: none, using 1 thread.
+Root relaxation solution time = 0.00 sec. (0.07 ticks)
+
+        Nodes                                         Cuts/
+   Node  Left     Objective  IInf  Best Integer    Best Bound    ItCnt     Gap
+
+*     0+    0                         1190.0977      316.0260            73.45%
+      0     0      647.3911     6     1190.0977      647.3911       14   45.60%
+*     0+    0                          706.3432      647.3911             8.35%
+*     0     0      integral     0      680.5396       Cuts: 6       19    0.00%
+      0     0        cutoff            680.5396      680.5396       19    0.00%
+Elapsed time = 0.00 sec. (1.40 ticks, tree = 0.01 MB, solutions = 3)
+
+Implied bound cuts applied:  2
+Flow cuts applied:  1
+Mixed integer rounding cuts applied:  1
+
+Root node processing (before b&c):
+  Real time             =    0.00 sec. (1.42 ticks)
+Sequential b&c:
+  Real time             =    0.00 sec. (0.00 ticks)
+                          ------------
+Total (root+branch&cut) =    0.00 sec. (1.42 ticks)
+Demanda total do estado:  31315
+Distancia total = 681
+Demanda atendida pelos mamografos fixos = 23445
+Demanda atendida pelas MMUs = 7870
+-------------------------------------------------------------
+Boa Vista tem 4 mamografos alocados e atende as seguintes cidades: 
+Boa Vista(22475)
+Cantá(970)
+Taxa de utilizacao: 87%
+Distancia total ate a sede: 27
+Distancia media: 27
+
+
+A carreta da cidade Amajari faz a seguinte rota: 
+
+Amajari(481)
+Alto Alegre(645)
+Taxa de utilizacao da MMU: 17%
+Distancia da rota da MMU: 126
+-------------------------------------------
+A carreta da cidade Boa Vista faz a seguinte rota: 
+
+Uiramutã(269)
+Taxa de utilizacao da MMU: 4%
+Distancia da rota da MMU: 316
+-------------------------------------------
+A carreta da cidade Bonfim faz a seguinte rota: 
+
+Bonfim(561)
+Taxa de utilizacao da MMU: 8%
+Distancia da rota da MMU: 0
+-------------------------------------------
+A carreta da cidade Caracaraí faz a seguinte rota: 
+
+Caracaraí(1001)
+Iracema(538)
+Mucajaí(822)
+Taxa de utilizacao da MMU: 35%
+Distancia da rota da MMU: 82
+-------------------------------------------
+A carreta da cidade Normandia faz a seguinte rota: 
+
+Normandia(342)
+Taxa de utilizacao da MMU: 5%
+Distancia da rota da MMU: 0
+-------------------------------------------
+A carreta da cidade Pacaraima faz a seguinte rota: 
+
+Pacaraima(713)
+Taxa de utilizacao da MMU: 11%
+Distancia da rota da MMU: 0
+-------------------------------------------
+A carreta da cidade Rorainópolis faz a seguinte rota: 
+
+Rorainópolis(1268)
+São Luiz(396)
+São João da Baliza(357)
+Caroebe(477)
+Taxa de utilizacao da MMU: 37%
+Distancia da rota da MMU: 128
+-------------------------------------------
+
+
+Distancia total das rotas: 653

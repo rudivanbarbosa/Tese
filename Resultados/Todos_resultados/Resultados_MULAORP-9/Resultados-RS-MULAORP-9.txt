@@ -1,0 +1,1140 @@
+Version identifier: 20.1.0.0 | 2020-11-10 | 9bedb6d68
+CPXPARAM_Threads                                 1
+CPXPARAM_TimeLimit                               3600
+Presolve has eliminated 98200015 rows and 99512727 columns...
+Presolve has improved bounds 347587 times...
+Presolve has eliminated 106516271 rows and 100444847 columns...
+Presolve has improved bounds 347601 times...
+Aggregator has done 6642 substitutions...
+Aggregator has done 6642 substitutions...
+Aggregator has done 6645 substitutions...
+Tried aggregator 3 times.
+Aggregator has done 6645 substitutions...
+MIP Presolve eliminated 106516283 rows and 100444847 columns.
+MIP Presolve modified 265035 coefficients.
+Aggregator did 6645 substitutions.
+Reduced MIP has 402030 rows, 528975 columns, and 2379512 nonzeros.
+Reduced MIP has 264939 binaries, 4046 generals, 0 SOSs, and 0 indicators.
+Presolve time = 240.75 sec. (101031.15 ticks)
+Found incumbent of value 135581.000000 after 269.81 sec. (112350.68 ticks)
+Probing fixed 1960 vars, tightened 1960 bounds.
+Probing time = 28.55 sec. (8788.52 ticks)
+Tried aggregator 1 time.
+Detecting symmetries...
+MIP Presolve eliminated 3490 rows and 3947 columns.
+MIP Presolve modified 1875 coefficients.
+Reduced MIP has 398540 rows, 525028 columns, and 2360771 nonzeros.
+Reduced MIP has 262954 binaries, 4044 generals, 0 SOSs, and 0 indicators.
+Presolve time = 7.17 sec. (2288.04 ticks)
+Probing time = 0.51 sec. (118.15 ticks)
+Clique table members: 1589100.
+MIP emphasis: balance optimality and feasibility.
+MIP search method: dynamic search.
+Parallel mode: none, using 1 thread.
+Root relaxation solution time = 61.94 sec. (42546.41 ticks)
+
+        Nodes                                         Cuts/
+   Node  Left     Objective  IInf  Best Integer    Best Bound    ItCnt     Gap
+
+*     0+    0                       135581.0000   1.12255e+07              --- 
+      0     0   989343.0000   405   135581.0000   989343.0000    54128  629.71%
+      0     0   989343.0000   558   135581.0000     Cuts: 213    88528  629.71%
+      0     0   989343.0000   489   135581.0000     Cuts: 143   120869  629.71%
+      0     0   989343.0000   664   135581.0000     Cuts: 215   171014  629.71%
+*     0+    0                       959271.0000   989343.0000             3.13%
+*     0+    0                       966478.0000   989343.0000             2.37%
+*     0+    0                       970605.0000   989343.0000             1.93%
+Heuristic still looking.
+Detecting symmetries...
+      0     2   989343.0000   315   970605.0000   989343.0000   171014    1.93%
+Elapsed time = 1628.55 sec. (775800.27 ticks, tree = 0.01 MB, solutions = 4)
+      1     3   989343.0000   329   970605.0000   989343.0000   172350    1.93%
+      3     5   989343.0000   452   970605.0000   989343.0000   174955    1.93%
+      5     7   989343.0000   706   970605.0000   989343.0000   296450    1.93%
+      6     8   989343.0000   521   970605.0000   989343.0000   352038    1.93%
+      7     9   989343.0000   553   970605.0000   989343.0000   410706    1.93%
+      8    10   989343.0000   519   970605.0000   989343.0000   410719    1.93%
+      9    11   989343.0000   482   970605.0000   989343.0000   425425    1.93%
+     10    12   989343.0000   759   970605.0000   989343.0000   433136    1.93%
+     11    13   989343.0000   466   970605.0000   989343.0000   433963    1.93%
+     12    14   989343.0000   471   970605.0000   989343.0000   435823    1.93%
+Elapsed time = 2327.55 sec. (1077890.85 ticks, tree = 8.06 MB, solutions = 4)
+     13    15   989343.0000   590   970605.0000   989343.0000   490364    1.93%
+     15    17   989343.0000   534   970605.0000   989343.0000   490825    1.93%
+     16    18   989343.0000   349   970605.0000   989343.0000   494537    1.93%
+     18    20   989343.0000   518   970605.0000   989343.0000   540326    1.93%
+     20    22   989343.0000   407   970605.0000   989343.0000   587286    1.93%
+     22    24   989343.0000   320   970605.0000   989343.0000   593361    1.93%
+     23    25   989343.0000   296   970605.0000   989343.0000   595035    1.93%
+     24    26   989343.0000   291   970605.0000   989343.0000   595155    1.93%
+     25    27   989343.0000   222   970605.0000   989343.0000   614314    1.93%
+     26    28   989343.0000   221   970605.0000   989343.0000   614851    1.93%
+Elapsed time = 2771.56 sec. (1324838.88 ticks, tree = 11.02 MB, solutions = 4)
+     27    29   989343.0000   264   970605.0000   989343.0000   615473    1.93%
+     29    27    infeasible         970605.0000   989343.0000   617310    1.93%
+     30    28   989343.0000   247   970605.0000   989343.0000   617344    1.93%
+     32    30   989343.0000   212   970605.0000   989343.0000   619150    1.93%
+     33    31   989343.0000   212   970605.0000   989343.0000   620634    1.93%
+     35    33   989343.0000   204   970605.0000   989343.0000   620794    1.93%
+     37    33   989343.0000   227   970605.0000   989343.0000   621610    1.93%
+     38    34   989343.0000   218   970605.0000   989343.0000   622184    1.93%
+     39    33    infeasible         970605.0000   989343.0000   624828    1.93%
+     40    34   989343.0000   218   970605.0000   989343.0000   625838    1.93%
+Elapsed time = 3009.93 sec. (1454318.16 ticks, tree = 12.25 MB, solutions = 4)
+     41    35   989343.0000   233   970605.0000   989343.0000   636318    1.93%
+     43    37   989343.0000   257   970605.0000   989343.0000   637412    1.93%
+     45    39   989343.0000   428   970605.0000   989343.0000   641052    1.93%
+     48    42   989343.0000   222   970605.0000   989343.0000   642629    1.93%
+     50    44   989343.0000   223   970605.0000   989343.0000   643775    1.93%
+     51    45   989343.0000   242   970605.0000   989343.0000   646278    1.93%
+     53    47   989343.0000   231   970605.0000   989343.0000   648313    1.93%
+     55    47    infeasible         970605.0000   989343.0000   651098    1.93%
+     59    51   989343.0000   243   970605.0000   989343.0000   653081    1.93%
+     61    53   989311.0437   246   970605.0000   989343.0000   659690    1.93%
+Elapsed time = 3044.13 sec. (1471762.38 ticks, tree = 16.18 MB, solutions = 4)
+     63    55   989311.0437   242   970605.0000   989343.0000   660197    1.93%
+     64    56   989311.0437   235   970605.0000   989343.0000   672699    1.93%
+     65    55    infeasible         970605.0000   989343.0000   673677    1.93%
+     68    56    infeasible         970605.0000   989343.0000   676413    1.93%
+     70    58   989311.0437   227   970605.0000   989343.0000   677068    1.93%
+     72    60   989311.0437   205   970605.0000   989343.0000   678874    1.93%
+     73    61   989201.1310   170   970605.0000   989343.0000   683461    1.93%
+     75    61   988885.4052   178   970605.0000   989343.0000   683720    1.93%
+     77    63   988853.1058   179   970605.0000   989343.0000   684379    1.93%
+     79    63   988853.1058   166   970605.0000   989343.0000   684790    1.93%
+Elapsed time = 3066.78 sec. (1484823.49 ticks, tree = 18.24 MB, solutions = 4)
+     80    64   988814.0000   229   970605.0000   989343.0000   685433    1.93%
+     83    63    infeasible         970605.0000   989343.0000   687181    1.93%
+     86    62    infeasible         970605.0000   989343.0000   688673    1.93%
+     87    63   989343.0000   243   970605.0000   989343.0000   748838    1.93%
+     90    66   989343.0000   335   970605.0000   989343.0000   794882    1.93%
+     93    69   989343.0000   267   970605.0000   989343.0000   795365    1.93%
+     95    71   989343.0000   223   970605.0000   989343.0000   797190    1.93%
+     97    71    infeasible         970605.0000   989343.0000   798912    1.93%
+     98    72   989343.0000   207   970605.0000   989343.0000   799932    1.93%
+     99    73   989343.0000   201   970605.0000   989343.0000   800335    1.93%
+Elapsed time = 3480.69 sec. (1697014.05 ticks, tree = 20.31 MB, solutions = 4)
+
+Clique cuts applied:  22
+Implied bound cuts applied:  103
+Flow cuts applied:  107
+Mixed integer rounding cuts applied:  119
+Zero-half cuts applied:  27
+Lift and project cuts applied:  1
+Gomory fractional cuts applied:  2
+
+Root node processing (before b&c):
+  Real time             = 1618.48 sec. (770628.76 ticks)
+Sequential b&c:
+  Real time             = 1995.43 sec. (992034.91 ticks)
+                          ------------
+Total (root+branch&cut) = 3613.91 sec. (1762663.67 ticks)
+Demanda total do estado:  989343
+Demanda atendida = 970605.000000
+
+-------------------------------------------------------------
+Alegrete tem 2.000000 mamografos alocados e atende as seguintes cidades: 
+Alegrete(6622.000000/6622.000000)
+Manoel Viana(647.000000/647.000000)
+Taxa de utilizacao: 53.780704%
+Distancia total ate a sede: 45.717899
+Distancia media: 45.717899
+-------------------------------------------------------------
+Aratiba tem 1.000000 mamografos alocados e atende as seguintes cidades: 
+Aratiba(649.000000/649.000000)
+Erechim(5783.000000/9347.000000)
+Itatiba do Sul(326.000000/326.000000)
+Taxa de utilizacao: 100.000000%
+Distancia total ate a sede: 63.859299
+Distancia media: 31.929649
+-------------------------------------------------------------
+Arroio Grande tem 1.000000 mamografos alocados e atende as seguintes cidades: 
+Arroio Grande(1556.000000/1556.000000)
+Herval(539.000000/539.000000)
+Jaguarão(2451.000000/2451.000000)
+Taxa de utilizacao: 67.268423%
+Distancia total ate a sede: 95.626297
+Distancia media: 47.813148
+-------------------------------------------------------------
+Arvorezinha tem 1.000000 mamografos alocados e atende as seguintes cidades: 
+Arvorezinha(928.000000/928.000000)
+Camargo(258.000000/258.000000)
+Doutor Ricardo(13.000000/179.000000)
+Guaporé(2265.000000/2265.000000)
+Nova Alvorada(318.000000/318.000000)
+Putinga(13.000000/374.000000)
+Taxa de utilizacao: 56.155667%
+Distancia total ate a sede: 195.056000
+Distancia media: 39.011200
+-------------------------------------------------------------
+Augusto Pestana tem 1.000000 mamografos alocados e atende as seguintes cidades: 
+Augusto Pestana(692.000000/692.000000)
+Coronel Barros(13.000000/243.000000)
+Cruz Alta(13.000000/5367.000000)
+Pejuçara(363.000000/363.000000)
+Santo Ângelo(4166.000000/6919.000000)
+Taxa de utilizacao: 77.641314%
+Distancia total ate a sede: 196.596909
+Distancia media: 49.149227
+-------------------------------------------------------------
+Bagé tem 2.000000 mamografos alocados e atende as seguintes cidades: 
+Aceguá(347.000000/347.000000)
+Bagé(10356.000000/10356.000000)
+Taxa de utilizacao: 79.187629%
+Distancia total ate a sede: 43.967499
+Distancia media: 43.967499
+-------------------------------------------------------------
+Boa Vista do Buricá tem 1.000000 mamografos alocados e atende as seguintes cidades: 
+Boa Vista do Buricá(676.000000/676.000000)
+Doutor Maurício Cardoso(468.000000/468.000000)
+Santa Rosa(4711.000000/6558.000000)
+Taxa de utilizacao: 86.638059%
+Distancia total ate a sede: 102.716003
+Distancia media: 51.358002
+-------------------------------------------------------------
+Bom Princípio tem 2.000000 mamografos alocados e atende as seguintes cidades: 
+Boa Vista do Sul(8.000000/260.000000)
+Bom Princípio(1191.000000/1191.000000)
+Farroupilha(6323.000000/6323.000000)
+Portão(2927.000000/2927.000000)
+São José do Sul(219.000000/219.000000)
+São Vendelino(13.000000/211.000000)
+Taxa de utilizacao: 79.024859%
+Distancia total ate a sede: 152.480896
+Distancia media: 30.496180
+-------------------------------------------------------------
+Butiá tem 1.000000 mamografos alocados e atende as seguintes cidades: 
+Butiá(1747.000000/1747.000000)
+General Câmara(766.000000/766.000000)
+Minas do Leão(682.000000/682.000000)
+Triunfo(2309.000000/2309.000000)
+Taxa de utilizacao: 81.444214%
+Distancia total ate a sede: 95.669594
+Distancia media: 31.889864
+-------------------------------------------------------------
+Cacequi tem 1.000000 mamografos alocados e atende as seguintes cidades: 
+Cacequi(1073.000000/1073.000000)
+Rosário do Sul(3470.000000/3470.000000)
+Taxa de utilizacao: 67.224031%
+Distancia total ate a sede: 51.600300
+Distancia media: 51.600300
+-------------------------------------------------------------
+Cachoeirinha tem 6.000000 mamografos alocados e atende as seguintes cidades: 
+Cachoeirinha(11152.000000/11152.000000)
+Gravataí(2547.000000/22986.000000)
+Sapucaia do Sul(5077.000000/11429.000000)
+Viamão(20507.000000/20507.000000)
+Taxa de utilizacao: 96.880241%
+Distancia total ate a sede: 52.807400
+Distancia media: 17.602467
+-------------------------------------------------------------
+Caiçara tem 1.000000 mamografos alocados e atende as seguintes cidades: 
+Barra do Guarita(257.000000/257.000000)
+Caiçara(460.000000/460.000000)
+Erval Seco(620.000000/620.000000)
+Pinhal(13.000000/238.000000)
+Planalto(916.000000/916.000000)
+Tenente Portela(1109.000000/1109.000000)
+Vista Alegre(267.000000/267.000000)
+Vista Gaúcha(287.000000/287.000000)
+Taxa de utilizacao: 58.138503%
+Distancia total ate a sede: 305.746490
+Distancia media: 43.678070
+-------------------------------------------------------------
+Campo Novo tem 1.000000 mamografos alocados e atende as seguintes cidades: 
+Campo Novo(429.000000/429.000000)
+Crissiumal(1244.000000/1244.000000)
+Esperança do Sul(13.000000/285.000000)
+Humaitá(483.000000/483.000000)
+Miraguaí(425.000000/425.000000)
+Nova Ramada(201.000000/201.000000)
+Tiradentes do Sul(548.000000/548.000000)
+Três Passos(49.000000/2298.000000)
+Taxa de utilizacao: 50.192365%
+Distancia total ate a sede: 294.306091
+Distancia media: 42.043728
+-------------------------------------------------------------
+Candelária tem 2.000000 mamografos alocados e atende as seguintes cidades: 
+Cachoeira do Sul(7707.000000/7707.000000)
+Candelária(2673.000000/2673.000000)
+Cerro Branco(436.000000/436.000000)
+Ibarama(310.000000/310.000000)
+Lagoa Bonita do Sul(13.000000/199.000000)
+Novo Cabrais(373.000000/373.000000)
+Paraíso do Sul(13.000000/677.000000)
+Passa Sete(397.000000/397.000000)
+Taxa de utilizacao: 88.206570%
+Distancia total ate a sede: 288.627594
+Distancia media: 41.232513
+-------------------------------------------------------------
+Cândido Godói tem 1.000000 mamografos alocados e atende as seguintes cidades: 
+Caibaté(13.000000/478.000000)
+Cândido Godói(647.000000/647.000000)
+Porto Vera Cruz(13.000000/161.000000)
+Santa Rosa(1847.000000/6558.000000)
+São Paulo das Missões(13.000000/608.000000)
+São Pedro do Butiá(281.000000/281.000000)
+Senador Salgado Filho(13.000000/270.000000)
+Tucunduva(604.000000/604.000000)
+Taxa de utilizacao: 50.769458%
+Distancia total ate a sede: 278.383606
+Distancia media: 39.769085
+-------------------------------------------------------------
+Canguçu tem 1.000000 mamografos alocados e atende as seguintes cidades: 
+Canguçu(4655.000000/4655.000000)
+Taxa de utilizacao: 68.881326%
+Distancia total ate a sede: 0.000000
+Distancia media: 0
+-------------------------------------------------------------
+Capão da Canoa tem 1.000000 mamografos alocados e atende as seguintes cidades: 
+Capão da Canoa(4550.000000/4550.000000)
+Imbé(374.000000/2318.000000)
+Itati(223.000000/223.000000)
+Três Cachoeiras(107.000000/1024.000000)
+Três Forquilhas(239.000000/239.000000)
+Xangri-lá(1265.000000/1265.000000)
+Taxa de utilizacao: 100.000000%
+Distancia total ate a sede: 183.988586
+Distancia media: 36.797718
+-------------------------------------------------------------
+Chiapetta tem 1.000000 mamografos alocados e atende as seguintes cidades: 
+Ajuricaba(671.000000/671.000000)
+Chiapetta(354.000000/354.000000)
+Independência(71.000000/604.000000)
+Três de Maio(2283.000000/2283.000000)
+Taxa de utilizacao: 50.000000%
+Distancia total ate a sede: 149.495209
+Distancia media: 49.831738
+-------------------------------------------------------------
+Dois Irmãos tem 15.000000 mamografos alocados e atende as seguintes cidades: 
+Campo Bom(6058.000000/6058.000000)
+Canela(3606.000000/3606.000000)
+Canoas(28732.000000/28732.000000)
+Capela de Santana(1000.000000/1000.000000)
+Dois Irmãos(2863.000000/2863.000000)
+Gramado(3220.000000/3220.000000)
+Igrejinha(2895.000000/2895.000000)
+Lindolfo Collor(464.000000/464.000000)
+Nova Hartz(1616.000000/1616.000000)
+Nova Petrópolis(1918.000000/1918.000000)
+Nova Santa Rita(2116.000000/2116.000000)
+Novo Hamburgo(21758.000000/21758.000000)
+Picada Café(540.000000/540.000000)
+Presidente Lucena(253.000000/253.000000)
+Santa Maria do Herval(603.000000/603.000000)
+São José do Hortêncio(431.000000/431.000000)
+São Leopoldo(19596.000000/19596.000000)
+Sapucaia do Sul(2857.000000/11429.000000)
+Tupandi(345.000000/345.000000)
+Vale Real(499.000000/499.000000)
+Taxa de utilizacao: 100.000000%
+Distancia total ate a sede: 650.855103
+Distancia media: 34.255531
+-------------------------------------------------------------
+Dois Lajeados tem 3.000000 mamografos alocados e atende as seguintes cidades: 
+Anta Gorda(595.000000/595.000000)
+Bento Gonçalves(10677.000000/10677.000000)
+Casca(13.000000/888.000000)
+Dois Lajeados(345.000000/345.000000)
+Doutor Ricardo(13.000000/179.000000)
+Fagundes Varela(251.000000/251.000000)
+Itapuca(172.000000/172.000000)
+Monte Belo do Sul(258.000000/258.000000)
+Nova Bassano(837.000000/837.000000)
+Nova Prata(2290.000000/2290.000000)
+Santa Tereza(13.000000/169.000000)
+São Valentim do Sul(231.000000/231.000000)
+Serafina Corrêa(1396.000000/1396.000000)
+União da Serra(105.000000/105.000000)
+Veranópolis(2437.000000/2437.000000)
+Vila Flores(345.000000/345.000000)
+Vista Alegre do Prata(13.000000/149.000000)
+Taxa de utilizacao: 98.604124%
+Distancia total ate a sede: 726.599915
+Distancia media: 45.412495
+-------------------------------------------------------------
+Dom Feliciano tem 1.000000 mamografos alocados e atende as seguintes cidades: 
+Barão do Triunfo(531.000000/531.000000)
+Camaquã(1372.000000/5726.000000)
+Cerro Grande do Sul(780.000000/780.000000)
+Chuvisca(387.000000/387.000000)
+Cristal(628.000000/628.000000)
+Dom Feliciano(1093.000000/1093.000000)
+Taxa de utilizacao: 70.893756%
+Distancia total ate a sede: 213.752609
+Distancia media: 42.750523
+-------------------------------------------------------------
+Encantado tem 1.000000 mamografos alocados e atende as seguintes cidades: 
+Capitão(222.000000/222.000000)
+Encantado(2136.000000/2136.000000)
+Ilópolis(385.000000/385.000000)
+Mato Leitão(406.000000/406.000000)
+Relvado(190.000000/190.000000)
+Roca Sales(635.000000/951.000000)
+Teutônia(2784.000000/2784.000000)
+Taxa de utilizacao: 100.000000%
+Distancia total ate a sede: 208.090225
+Distancia media: 34.681705
+-------------------------------------------------------------
+Encruzilhada do Sul tem 1.000000 mamografos alocados e atende as seguintes cidades: 
+Amaral Ferrador(502.000000/502.000000)
+Encruzilhada do Sul(2150.000000/2150.000000)
+Pantano Grande(787.000000/787.000000)
+Taxa de utilizacao: 50.887837%
+Distancia total ate a sede: 107.538902
+Distancia media: 53.769451
+-------------------------------------------------------------
+Espumoso tem 1.000000 mamografos alocados e atende as seguintes cidades: 
+Alto Alegre(13.000000/155.000000)
+Ernestina(13.000000/283.000000)
+Espumoso(1408.000000/1408.000000)
+Ibirapuitã(13.000000/312.000000)
+Jacuizinho(223.000000/223.000000)
+Lagoa dos Três Cantos(177.000000/177.000000)
+Mormaço(256.000000/256.000000)
+Soledade(2702.000000/2702.000000)
+Tio Hugo(247.000000/247.000000)
+Victor Graeff(278.000000/278.000000)
+Taxa de utilizacao: 78.869488%
+Distancia total ate a sede: 329.210205
+Distancia media: 36.578911
+-------------------------------------------------------------
+Esteio tem 4.000000 mamografos alocados e atende as seguintes cidades: 
+Alvorada(7168.000000/15987.000000)
+Esteio(7354.000000/7354.000000)
+Glorinha(681.000000/681.000000)
+Linha Nova(162.000000/162.000000)
+Montenegro(5353.000000/5353.000000)
+Sapiranga(6314.000000/6314.000000)
+Taxa de utilizacao: 100.000000%
+Distancia total ate a sede: 218.352509
+Distancia media: 43.670502
+-------------------------------------------------------------
+Estrela tem 1.000000 mamografos alocados e atende as seguintes cidades: 
+Boa Vista do Sul(237.000000/260.000000)
+Brochier(465.000000/465.000000)
+Estrela(2961.000000/2961.000000)
+Fazenda Vilanova(340.000000/340.000000)
+Imigrante(278.000000/278.000000)
+Passo do Sobrado(583.000000/583.000000)
+Pouso Novo(138.000000/138.000000)
+Roca Sales(316.000000/951.000000)
+Santa Clara do Sul(565.000000/565.000000)
+Tabaí(362.000000/362.000000)
+Travesseiro(236.000000/236.000000)
+Westfália(277.000000/277.000000)
+Taxa de utilizacao: 100.000000%
+Distancia total ate a sede: 420.610687
+Distancia media: 38.237335
+-------------------------------------------------------------
+Feliz tem 1.000000 mamografos alocados e atende as seguintes cidades: 
+Boa Vista do Sul(8.000000/260.000000)
+Estância Velha(4291.000000/4291.000000)
+Feliz(1253.000000/1253.000000)
+São Vendelino(13.000000/211.000000)
+Taxa de utilizacao: 82.346848%
+Distancia total ate a sede: 119.368904
+Distancia media: 39.789635
+-------------------------------------------------------------
+Flores da Cunha tem 1.000000 mamografos alocados e atende as seguintes cidades: 
+Antônio Prado(1309.000000/1309.000000)
+Flores da Cunha(2799.000000/2799.000000)
+Ipê(551.000000/551.000000)
+Nova Pádua(259.000000/259.000000)
+Taxa de utilizacao: 72.773010%
+Distancia total ate a sede: 83.830101
+Distancia media: 27.943367
+-------------------------------------------------------------
+Fortaleza dos Valos tem 1.000000 mamografos alocados e atende as seguintes cidades: 
+Campos Borges(323.000000/323.000000)
+Cruz Alta(5039.000000/5367.000000)
+Fortaleza dos Valos(416.000000/416.000000)
+Tapera(980.000000/980.000000)
+Taxa de utilizacao: 100.000000%
+Distancia total ate a sede: 165.345093
+Distancia media: 55.115032
+-------------------------------------------------------------
+Frederico Westphalen tem 2.000000 mamografos alocados e atende as seguintes cidades: 
+Alpestre(595.000000/595.000000)
+Ametista do Sul(613.000000/613.000000)
+Boa Vista das Missões(193.000000/193.000000)
+Cristal do Sul(171.000000/244.000000)
+Dois Irmãos das Missões(167.000000/167.000000)
+Frederico Westphalen(2627.000000/2627.000000)
+Iraí(622.000000/622.000000)
+Jaboticaba(347.000000/347.000000)
+Lajeado do Bugre(180.000000/180.000000)
+Novo Tiradentes(190.000000/190.000000)
+Pinhal(13.000000/238.000000)
+Pinheirinho do Vale(379.000000/379.000000)
+Redentora(637.000000/637.000000)
+Taquaruçu do Sul(264.000000/264.000000)
+Vicente Dutra(383.000000/383.000000)
+Taxa de utilizacao: 54.609352%
+Distancia total ate a sede: 589.066589
+Distancia media: 42.076183
+-------------------------------------------------------------
+Garibaldi tem 1.000000 mamografos alocados e atende as seguintes cidades: 
+Barão(516.000000/516.000000)
+Boa Vista do Sul(7.000000/260.000000)
+Coronel Pilar(13.000000/157.000000)
+Cotiporã(379.000000/379.000000)
+Garibaldi(3204.000000/3204.000000)
+Harmonia(423.000000/423.000000)
+Pinto Bandeira(285.000000/285.000000)
+Poço das Antas(189.000000/189.000000)
+Salvador do Sul(648.000000/648.000000)
+Santa Tereza(13.000000/169.000000)
+São Pedro da Serra(299.000000/299.000000)
+São Vendelino(13.000000/211.000000)
+Vespasiano Corrêa(177.000000/177.000000)
+Taxa de utilizacao: 91.240012%
+Distancia total ate a sede: 408.545593
+Distancia media: 34.045467
+-------------------------------------------------------------
+Gaurama tem 1.000000 mamografos alocados e atende as seguintes cidades: 
+Áurea(13.000000/334.000000)
+Barão de Cotegipe(621.000000/621.000000)
+Barra do Rio Azul(13.000000/170.000000)
+Centenário(263.000000/263.000000)
+Erechim(2290.000000/9347.000000)
+Estação(557.000000/557.000000)
+Gaurama(561.000000/561.000000)
+Jacutinga(357.000000/357.000000)
+Maximiliano de Almeida(13.000000/409.000000)
+Paulo Bento(212.000000/212.000000)
+São Valentim(13.000000/323.000000)
+Três Arroios(293.000000/293.000000)
+Viadutos(483.000000/483.000000)
+Taxa de utilizacao: 84.181711%
+Distancia total ate a sede: 458.517914
+Distancia media: 38.209827
+-------------------------------------------------------------
+Getúlio Vargas tem 3.000000 mamografos alocados e atende as seguintes cidades: 
+Áurea(13.000000/334.000000)
+Floriano Peixoto(173.000000/173.000000)
+Getúlio Vargas(1531.000000/1531.000000)
+Passo Fundo(17191.000000/17191.000000)
+Ponte Preta(158.000000/158.000000)
+Taxa de utilizacao: 94.041630%
+Distancia total ate a sede: 155.804092
+Distancia media: 38.951023
+-------------------------------------------------------------
+Giruá tem 1.000000 mamografos alocados e atende as seguintes cidades: 
+Caibaté(13.000000/478.000000)
+Giruá(1532.000000/1532.000000)
+Santo Ângelo(1847.000000/6919.000000)
+Senador Salgado Filho(13.000000/270.000000)
+Taxa de utilizacao: 50.384729%
+Distancia total ate a sede: 112.190704
+Distancia media: 37.396900
+-------------------------------------------------------------
+Guaíba tem 4.000000 mamografos alocados e atende as seguintes cidades: 
+Alvorada(8819.000000/15987.000000)
+Arroio dos Ratos(1233.000000/1233.000000)
+Barra do Ribeiro(1161.000000/1161.000000)
+Charqueadas(3014.000000/3014.000000)
+Guaíba(8588.000000/8588.000000)
+Mariana Pimentel(349.000000/349.000000)
+São Jerônimo(1981.000000/1981.000000)
+Sertão Santana(514.000000/514.000000)
+Taxa de utilizacao: 94.920835%
+Distancia total ate a sede: 330.502899
+Distancia media: 47.214699
+-------------------------------------------------------------
+Horizontina tem 1.000000 mamografos alocados e atende as seguintes cidades: 
+Alegria(356.000000/356.000000)
+Horizontina(1783.000000/1783.000000)
+Independência(533.000000/604.000000)
+Inhacorá(210.000000/210.000000)
+Novo Machado(369.000000/369.000000)
+Porto Mauá(248.000000/248.000000)
+Sede Nova(263.000000/263.000000)
+Tuparendi(870.000000/870.000000)
+Taxa de utilizacao: 68.540988%
+Distancia total ate a sede: 306.062805
+Distancia media: 43.723259
+-------------------------------------------------------------
+Ivorá tem 4.000000 mamografos alocados e atende as seguintes cidades: 
+Agudo(13.000000/1461.000000)
+Dona Francisca(13.000000/281.000000)
+Itaara(479.000000/479.000000)
+Ivorá(177.000000/177.000000)
+Paraíso do Sul(13.000000/677.000000)
+Pinhal Grande(352.000000/352.000000)
+Santa Maria(24950.000000/24950.000000)
+São João do Polêsine(13.000000/267.000000)
+São Martinho da Serra(13.000000/290.000000)
+Taxa de utilizacao: 96.267387%
+Distancia total ate a sede: 346.253082
+Distancia media: 43.281635
+-------------------------------------------------------------
+Ivoti tem 1.000000 mamografos alocados e atende as seguintes cidades: 
+Ivoti(2304.000000/2304.000000)
+Morro Reuter(617.000000/617.000000)
+Pareci Novo(342.000000/342.000000)
+Sapucaia do Sul(3495.000000/11429.000000)
+Taxa de utilizacao: 100.000000%
+Distancia total ate a sede: 90.616898
+Distancia media: 30.205633
+-------------------------------------------------------------
+Jaguari tem 1.000000 mamografos alocados e atende as seguintes cidades: 
+Jaguari(1038.000000/1038.000000)
+Nova Esperança do Sul(482.000000/482.000000)
+Santiago(4677.000000/4677.000000)
+Taxa de utilizacao: 91.698727%
+Distancia total ate a sede: 76.535599
+Distancia media: 38.267799
+-------------------------------------------------------------
+Jóia tem 2.000000 mamografos alocados e atende as seguintes cidades: 
+Boa Vista do Cadeado(214.000000/214.000000)
+Bozano(205.000000/205.000000)
+Catuípe(893.000000/893.000000)
+Coronel Barros(13.000000/243.000000)
+Ijuí(7496.000000/7496.000000)
+Jóia(750.000000/750.000000)
+Taxa de utilizacao: 70.812371%
+Distancia total ate a sede: 260.239197
+Distancia media: 52.047840
+-------------------------------------------------------------
+Lagoa Vermelha tem 1.000000 mamografos alocados e atende as seguintes cidades: 
+André da Rocha(13.000000/132.000000)
+Ciríaco(413.000000/413.000000)
+Esmeralda(280.000000/280.000000)
+Guabiju(13.000000/154.000000)
+Lagoa Vermelha(2486.000000/2486.000000)
+Muliterno(13.000000/172.000000)
+Santa Cecília do Sul(13.000000/166.000000)
+Santo Expedito do Sul(237.000000/237.000000)
+Tupanci do Sul(13.000000/143.000000)
+Taxa de utilizacao: 51.509322%
+Distancia total ate a sede: 400.486725
+Distancia media: 50.060841
+-------------------------------------------------------------
+Marcelino Ramos tem 1.000000 mamografos alocados e atende as seguintes cidades: 
+Áurea(13.000000/334.000000)
+Erechim(1274.000000/9347.000000)
+Machadinho(458.000000/458.000000)
+Marcelino Ramos(424.000000/424.000000)
+Mariano Moro(211.000000/211.000000)
+Maximiliano de Almeida(13.000000/409.000000)
+Paim Filho(390.000000/390.000000)
+São João da Urtiga(273.000000/475.000000)
+Severiano de Almeida(349.000000/349.000000)
+Taxa de utilizacao: 50.384729%
+Distancia total ate a sede: 372.758209
+Distancia media: 46.594776
+-------------------------------------------------------------
+Marques de Souza tem 1.000000 mamografos alocados e atende as seguintes cidades: 
+Boqueirão do Leão(535.000000/535.000000)
+Colinas(234.000000/234.000000)
+Lajeado(4883.000000/7203.000000)
+Marques de Souza(380.000000/380.000000)
+Paverama(726.000000/726.000000)
+Taxa de utilizacao: 100.000000%
+Distancia total ate a sede: 165.616302
+Distancia media: 41.404076
+-------------------------------------------------------------
+Nova Bréscia tem 1.000000 mamografos alocados e atende as seguintes cidades: 
+Arroio do Meio(1949.000000/1949.000000)
+Coronel Pilar(13.000000/157.000000)
+Cruzeiro do Sul(13.000000/1133.000000)
+Doutor Ricardo(13.000000/179.000000)
+Fontoura Xavier(836.000000/836.000000)
+Forquetinha(241.000000/241.000000)
+Muçum(487.000000/487.000000)
+Nova Bréscia(332.000000/332.000000)
+Putinga(13.000000/374.000000)
+Santa Tereza(13.000000/169.000000)
+São José do Herval(13.000000/170.000000)
+Taxa de utilizacao: 58.049719%
+Distancia total ate a sede: 448.292419
+Distancia media: 44.829243
+-------------------------------------------------------------
+Palmares do Sul tem 1.000000 mamografos alocados e atende as seguintes cidades: 
+Capivari do Sul(417.000000/417.000000)
+Cidreira(1890.000000/1890.000000)
+Palmares do Sul(1223.000000/1223.000000)
+Taxa de utilizacao: 52.234389%
+Distancia total ate a sede: 52.078701
+Distancia media: 26.039351
+-------------------------------------------------------------
+Palmeira das Missões tem 1.000000 mamografos alocados e atende as seguintes cidades: 
+Cerro Grande(218.000000/218.000000)
+Condor(567.000000/567.000000)
+Coronel Bicaco(659.000000/659.000000)
+Novo Barreiro(386.000000/386.000000)
+Palmeira das Missões(2822.000000/2822.000000)
+São José das Missões(243.000000/243.000000)
+Sarandi(1863.000000/2079.000000)
+Taxa de utilizacao: 100.000000%
+Distancia total ate a sede: 280.625610
+Distancia media: 46.770935
+-------------------------------------------------------------
+Paraí tem 2.000000 mamografos alocados e atende as seguintes cidades: 
+André da Rocha(13.000000/132.000000)
+Casca(13.000000/888.000000)
+Caseiros(321.000000/321.000000)
+David Canabarro(457.000000/457.000000)
+Gentil(13.000000/137.000000)
+Guabiju(13.000000/154.000000)
+Ibiraiaras(673.000000/673.000000)
+Marau(3439.000000/3439.000000)
+Muliterno(13.000000/172.000000)
+Nova Araçá(406.000000/406.000000)
+Paraí(711.000000/711.000000)
+Protásio Alves(191.000000/191.000000)
+Santo Antônio do Palma(181.000000/181.000000)
+São Domingos do Sul(316.000000/316.000000)
+São Jorge(275.000000/275.000000)
+Vila Maria(421.000000/421.000000)
+Vista Alegre do Prata(13.000000/149.000000)
+Taxa de utilizacao: 55.260432%
+Distancia total ate a sede: 596.945679
+Distancia media: 37.309105
+-------------------------------------------------------------
+Parobé tem 5.000000 mamografos alocados e atende as seguintes cidades: 
+Gravataí(20439.000000/22986.000000)
+Parobé(4643.000000/4643.000000)
+Riozinho(402.000000/402.000000)
+São Francisco de Paula(1234.000000/1685.000000)
+Taquara(4928.000000/4928.000000)
+Três Coroas(2144.000000/2144.000000)
+Taxa de utilizacao: 100.000000%
+Distancia total ate a sede: 176.129608
+Distancia media: 35.225922
+-------------------------------------------------------------
+Pedro Osório tem 6.000000 mamografos alocados e atende as seguintes cidades: 
+Capão do Leão(1995.000000/1995.000000)
+Cerrito(549.000000/549.000000)
+Morro Redondo(606.000000/606.000000)
+Pedro Osório(718.000000/718.000000)
+Pelotas(30937.000000/30937.000000)
+Taxa de utilizacao: 85.836539%
+Distancia total ate a sede: 164.202301
+Distancia media: 41.050575
+-------------------------------------------------------------
+Pinheiro Machado tem 1.000000 mamografos alocados e atende as seguintes cidades: 
+Candiota(682.000000/682.000000)
+Hulha Negra(456.000000/456.000000)
+Pedras Altas(146.000000/146.000000)
+Pinheiro Machado(1115.000000/1115.000000)
+Piratini(1793.000000/1793.000000)
+Taxa de utilizacao: 62.030186%
+Distancia total ate a sede: 194.544403
+Distancia media: 48.636101
+-------------------------------------------------------------
+Porto Alegre tem 21.000000 mamografos alocados e atende as seguintes cidades: 
+Eldorado do Sul(3176.000000/3176.000000)
+Porto Alegre(135581.000000/135581.000000)
+Taxa de utilizacao: 97.772657%
+Distancia total ate a sede: 49.268002
+Distancia media: 49.268002
+-------------------------------------------------------------
+Progresso tem 1.000000 mamografos alocados e atende as seguintes cidades: 
+Barros Cassal(869.000000/869.000000)
+Coqueiro Baixo(146.000000/146.000000)
+Gramado Xavier(270.000000/270.000000)
+Lajeado(2320.000000/7203.000000)
+Progresso(529.000000/529.000000)
+São José do Herval(13.000000/170.000000)
+Sério(183.000000/183.000000)
+Taxa de utilizacao: 64.072211%
+Distancia total ate a sede: 272.665192
+Distancia media: 45.444199
+-------------------------------------------------------------
+Quinze de Novembro tem 1.000000 mamografos alocados e atende as seguintes cidades: 
+Alto Alegre(13.000000/155.000000)
+Boa Vista do Incra(13.000000/226.000000)
+Colorado(338.000000/338.000000)
+Não-Me-Toque(1518.000000/1518.000000)
+Quinze de Novembro(346.000000/346.000000)
+Santa Bárbara do Sul(799.000000/799.000000)
+Selbach(522.000000/522.000000)
+Taxa de utilizacao: 52.515537%
+Distancia total ate a sede: 249.657806
+Distancia media: 41.609634
+-------------------------------------------------------------
+Restinga Sêca tem 1.000000 mamografos alocados e atende as seguintes cidades: 
+Agudo(13.000000/1461.000000)
+Dona Francisca(13.000000/281.000000)
+Faxinal do Soturno(611.000000/611.000000)
+Formigueiro(627.000000/627.000000)
+Nova Palma(549.000000/549.000000)
+Paraíso do Sul(13.000000/677.000000)
+Restinga Sêca(1482.000000/1482.000000)
+São João do Polêsine(13.000000/267.000000)
+Silveira Martins(205.000000/205.000000)
+Taxa de utilizacao: 52.175200%
+Distancia total ate a sede: 306.332092
+Distancia media: 38.291512
+-------------------------------------------------------------
+Rio Grande tem 3.000000 mamografos alocados e atende as seguintes cidades: 
+Rio Grande(17680.000000/17680.000000)
+São José do Norte(2305.000000/2305.000000)
+Taxa de utilizacao: 98.574529%
+Distancia total ate a sede: 9.417800
+Distancia media: 9.417800
+-------------------------------------------------------------
+Rio Pardo tem 1.000000 mamografos alocados e atende as seguintes cidades: 
+Rio Pardo(3474.000000/3474.000000)
+Sinimbu(817.000000/817.000000)
+Vale Verde(295.000000/295.000000)
+Vera Cruz(2172.000000/2353.000000)
+Taxa de utilizacao: 100.000000%
+Distancia total ate a sede: 150.336502
+Distancia media: 50.112167
+-------------------------------------------------------------
+Rodeio Bonito tem 1.000000 mamografos alocados e atende as seguintes cidades: 
+Constantina(884.000000/884.000000)
+Cristal do Sul(73.000000/244.000000)
+Engenho Velho(13.000000/72.000000)
+Palmitinho(661.000000/661.000000)
+Pinhal(13.000000/238.000000)
+Rodeio Bonito(566.000000/566.000000)
+Sagrada Família(240.000000/240.000000)
+São Pedro das Missões(13.000000/168.000000)
+Seberi(955.000000/955.000000)
+Taxa de utilizacao: 50.577094%
+Distancia total ate a sede: 315.165710
+Distancia media: 39.395714
+-------------------------------------------------------------
+Rolante tem 1.000000 mamografos alocados e atende as seguintes cidades: 
+Araricá(497.000000/497.000000)
+Osório(4004.000000/4004.000000)
+Rolante(1806.000000/1806.000000)
+São Francisco de Paula(451.000000/1685.000000)
+Taxa de utilizacao: 100.000000%
+Distancia total ate a sede: 135.995895
+Distancia media: 45.331966
+-------------------------------------------------------------
+Ronda Alta tem 1.000000 mamografos alocados e atende as seguintes cidades: 
+Almirante Tamandaré do Sul(190.000000/190.000000)
+Barra Funda(248.000000/248.000000)
+Campinas do Sul(13.000000/578.000000)
+Chapada(954.000000/954.000000)
+Coqueiros do Sul(224.000000/224.000000)
+Cruzaltense(175.000000/175.000000)
+Engenho Velho(13.000000/72.000000)
+Entre Rios do Sul(13.000000/266.000000)
+Gramado dos Loureiros(13.000000/205.000000)
+Liberato Salzano(475.000000/475.000000)
+Nonoai(985.000000/985.000000)
+Nova Boa Vista(196.000000/196.000000)
+Novo Xingu(167.000000/167.000000)
+Pontão(340.000000/340.000000)
+Ronda Alta(900.000000/900.000000)
+Rondinha(512.000000/512.000000)
+Sarandi(13.000000/2079.000000)
+Três Palmeiras(358.000000/358.000000)
+Trindade do Sul(496.000000/496.000000)
+Taxa de utilizacao: 93.000888%
+Distancia total ate a sede: 729.408936
+Distancia media: 40.522720
+-------------------------------------------------------------
+Roque Gonzales tem 1.000000 mamografos alocados e atende as seguintes cidades: 
+Caibaté(13.000000/478.000000)
+Cerro Largo(1241.000000/1241.000000)
+Guarani das Missões(784.000000/784.000000)
+Pirapó(257.000000/257.000000)
+Porto Lucena(510.000000/510.000000)
+Rolador(228.000000/228.000000)
+Roque Gonzales(651.000000/651.000000)
+São Nicolau(490.000000/490.000000)
+São Paulo das Missões(13.000000/608.000000)
+Ubiretama(227.000000/227.000000)
+Taxa de utilizacao: 65.315182%
+Distancia total ate a sede: 367.469849
+Distancia media: 40.829983
+-------------------------------------------------------------
+Saldanha Marinho tem 2.000000 mamografos alocados e atende as seguintes cidades: 
+Alto Alegre(13.000000/155.000000)
+Carazinho(5719.000000/5719.000000)
+Ibirubá(1807.000000/1807.000000)
+Panambi(3429.000000/3429.000000)
+Saldanha Marinho(280.000000/280.000000)
+Taxa de utilizacao: 83.219888%
+Distancia total ate a sede: 197.819199
+Distancia media: 49.454800
+-------------------------------------------------------------
+Santa Cruz do Sul tem 3.000000 mamografos alocados e atende as seguintes cidades: 
+Cruzeiro do Sul(815.000000/1133.000000)
+Santa Cruz do Sul(11871.000000/11871.000000)
+Vale do Sol(938.000000/938.000000)
+Venâncio Aires(6469.000000/6469.000000)
+Vera Cruz(181.000000/2353.000000)
+Taxa de utilizacao: 100.000000%
+Distancia total ate a sede: 134.819794
+Distancia media: 33.704948
+-------------------------------------------------------------
+Sant'Ana do Livramento tem 2.000000 mamografos alocados e atende as seguintes cidades: 
+Sant'Ana do Livramento(7017.000000/7017.000000)
+Taxa de utilizacao: 51.916247%
+Distancia total ate a sede: 0.000000
+Distancia media: 0
+-------------------------------------------------------------
+Santo Augusto tem 1.000000 mamografos alocados e atende as seguintes cidades: 
+Bom Progresso(182.000000/182.000000)
+Braga(285.000000/285.000000)
+Nova Candelária(255.000000/255.000000)
+Santo Augusto(1305.000000/1305.000000)
+São José do Inhacorá(192.000000/192.000000)
+São Martinho(576.000000/576.000000)
+São Valério do Sul(187.000000/187.000000)
+Três Passos(2249.000000/2298.000000)
+Taxa de utilizacao: 77.404558%
+Distancia total ate a sede: 310.738007
+Distancia media: 44.391144
+-------------------------------------------------------------
+Santo Cristo tem 1.000000 mamografos alocados e atende as seguintes cidades: 
+Alecrim(649.000000/649.000000)
+Campina das Missões(606.000000/606.000000)
+Porto Vera Cruz(13.000000/161.000000)
+Porto Xavier(913.000000/913.000000)
+Santo Cristo(1451.000000/1451.000000)
+São Paulo das Missões(13.000000/608.000000)
+Senador Salgado Filho(13.000000/270.000000)
+Sete de Setembro(201.000000/201.000000)
+Taxa de utilizacao: 57.102693%
+Distancia total ate a sede: 296.821808
+Distancia media: 42.403114
+-------------------------------------------------------------
+São Borja tem 1.000000 mamografos alocados e atende as seguintes cidades: 
+São Borja(5227.000000/5227.000000)
+Taxa de utilizacao: 77.345368%
+Distancia total ate a sede: 0.000000
+Distancia media: 0
+-------------------------------------------------------------
+São Gabriel tem 1.000000 mamografos alocados e atende as seguintes cidades: 
+Santa Margarida do Sul(211.000000/211.000000)
+São Gabriel(5349.000000/5349.000000)
+Vila Nova do Sul(415.000000/415.000000)
+Taxa de utilizacao: 88.413732%
+Distancia total ate a sede: 80.602303
+Distancia media: 40.301151
+-------------------------------------------------------------
+São José do Ouro tem 1.000000 mamografos alocados e atende as seguintes cidades: 
+Barracão(13.000000/458.000000)
+Cacique Doble(434.000000/434.000000)
+Ibiaçá(515.000000/515.000000)
+Maximiliano de Almeida(13.000000/409.000000)
+Sananduva(1552.000000/1552.000000)
+São João da Urtiga(202.000000/475.000000)
+São José do Ouro(676.000000/676.000000)
+Tupanci do Sul(13.000000/143.000000)
+Taxa de utilizacao: 50.577094%
+Distancia total ate a sede: 226.704407
+Distancia media: 32.386345
+-------------------------------------------------------------
+São Lourenço do Sul tem 1.000000 mamografos alocados e atende as seguintes cidades: 
+Arroio do Padre(226.000000/226.000000)
+São Lourenço do Sul(3905.000000/3905.000000)
+Turuçu(285.000000/285.000000)
+Taxa de utilizacao: 65.344777%
+Distancia total ate a sede: 86.617500
+Distancia media: 43.308750
+-------------------------------------------------------------
+São Luiz Gonzaga tem 1.000000 mamografos alocados e atende as seguintes cidades: 
+Caibaté(13.000000/478.000000)
+Dezesseis de Novembro(229.000000/229.000000)
+Salvador das Missões(295.000000/295.000000)
+Santo Antônio das Missões(923.000000/923.000000)
+São Luiz Gonzaga(2970.000000/2970.000000)
+São Paulo das Missões(13.000000/608.000000)
+Taxa de utilizacao: 65.744303%
+Distancia total ate a sede: 221.946304
+Distancia media: 44.389259
+-------------------------------------------------------------
+São Marcos tem 7.000000 mamografos alocados e atende as seguintes cidades: 
+Caxias do Sul(41436.000000/41436.000000)
+Nova Roma do Sul(339.000000/339.000000)
+São Marcos(2013.000000/2013.000000)
+Taxa de utilizacao: 92.563311%
+Distancia total ate a sede: 94.536995
+Distancia media: 47.268497
+-------------------------------------------------------------
+São Miguel das Missões tem 1.000000 mamografos alocados e atende as seguintes cidades: 
+Bossoroca(584.000000/584.000000)
+Caibaté(13.000000/478.000000)
+Capão do Cipó(270.000000/270.000000)
+Entre-Ijuís(819.000000/819.000000)
+Mato Queimado(143.000000/143.000000)
+Santo Ângelo(906.000000/6919.000000)
+São Miguel das Missões(657.000000/657.000000)
+Taxa de utilizacao: 50.192365%
+Distancia total ate a sede: 294.547394
+Distancia media: 49.091232
+-------------------------------------------------------------
+São Pedro do Sul tem 1.000000 mamografos alocados e atende as seguintes cidades: 
+Dilermando de Aguiar(273.000000/273.000000)
+Mata(428.000000/428.000000)
+Quevedos(220.000000/220.000000)
+São Martinho da Serra(13.000000/290.000000)
+São Pedro do Sul(1531.000000/1531.000000)
+São Vicente do Sul(782.000000/782.000000)
+Toropi(255.000000/255.000000)
+Taxa de utilizacao: 51.820065%
+Distancia total ate a sede: 229.198792
+Distancia media: 38.199799
+-------------------------------------------------------------
+São Sebastião do Caí tem 1.000000 mamografos alocados e atende as seguintes cidades: 
+Alto Feliz(275.000000/275.000000)
+Carlos Barbosa(2678.000000/2678.000000)
+Maratá(262.000000/262.000000)
+São Sebastião do Caí(2241.000000/2241.000000)
+São Vendelino(13.000000/211.000000)
+Taxa de utilizacao: 80.926310%
+Distancia total ate a sede: 125.747902
+Distancia media: 31.436975
+-------------------------------------------------------------
+São Sepé tem 1.000000 mamografos alocados e atende as seguintes cidades: 
+Caçapava do Sul(3199.000000/3199.000000)
+São Sepé(2233.000000/2233.000000)
+Taxa de utilizacao: 80.378810%
+Distancia total ate a sede: 43.070702
+Distancia media: 43.070702
+-------------------------------------------------------------
+Segredo tem 1.000000 mamografos alocados e atende as seguintes cidades: 
+Arroio do Tigre(1108.000000/1108.000000)
+Estrela Velha(300.000000/300.000000)
+Lagoa Bonita do Sul(13.000000/199.000000)
+Lagoão(469.000000/469.000000)
+Paraíso do Sul(13.000000/677.000000)
+Salto do Jacuí(1004.000000/1004.000000)
+Segredo(550.000000/550.000000)
+Sobradinho(1325.000000/1325.000000)
+Tunas(334.000000/334.000000)
+Taxa de utilizacao: 75.702871%
+Distancia total ate a sede: 270.812012
+Distancia media: 33.851501
+-------------------------------------------------------------
+Sertão tem 1.000000 mamografos alocados e atende as seguintes cidades: 
+Áurea(13.000000/334.000000)
+Carlos Gomes(129.000000/129.000000)
+Coxilha(232.000000/232.000000)
+Erebango(256.000000/256.000000)
+Ipiranga do Sul(199.000000/199.000000)
+Mato Castelhano(201.000000/201.000000)
+Quatro Irmãos(136.000000/136.000000)
+Sertão(565.000000/565.000000)
+Tapejara(1997.000000/1997.000000)
+Taxa de utilizacao: 55.164250%
+Distancia total ate a sede: 324.721497
+Distancia media: 40.590187
+-------------------------------------------------------------
+Tapes tem 1.000000 mamografos alocados e atende as seguintes cidades: 
+Arambaré(364.000000/364.000000)
+Camaquã(4354.000000/5726.000000)
+Sentinela do Sul(466.000000/466.000000)
+Tapes(1574.000000/1574.000000)
+Taxa de utilizacao: 100.000000%
+Distancia total ate a sede: 112.250900
+Distancia media: 37.416965
+-------------------------------------------------------------
+Taquari tem 1.000000 mamografos alocados e atende as seguintes cidades: 
+Bom Retiro do Sul(1107.000000/1107.000000)
+Taquari(2427.000000/2427.000000)
+Taxa de utilizacao: 52.293578%
+Distancia total ate a sede: 46.317101
+Distancia media: 46.317101
+-------------------------------------------------------------
+Torres tem 1.000000 mamografos alocados e atende as seguintes cidades: 
+Arroio do Sal(508.000000/1093.000000)
+Mampituba(262.000000/262.000000)
+Morrinhos do Sul(299.000000/299.000000)
+Terra de Areia(947.000000/947.000000)
+Torres(3825.000000/3825.000000)
+Três Cachoeiras(917.000000/1024.000000)
+Taxa de utilizacao: 100.000000%
+Distancia total ate a sede: 171.867493
+Distancia media: 34.373497
+-------------------------------------------------------------
+Tramandaí tem 2.000000 mamografos alocados e atende as seguintes cidades: 
+Balneário Pinhal(1512.000000/1512.000000)
+Caraá(719.000000/719.000000)
+Imbé(1944.000000/2318.000000)
+Maquiné(595.000000/595.000000)
+Santo Antônio da Patrulha(3829.000000/3829.000000)
+Tramandaí(4917.000000/4917.000000)
+Taxa de utilizacao: 100.000000%
+Distancia total ate a sede: 189.258606
+Distancia media: 37.851723
+-------------------------------------------------------------
+Tupanciretã tem 1.000000 mamografos alocados e atende as seguintes cidades: 
+Jari(278.000000/278.000000)
+Júlio de Castilhos(1683.000000/1683.000000)
+Tupanciretã(1964.000000/1964.000000)
+Taxa de utilizacao: 58.079313%
+Distancia total ate a sede: 80.723999
+Distancia media: 40.362000
+-------------------------------------------------------------
+Uruguaiana tem 2.000000 mamografos alocados e atende as seguintes cidades: 
+Uruguaiana(9856.000000/9856.000000)
+Taxa de utilizacao: 72.920983%
+Distancia total ate a sede: 0.000000
+Distancia media: 0
+-------------------------------------------------------------
+Vacaria tem 1.000000 mamografos alocados e atende as seguintes cidades: 
+Campestre da Serra(313.000000/313.000000)
+Monte Alegre dos Campos(266.000000/266.000000)
+Muitos Capões(205.000000/205.000000)
+Vacaria(5336.000000/5336.000000)
+Taxa de utilizacao: 90.559337%
+Distancia total ate a sede: 108.672501
+Distancia media: 36.224167
+
+
+
+Distancia da rota realizada pela MMU do deposito Caxias do Sul: 372.481812
+Distancia da rota realizada pela MMU do deposito Passo Fundo: 599.025024
+Distancia da rota realizada pela MMU do deposito Pelotas: 266.500000
+Distancia da rota realizada pela MMU do deposito Porto Alegre: 2383.476562
+Distancia da rota realizada pela MMU do deposito Santa Maria: 500.851990
+Distancia total: 4122.335449
+
+
+A carreta da cidade Caxias do Sul faz a seguinte rota: 
+
+Tavares(529.000000)
+Mostardas(1124.000000)
+taxa de utilizacao da MMU: 24.459900%
+-------------------------------------------
+A carreta da cidade Passo Fundo faz a seguinte rota: 
+
+Unistalda(217.000000)
+Maçambará(350.000000)
+São Francisco de Assis(1762.000000)
+taxa de utilizacao da MMU: 34.462860%
+-------------------------------------------
+A carreta da cidade Pelotas faz a seguinte rota: 
+
+Santa Vitória do Palmar(2584.000000)
+Chuí(546.000000)
+taxa de utilizacao da MMU: 46.315479%
+-------------------------------------------
+A carreta da cidade Porto Alegre faz a seguinte rota: 
+
+Barra do Quaraí(293.000000)
+Itaqui(2947.000000)
+Itacurubi(298.000000)
+Vitória das Missões(318.000000)
+Eugênio de Castro(249.000000)
+Santo Antônio do Planalto(217.000000)
+Charrua(247.000000)
+Água Santa(307.000000)
+Capão Bonito do Sul(130.000000)
+Pinhal da Serra(146.000000)
+Vila Lângaro(212.000000)
+Montauri(146.000000)
+Nicolau Vergueiro(155.000000)
+Canudos do Vale(157.000000)
+Vanini(197.000000)
+taxa de utilizacao da MMU: 89.064812%
+-------------------------------------------
+A carreta da cidade Santa Maria faz a seguinte rota: 
+
+Dom Pedrito(3295.000000)
+Lavras do Sul(635.000000)
+Santana da Boa Vista(744.000000)
+taxa de utilizacao da MMU: 69.162476%
+-------------------------------------------

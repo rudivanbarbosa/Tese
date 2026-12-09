@@ -1,0 +1,198 @@
+Aracaju tem 8 mamografos fixos e atende os municipios:
+
+Aracaju (53741/53741) 
+Barra dos Coqueiros (323/2050) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Capela tem 1 mamografos fixos e atende os municipios:
+
+Capela (2023/2023) 
+Japaratuba (316/1255) 
+Malhador (747/857) 
+Moita Bonita (631/825) 
+Nossa Senhora das Dores (1635/1769) 
+Pirambu (554/554) 
+Riachuelo (620/620) 
+Santa Rosa de Lima (232/232) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Estância tem 1 mamografos fixos e atende os municipios:
+
+Boquim (1203/1976) 
+Estância (4789/4789) 
+Santa Luzia do Itanhy (766/766) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Itabaiana tem 1 mamografos fixos e atende os municipios:
+
+Itabaiana (6564/6564) 
+Moita Bonita (194/825) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Lagarto tem 2 mamografos fixos e atende os municipios:
+
+Boquim (711/1976) 
+Campo do Brito (1283/1283) 
+Lagarto (7499/7499) 
+Pedrinhas (646/646) 
+Riachão do Dantas (1241/1241) 
+Salgado (1347/1347) 
+São Domingos (789/789) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Nossa Senhora da Glória tem 1 mamografos fixos e atende os municipios:
+
+Cumbe (298/298) 
+Feira Nova (391/391) 
+Gracho Cardoso (409/409) 
+Monte Alegre de Sergipe (899/899) 
+Nossa Senhora Aparecida (635/635) 
+Nossa Senhora da Glória (2403/2403) 
+Nossa Senhora das Dores (134/1769) 
+Ribeirópolis (1324/1324) 
+São Miguel do Aleixo (265/265) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Nossa Senhora do Socorro tem 2 mamografos fixos e atende os municipios:
+
+Laranjeiras (474/1752) 
+Nossa Senhora do Socorro (13042/13042) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Propriá tem 1 mamografos fixos e atende os municipios:
+
+Amparo do São Francisco (146/146) 
+Aquidabã (1474/1474) 
+Canhoba (234/234) 
+Cedro de São João (431/431) 
+Japoatã (816/816) 
+Malhada dos Bois (210/210) 
+Muribeca (520/520) 
+Nossa Senhora de Lourdes (360/453) 
+Propriá (2104/2104) 
+São Francisco (261/261) 
+Telha (202/202) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Rosário do Catete tem 1 mamografos fixos e atende os municipios:
+
+Carmópolis (905/905) 
+Divina Pastora (337/337) 
+General Maynard (228/228) 
+Japaratuba (939/1255) 
+Laranjeiras (1278/1752) 
+Maruim (1057/1057) 
+Rosário do Catete (676/676) 
+Santo Amaro das Brotas (812/812) 
+Siriri (526/526) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+São Cristóvão tem 1 mamografos fixos e atende os municipios:
+
+Itaporanga d'Ajuda (549/2013) 
+São Cristóvão (6209/6209) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Tobias Barreto tem 1 mamografos fixos e atende os municipios:
+
+Itabaianinha (2566/2566) 
+Tobias Barreto (3734/3734) 
+Tomar do Geru (458/816) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+
+Cobertura possivel 162097 exames
+
+
+
+Cobertura provavel de 158193.659750 exames
+
+Distância da rota realizada pela MMU 1 da sede de MMUs Aracaju: 443.869500
+Distância da rota realizada pela MMU 1 da sede de MMUs Capela: 533.920700
+Distância da rota realizada pela MMU 1 da sede de MMUs Estância: 368.862900
+Distância da rota realizada pela MMU 1 da sede de MMUs Itabaiana: 312.037900
+Distância da rota realizada pela MMU 1 da sede de MMUs Nossa Senhora da Glória: 0.000000
+Distância da rota realizada pela MMU 1 da sede de MMUs Poço Redondo: 0.000000
+Distância da rota realizada pela MMU 1 da sede de MMUs Simão Dias: 0.000000
+Distância da rota realizada pela MMU 1 da sede de MMUs Tobias Barreto: 0.000000
+Distância total: 1658.691000
+
+
+============================================================
+ROTAS DAS MMUs (exames realizados pela MMU / demanda do municipio)
+============================================================
+A MMU 1 do municipio Aracaju faz a seguinte rota:
+  Aracaju (base)
+  Itaporanga d'Ajuda (1464/2013)
+  Areia Branca (1139/1139)
+  Macambira (505/505)
+  Pedra Mole (236/236)
+  Frei Paulo (1025/1025)
+  Itabi (407/407)
+  Malhador (110/857)
+  Barra dos Coqueiros (1727/2050)
+  Aracaju (base)
+Distância: 443.87 km  |  Utilizacao: 98.75% (capacidade efetiva: 6696.41)
+============================================================
+A MMU 1 do municipio Capela faz a seguinte rota:
+  Capela (base)
+  Pinhão (510/510)
+  Nossa Senhora de Lourdes (93/453)
+  Porto da Folha (1683/1683)
+  Gararu (742/742)
+  Santana do São Francisco (430/430)
+  Neópolis (1230/1230)
+  Ilha das Flores (500/500)
+  Brejo Grande (413/413)
+  Pacatuba (774/774)
+  Capela (base)
+Distância: 533.92 km  |  Utilizacao: 95.34% (capacidade efetiva: 6686.41)
+============================================================
+A MMU 1 do municipio Estância faz a seguinte rota:
+  Estância (base)
+  Arauá (652/652)
+  Poço Verde (1717/1717)
+  Tomar do Geru (358/816)
+  Cristinápolis (992/992)
+  Umbaúba (1627/1627)
+  Indiaroba (923/923)
+  Estância (base)
+Distância: 368.86 km  |  Utilizacao: 93.44% (capacidade efetiva: 6709.41)
+============================================================
+A MMU 1 do municipio Itabaiana faz a seguinte rota:
+  Itabaiana (base)
+  Canindé de São Francisco (1557/1557)
+  Carira (1487/1487)
+  Itabaiana (base)
+Distância: 312.04 km  |  Utilizacao: 45.24% (capacidade efetiva: 6729.20)
+============================================================
+A MMU 1 do municipio Nossa Senhora da Glória: rota vazia
+============================================================
+A MMU 1 do municipio Poço Redondo faz a seguinte rota:
+  Poço Redondo (base)
+  Poço Redondo (1806/1806)
+  Poço Redondo (base)
+Distância: 0.00 km  |  Utilizacao: 26.74% (capacidade efetiva: 6754.00)
+============================================================
+A MMU 1 do municipio Simão Dias faz a seguinte rota:
+  Simão Dias (base)
+  Simão Dias (2830/2830)
+  Simão Dias (base)
+Distância: 0.00 km  |  Utilizacao: 41.90% (capacidade efetiva: 6754.00)
+============================================================
+A MMU 1 do municipio Tobias Barreto: rota vazia
+============================================================
+
+SOLUCAO VIAVEL: todas as restricoes foram satisfeitas.
+

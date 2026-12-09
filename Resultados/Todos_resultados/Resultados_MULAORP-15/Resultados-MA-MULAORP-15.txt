@@ -1,0 +1,329 @@
+Version identifier: 20.1.0.0 | 2020-11-10 | 9bedb6d68
+CPXPARAM_Threads                                 1
+CPXPARAM_TimeLimit                               3600
+Tried aggregator 3 times.
+MIP Presolve eliminated 1339067 rows and 660472 columns.
+MIP Presolve modified 5827 coefficients.
+Aggregator did 4469 substitutions.
+Reduced MIP has 235580 rows, 156623 columns, and 879758 nonzeros.
+Reduced MIP has 53703 binaries, 2532 generals, 0 SOSs, and 0 indicators.
+Presolve time = 4.04 sec. (2158.42 ticks)
+Found incumbent of value 165314.166626 after 5.83 sec. (3295.39 ticks)
+Probing fixed 112 vars, tightened 307 bounds.
+Probing time = 2.10 sec. (797.19 ticks)
+Tried aggregator 1 time.
+Detecting symmetries...
+MIP Presolve eliminated 587 rows and 342 columns.
+MIP Presolve modified 378 coefficients.
+Reduced MIP has 234993 rows, 156281 columns, and 877788 nonzeros.
+Reduced MIP has 53536 binaries, 2532 generals, 0 SOSs, and 0 indicators.
+Presolve time = 1.51 sec. (845.08 ticks)
+Probing fixed 4 vars, tightened 550 bounds.
+Probing time = 0.92 sec. (632.35 ticks)
+Clique table members: 85737.
+MIP emphasis: balance optimality and feasibility.
+MIP search method: dynamic search.
+Parallel mode: none, using 1 thread.
+Root relaxation solution time = 49.33 sec. (38149.70 ticks)
+
+        Nodes                                         Cuts/
+   Node  Left     Objective  IInf  Best Integer    Best Bound    ItCnt     Gap
+
+*     0+    0                       165314.1666  3234848.7804              --- 
+      0     0   280491.4914   251   165314.1666   280491.4914    46855   69.67%
+      0     0   279285.7110   250   165314.1666     Cuts: 328    69591   68.94%
+      0     0   276638.8265   327   165314.1666     Cuts: 129    79020   67.34%
+      0     0   276611.8840   335   165314.1666      Cuts: 76    83658   67.32%
+*     0+    0                       271864.6432   276611.8840             1.75%
+*     0+    0                       272295.5081   276611.8840             1.59%
+*     0+    0                       272329.6894   276611.8840             1.57%
+*     0+    0                       272428.5504   276611.8840             1.54%
+*     0+    0                       272489.5504   276611.8840             1.51%
+*     0+    0                       273210.7161   276611.8840             1.24%
+*     0+    0                       273222.7161   276611.8840             1.24%
+      0     0        cutoff         273222.7161   276611.8840    83658    1.24%
+      0     0   276607.7823   425   273222.7161      Cuts: 66    89825    1.24%
+      0     0   276606.6385   414   273222.7161      Cuts: 69    93417    1.24%
+Detecting symmetries...
+      0     0   276605.5896   417   273222.7161      Cuts: 43    97703    1.24%
+Heuristic still looking.
+*     0+    0                       273232.7161   276605.5896             1.23%
+      0     0        cutoff         273232.7161   276605.5896    97703    1.23%
+Detecting symmetries...
+      0     2   276605.5896   417   273232.7161   276599.9406    97703    1.23%
+Elapsed time = 295.72 sec. (262114.31 ticks, tree = 0.01 MB, solutions = 9)
+      2     4   273289.8875   401   273232.7161   276595.7511   102011    1.23%
+      3     5   276467.8328   409   273232.7161   276523.9014   103496    1.20%
+      6     8   276463.4926   411   273232.7161   276429.5179   104055    1.17%
+      7     9   276423.9748   390   273232.7161   276429.5179   105456    1.17%
+      8    10   276410.4496   379   273232.7161   276429.5179   108136    1.17%
+      9    11   276405.2130   398   273232.7161   276429.5179   122280    1.17%
+     10    12   276377.8633   400   273232.7161   276429.5179   143187    1.17%
+     11    13   276400.7936   372   273232.7161   276429.5179   154969    1.17%
+     12    14   276373.8602   398   273232.7161   276429.5179   156895    1.17%
+     13    15   276244.2992   392   273232.7161   276429.5179   159714    1.17%
+Elapsed time = 374.95 sec. (339020.72 ticks, tree = 2.70 MB, solutions = 9)
+     16    12        cutoff         273232.7161   276423.3405   161746    1.17%
+     17    11        cutoff         273232.7161   276404.9888   165093    1.16%
+     21     8   276291.4656   414   273232.7161   276216.6731   166039    1.09%
+     22     9   275684.7817   423   273232.7161   276216.6731   167001    1.09%
+     31     2   273278.9525   384   273232.7161   273278.2044   170622    0.02%
+     32     3   273273.4806   381   273232.7161   273273.4799   172105    0.01%
+     33     4   273271.9073   375   273232.7161   273273.4799   176173    0.01%
+     34     5   273271.3423   363   273232.7161   273273.4799   179089    0.01%
+     35     6   273269.9995   332   273232.7161   273273.4799   181250    0.01%
+     36     7   273268.6964   292   273232.7161   273273.4799   187140    0.01%
+Elapsed time = 441.10 sec. (403848.80 ticks, tree = 0.40 MB, solutions = 9)
+     37     8   273267.2283   270   273232.7161   273273.4799   188689    0.01%
+     39    10   273266.3317   173   273232.7161   273273.4799   190518    0.01%
+     40    11   273265.4459   177   273232.7161   273273.4799   195612    0.01%
+     41    12   273263.9487   175   273232.7161   273273.4799   200733    0.01%
+     42    13   273259.3886   177   273232.7161   273273.4799   203547    0.01%
+     43    14   273257.7632   197   273232.7161   273273.4799   204605    0.01%
+     44    15   273256.5673   189   273232.7161   273273.4799   205845    0.01%
+     45    16   273250.2086   182   273232.7161   273273.4799   206912    0.01%
+     46    17   273243.4410   163   273232.7161   273273.4799   209337    0.01%
+     49    20   273234.6375   190   273232.7161   273273.4799   213089    0.01%
+Elapsed time = 499.02 sec. (452999.20 ticks, tree = 1.42 MB, solutions = 9)
+     50    19        cutoff         273232.7161   273273.4799   230270    0.01%
+     51    20   273234.6364   187   273232.7161   273273.4799   245881    0.01%
+     52    19        cutoff         273232.7161   273273.4799   271642    0.01%
+     53    20   273234.6362   155   273232.7161   273273.4799   272715    0.01%
+     54    19        cutoff         273232.7161   273273.4799   280600    0.01%
+     57    20   273234.5900   159   273232.7161   273273.4799   281942    0.01%
+     63    20   273234.5763   146   273232.7161   273273.4799   282560    0.01%
+     66    19        cutoff         273232.7161   273273.4799   283391    0.01%
+     69    20   273234.5101   145   273232.7161   273273.4799   284151    0.01%
+     74    19        cutoff         273232.7161   273273.4799   284794    0.01%
+Elapsed time = 534.57 sec. (477568.75 ticks, tree = 1.42 MB, solutions = 9)
+     81    20   273234.5017   138   273232.7161   273273.4799   285196    0.01%
+     87    21   273234.4177   151   273232.7161   273273.4799   286089    0.01%
+     93    23   273234.4111   145   273232.7161   273273.4799   287823    0.01%
+     98    25   273233.0854   111   273232.7161   273273.4799   288420    0.01%
+*   100+   14                       273248.7161   273273.4799             0.01%
+
+Clique cuts applied:  2
+Implied bound cuts applied:  75
+Flow cuts applied:  105
+Mixed integer rounding cuts applied:  197
+Zero-half cuts applied:  19
+Lift and project cuts applied:  2
+Gomory fractional cuts applied:  18
+
+Root node processing (before b&c):
+  Real time             =  291.84 sec. (259169.22 ticks)
+Sequential b&c:
+  Real time             =  254.41 sec. (226059.64 ticks)
+                          ------------
+Total (root+branch&cut) =  546.25 sec. (485228.86 ticks)
+Demanda total do estado:  413749
+Capacidade de atendimento = 290594
+Demanda provavelmente atendida = 273248.716093
+Demanda maxima possivel de atender = 278042
+
+-------------------------------------------------------------
+Açailândia tem 1.000000 mamografos alocados e atende as seguintes municipios: 
+Açailândia(6211.000000/6211.000000)
+São Francisco do Brejão(547.000000/627.000000)
+Taxa de utilizacao: 100.000000%
+Distancia total ate a sede: 41.588299
+Distancia media: 41.588299
+-------------------------------------------------------------
+Bacabal tem 1.000000 mamografos alocados e atende as seguintes municipios: 
+Bacabal(6720.000000/6720.000000)
+São Luís Gonzaga do Maranhão(38.000000/1075.000000)
+Taxa de utilizacao: 100.000000%
+Distancia total ate a sede: 26.808599
+Distancia media: 26.808599
+-------------------------------------------------------------
+Caxias tem 2.000000 mamografos alocados e atende as seguintes municipios: 
+Aldeias Altas(1188.000000/1188.000000)
+Caxias(10631.000000/10631.000000)
+Taxa de utilizacao: 87.444510%
+Distancia total ate a sede: 29.302099
+Distancia media: 29.302099
+-------------------------------------------------------------
+Chapadinha tem 1.000000 mamografos alocados e atende as seguintes municipios: 
+Afonso Cunha(250.000000/303.000000)
+Anapurus(770.000000/770.000000)
+Chapadinha(4090.000000/4090.000000)
+Mata Roma(785.000000/785.000000)
+São Benedito do Rio Preto(863.000000/863.000000)
+Taxa de utilizacao: 100.000000%
+Distancia total ate a sede: 168.875397
+Distancia media: 42.218849
+-------------------------------------------------------------
+Codó tem 2.000000 mamografos alocados e atende as seguintes municipios: 
+Codó(7399.000000/7399.000000)
+Timbiras(1595.000000/1595.000000)
+Taxa de utilizacao: 66.543356%
+Distancia total ate a sede: 28.395100
+Distancia media: 28.395100
+-------------------------------------------------------------
+Imperatriz tem 3.000000 mamografos alocados e atende as seguintes municipios: 
+Davinópolis(687.000000/687.000000)
+Governador Edison Lobão(91.000000/1001.000000)
+Imperatriz(17187.000000/17187.000000)
+João Lisboa(1465.000000/1465.000000)
+Senador La Rocque(844.000000/844.000000)
+Taxa de utilizacao: 100.000000%
+Distancia total ate a sede: 83.119904
+Distancia media: 20.779976
+-------------------------------------------------------------
+Lago da Pedra tem 1.000000 mamografos alocados e atende as seguintes municipios: 
+Bom Lugar(812.000000/812.000000)
+Lago da Pedra(2898.000000/2898.000000)
+Lago do Junco(122.000000/625.000000)
+Lago dos Rodrigues(604.000000/604.000000)
+Paulo Ramos(1128.000000/1128.000000)
+Poção de Pedras(1194.000000/1194.000000)
+Taxa de utilizacao: 100.000000%
+Distancia total ate a sede: 144.626099
+Distancia media: 28.925220
+-------------------------------------------------------------
+Pedreiras tem 1.000000 mamografos alocados e atende as seguintes municipios: 
+Bernardo do Mearim(361.000000/361.000000)
+Igarapé Grande(788.000000/788.000000)
+Lima Campos(847.000000/847.000000)
+Pedreiras(2691.000000/2691.000000)
+São Luís Gonzaga do Maranhão(692.000000/1075.000000)
+Trizidela do Vale(1379.000000/1379.000000)
+Taxa de utilizacao: 100.000000%
+Distancia total ate a sede: 126.696503
+Distancia media: 25.339300
+-------------------------------------------------------------
+Pinheiro tem 1.000000 mamografos alocados e atende as seguintes municipios: 
+Peri Mirim(282.000000/863.000000)
+Pinheiro(5358.000000/5358.000000)
+Presidente Sarney(895.000000/895.000000)
+Santa Helena(223.000000/2138.000000)
+Taxa de utilizacao: 100.000000%
+Distancia total ate a sede: 103.963203
+Distancia media: 34.654400
+-------------------------------------------------------------
+Presidente Dutra tem 1.000000 mamografos alocados e atende as seguintes municipios: 
+Gonçalves Dias(1104.000000/1104.000000)
+Presidente Dutra(3057.000000/3057.000000)
+São José dos Basílios(234.000000/502.000000)
+Tuntum(2363.000000/2363.000000)
+Taxa de utilizacao: 100.000000%
+Distancia total ate a sede: 80.524796
+Distancia media: 26.841599
+-------------------------------------------------------------
+Santa Inês tem 1.000000 mamografos alocados e atende as seguintes municipios: 
+Pindaré-Mirim(1380.000000/1917.000000)
+Santa Inês(5378.000000/5378.000000)
+Taxa de utilizacao: 100.000000%
+Distancia total ate a sede: 6.981400
+Distancia media: 6.981400
+-------------------------------------------------------------
+São Bento tem 1.000000 mamografos alocados e atende as seguintes municipios: 
+Bacurituba(313.000000/313.000000)
+Cajapió(556.000000/556.000000)
+Palmeirândia(1168.000000/1168.000000)
+Peri Mirim(581.000000/863.000000)
+São Bento(2872.000000/2872.000000)
+São Vicente Ferrer(1268.000000/1268.000000)
+Taxa de utilizacao: 100.000000%
+Distancia total ate a sede: 119.802696
+Distancia media: 23.960539
+-------------------------------------------------------------
+São José de Ribamar tem 3.000000 mamografos alocados e atende as seguintes municipios: 
+Paço do Lumiar(7937.000000/7937.000000)
+São José de Ribamar(11426.000000/11426.000000)
+Taxa de utilizacao: 95.506560%
+Distancia total ate a sede: 12.207700
+Distancia media: 12.207700
+-------------------------------------------------------------
+São Luís tem 13.000000 mamografos alocados e atende as seguintes municipios: 
+Bacabeira(855.000000/855.000000)
+Raposa(1653.000000/1653.000000)
+São Luís(82574.000000/82574.000000)
+Taxa de utilizacao: 96.844765%
+Distancia total ate a sede: 89.005905
+Distancia media: 44.502953
+-------------------------------------------------------------
+Timon tem 2.000000 mamografos alocados e atende as seguintes municipios: 
+Timon(11081.000000/11081.000000)
+Taxa de utilizacao: 81.984315%
+Distancia total ate a sede: 0.000000
+Distancia media: 0
+-------------------------------------------------------------
+Viana tem 1.000000 mamografos alocados e atende as seguintes municipios: 
+Cajari(935.000000/935.000000)
+Matinha(1386.000000/1386.000000)
+Penalva(1459.000000/1903.000000)
+Viana(2978.000000/2978.000000)
+Taxa de utilizacao: 100.000000%
+Distancia total ate a sede: 92.772003
+Distancia media: 30.924002
+
+
+
+Distancia da rota realizada pela MMU do deposito Açailândia: 272.197998
+Distancia da rota realizada pela MMU do deposito Bacabal: 210.737595
+Distancia da rota realizada pela MMU do deposito Balsas: 172.855301
+Distancia da rota realizada pela MMU do deposito Caxias: 181.598511
+Distancia da rota realizada pela MMU do deposito Codó: 151.183105
+Distancia da rota realizada pela MMU do deposito Imperatriz: 312.225006
+Distancia da rota realizada pela MMU do deposito São Luís: 164.755203
+Distancia da rota realizada pela MMU do deposito Timon: 241.978394
+Distancia total: 1707.531128
+
+
+A carreta da municipio Açailândia faz a seguinte rota: 
+
+Buriticupu(3119.000000/3119.000000)
+Santa Luzia(3612.000000/3666.000000)
+taxa de utilizacao da MMU: 99.600479%
+-------------------------------------------
+A carreta da municipio Bacabal faz a seguinte rota: 
+
+Vitorino Freire(1752.000000/2012.000000)
+Bom Jardim(2113.000000/2113.000000)
+Zé Doca(2866.000000/2866.000000)
+taxa de utilizacao da MMU: 99.600479%
+-------------------------------------------
+A carreta da municipio Balsas faz a seguinte rota: 
+
+Balsas(4425.000000/4425.000000)
+Riachão(1198.000000/1198.000000)
+Carolina(1111.000000/1488.000000)
+taxa de utilizacao da MMU: 99.644867%
+-------------------------------------------
+A carreta da municipio Caxias faz a seguinte rota: 
+
+Coelho Neto(2872.000000/3025.000000)
+Duque Bacelar(586.000000/586.000000)
+Buriti(1386.000000/1386.000000)
+Brejo(1885.000000/1885.000000)
+taxa de utilizacao da MMU: 99.570877%
+-------------------------------------------
+A carreta da municipio Codó faz a seguinte rota: 
+
+Coroatá(3818.000000/3818.000000)
+Vargem Grande(2523.000000/2523.000000)
+Nina Rodrigues(394.000000/619.000000)
+taxa de utilizacao da MMU: 99.659660%
+-------------------------------------------
+A carreta da municipio Imperatriz faz a seguinte rota: 
+
+Grajaú(1700.000000/3164.000000)
+Barra do Corda(5029.000000/5029.000000)
+taxa de utilizacao da MMU: 99.570877%
+-------------------------------------------
+A carreta da municipio São Luís faz a seguinte rota: 
+
+Santa Rita(2028.000000/2028.000000)
+Itapecuru Mirim(3663.000000/3663.000000)
+Anajatuba(1044.000000/1541.000000)
+taxa de utilizacao da MMU: 99.659660%
+-------------------------------------------
+A carreta da municipio Timon faz a seguinte rota: 
+
+Matões(1772.000000/1772.000000)
+Parnarama(2004.000000/2004.000000)
+Buriti Bravo(1470.000000/1470.000000)
+Colinas(1479.000000/2288.000000)
+taxa de utilizacao da MMU: 99.511688%
+-------------------------------------------

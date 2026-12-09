@@ -1,0 +1,348 @@
+Águas Lindas de Goiás tem 2 mamografos fixos e atende os municipios:
+
+Águas Lindas de Goiás (11133/11133) 
+Santo Antônio do Descoberto (2383/4345) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Anápolis tem 5 mamografos fixos e atende os municipios:
+
+Anápolis (30753/30753) 
+Campo Limpo de Goiás (498/498) 
+Goianápolis (849/849) 
+Nerópolis (804/2192) 
+Ouro Verde de Goiás (336/336) 
+Terezópolis de Goiás (550/550) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Aparecida de Goiânia tem 6 mamografos fixos e atende os municipios:
+
+Aparecida de Goiânia (39575/39575) 
+Hidrolândia (973/1536) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Caldas Novas tem 2 mamografos fixos e atende os municipios:
+
+Água Limpa (161/161) 
+Caldas Novas (7244/7244) 
+Corumbaíba (763/763) 
+Marzagão (168/168) 
+Morrinhos (3806/3806) 
+Rio Quente (343/343) 
+Taxa de utilizacao 92.372%
+
+-------------------------------------------------
+Catalão tem 2 mamografos fixos e atende os municipios:
+
+Anhanguera (105/105) 
+Catalão (8018/8018) 
+Cumari (244/244) 
+Davinópolis (185/185) 
+Goiandira (471/471) 
+Nova Aurora (198/198) 
+Ouvidor (505/505) 
+Três Ranchos (256/256) 
+Taxa de utilizacao 73.8532%
+
+-------------------------------------------------
+Ceres tem 1 mamografos fixos e atende os municipios:
+
+Carmo do Rio Verde (824/824) 
+Ceres (2070/2070) 
+Ipiranga de Goiás (271/271) 
+Nova Glória (723/723) 
+Rialma (955/955) 
+Rianápolis (363/363) 
+Rubiataba (133/1672) 
+São Patrício (197/197) 
+Uruana (1222/1222) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Corumbá de Goiás tem 1 mamografos fixos e atende os municipios:
+
+Abadiânia (1427/1427) 
+Alexânia (1234/1980) 
+Cocalzinho de Goiás (1381/1381) 
+Corumbá de Goiás (793/793) 
+Pirenópolis (1923/1923) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Formosa tem 2 mamografos fixos e atende os municipios:
+
+Formosa (7961/7961) 
+Planaltina (5555/5578) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Goianésia tem 1 mamografos fixos e atende os municipios:
+
+Barro Alto (484/676) 
+Goianésia (5131/5131) 
+Santa Isabel (366/366) 
+Santa Rita do Novo Destino (292/292) 
+Vila Propício (485/485) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Goiânia tem 19 mamografos fixos e atende os municipios:
+
+Abadia de Goiás (707/707) 
+Caldazinha (176/312) 
+Goiânia (124359/124359) 
+Goianira (2676/2676) 
+Santo Antônio de Goiás (484/484) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Inhumas tem 1 mamografos fixos e atende os municipios:
+
+Araçu (168/336) 
+Caturaí (81/409) 
+Damolândia (305/305) 
+Inhumas (4563/4563) 
+Itauçu (863/863) 
+Nova Veneza (778/778) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Itaberaí tem 1 mamografos fixos e atende os municipios:
+
+Americano do Brasil (461/461) 
+Goiás (2078/2095) 
+Heitoraí (337/337) 
+Itaberaí (3133/3133) 
+Itaguari (394/394) 
+Taquaral de Goiás (355/355) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Itaguaru tem 1 mamografos fixos e atende os municipios:
+
+Itaguaru (513/513) 
+Itapuranga (2362/2362) 
+Jaraguá (3513/3513) 
+Jesúpolis (138/202) 
+Santa Rosa de Goiás (232/232) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Itumbiara tem 2 mamografos fixos e atende os municipios:
+
+Buriti Alegre (817/817) 
+Cachoeira Dourada (695/695) 
+Goiatuba (2836/2900) 
+Itumbiara (8946/8946) 
+Panamá (222/222) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Jataí tem 2 mamografos fixos e atende os municipios:
+
+Jataí (7415/7415) 
+Taxa de utilizacao 54.8609%
+
+-------------------------------------------------
+Jaupaci tem 1 mamografos fixos e atende os municipios:
+
+Fazenda Nova (521/521) 
+Iporá (3021/3021) 
+Israelândia (274/274) 
+Jaupaci (281/281) 
+Jussara (1610/1610) 
+Montes Claros de Goiás (701/701) 
+Novo Brasil (284/284) 
+Taxa de utilizacao 99.0234%
+
+-------------------------------------------------
+Luziânia tem 2 mamografos fixos e atende os municipios:
+
+Cidade Ocidental (526/4357) 
+Luziânia (12990/12990) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Palmeiras de Goiás tem 1 mamografos fixos e atende os municipios:
+
+Anicuns (1459/1691) 
+Cezarina (676/676) 
+Indiara (1091/1091) 
+Jandaia (565/565) 
+Nazário (749/749) 
+Palmeiras de Goiás (2218/2218) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Pires do Rio tem 1 mamografos fixos e atende os municipios:
+
+Ipameri (1962/2201) 
+Orizona (1362/1362) 
+Palmelo (228/228) 
+Pires do Rio (2672/2672) 
+Santa Cruz de Goiás (263/263) 
+Urutaí (271/271) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Rio Verde tem 3 mamografos fixos e atende os municipios:
+
+Montividiu (927/927) 
+Rio Verde (14392/14392) 
+Santa Helena de Goiás (3111/3111) 
+Santo Antônio da Barra (356/356) 
+Taxa de utilizacao 92.6606%
+
+-------------------------------------------------
+São Luís de Montes Belos tem 1 mamografos fixos e atende os municipios:
+
+Adelândia (212/212) 
+Aurilândia (310/310) 
+Cachoeira de Goiás (110/110) 
+Córrego do Ouro (214/214) 
+Firminópolis (1333/1333) 
+Moiporá (10/150) 
+Palminópolis (378/378) 
+Sanclerlândia (667/667) 
+São João da Paraúna (136/136) 
+São Luís de Montes Belos (2960/2960) 
+Turvânia (428/428) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Senador Canedo tem 2 mamografos fixos e atende os municipios:
+
+Bela Vista de Goiás (2294/2294) 
+Bonfinópolis (808/808) 
+Caldazinha (136/312) 
+Hidrolândia (563/1536) 
+Leopoldo de Bulhões (599/599) 
+Nerópolis (1388/2192) 
+Senador Canedo (7202/7202) 
+Taxa de utilizacao 96.1083%
+
+-------------------------------------------------
+Trindade tem 2 mamografos fixos e atende os municipios:
+
+Aragoiânia (830/830) 
+Brazabrantes (344/344) 
+Campestre de Goiás (285/285) 
+Caturaí (328/409) 
+Guapó (1152/1152) 
+Santa Bárbara de Goiás (498/498) 
+Trindade (10079/10079) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Valparaíso de Goiás tem 2 mamografos fixos e atende os municipios:
+
+Cidade Ocidental (938/4357) 
+Novo Gama (2484/6656) 
+Valparaíso de Goiás (10094/10094) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Brasília tem 35 mamografos fixos e atende os municipios:
+
+Cidade Ocidental (2893/4357) 
+Brasília (233637/233637) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+
+Cobertura possivel 687377 exames
+
+
+
+Cobertura provavel de 671561.835085 exames
+
+Distância da rota realizada pela MMU 1 da sede de MMUs Águas Lindas de Goiás: 342.461400
+Distância da rota realizada pela MMU 1 da sede de MMUs Catalão: 666.496300
+Distância da rota realizada pela MMU 1 da sede de MMUs Goiânia: 789.530300
+Distância da rota realizada pela MMU 1 da sede de MMUs Itumbiara: 826.039000
+Distância da rota realizada pela MMU 1 da sede de MMUs Jataí: 200.323700
+Distância da rota realizada pela MMU 1 da sede de MMUs Brasília: 695.106900
+Distância total: 3519.957600
+
+
+============================================================
+ROTAS DAS MMUs (exames realizados pela MMU / demanda do municipio)
+============================================================
+A MMU 1 do municipio Águas Lindas de Goiás faz a seguinte rota:
+  Águas Lindas de Goiás (base)
+  Santo Antônio do Descoberto (1962/4345)
+  Novo Gama (4172/6656)
+  Gameleira de Goiás (289/289)
+  Cristianópolis (274/274)
+Distância: 342.46 km  |  Utilizacao: 99.67% (capacidade efetiva: 6719.17)
+============================================================
+A MMU 1 do municipio Catalão faz a seguinte rota:
+  Catalão (base)
+  Ipameri (239/2201)
+  Campo Alegre de Goiás (475/475)
+  Cristalina (3589/3589)
+  Alexânia (746/1980)
+  Silvânia (1561/1561)
+  Jesúpolis (64/202)
+Distância: 666.50 km  |  Utilizacao: 99.77% (capacidade efetiva: 6689.57)
+============================================================
+A MMU 1 do municipio Goiânia faz a seguinte rota:
+  Goiânia (base)
+  Professor Jamil (297/297)
+  Cromínia (314/314)
+  Mairipotaba (226/226)
+  Varjão (344/344)
+  Edealina (318/318)
+  Pontalina (1583/1583)
+  Aloândia (184/184)
+  Joviânia (583/583)
+  Vicentinópolis (593/593)
+  Edéia (958/958)
+  Porteirão (259/259)
+  Turvelândia (312/312)
+  Castelândia (282/282)
+  Aparecida do Rio Doce (192/192)
+  Lagoa Santa (145/145)
+Distância: 789.53 km  |  Utilizacao: 99.17% (capacidade efetiva: 6645.36)
+============================================================
+A MMU 1 do municipio Itumbiara faz a seguinte rota:
+  Itumbiara (base)
+  Bom Jesus de Goiás (1633/1633)
+  Inaciolândia (470/470)
+  Gouvelândia (431/431)
+  Caçu (1153/1153)
+  Itarumã (529/529)
+  Itajá (358/358)
+  Aporé (271/271)
+  Serranópolis (552/552)
+  Chapadão do Céu (435/435)
+  Portelândia (322/322)
+  Perolândia (233/233)
+Distância: 826.04 km  |  Utilizacao: 95.92% (capacidade efetiva: 6658.93)
+============================================================
+A MMU 1 do municipio Jataí faz a seguinte rota:
+  Jataí (base)
+  Mineiros (4329/4329)
+  Santa Rita do Araguaia (586/586)
+Distância: 200.32 km  |  Utilizacao: 72.96% (capacidade efetiva: 6736.65)
+============================================================
+A MMU 1 do municipio Brasília faz a seguinte rota:
+  Brasília (base)
+  Padre Bernardo (2252/2252)
+  Mimoso de Goiás (187/187)
+  Água Fria de Goiás (399/399)
+  São João d'Aliança (757/757)
+  Alto Paraíso de Goiás (535/535)
+  Teresina de Goiás (181/181)
+  Cavalcante (518/518)
+  Nova Roma (261/261)
+  Iaciara (789/789)
+  Guarani de Goiás (274/274)
+  Simolândia (423/423)
+Distância: 695.11 km  |  Utilizacao: 98.63% (capacidade efetiva: 6667.66)
+============================================================
+
+SOLUCAO VIAVEL: todas as restricoes foram satisfeitas.
+

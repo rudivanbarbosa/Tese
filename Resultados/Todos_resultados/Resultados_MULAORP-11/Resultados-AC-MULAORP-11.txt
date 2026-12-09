@@ -1,0 +1,122 @@
+Version identifier: 20.1.0.0 | 2020-11-10 | 9bedb6d68
+CPXPARAM_Threads                                 1
+CPXPARAM_TimeLimit                               3600
+Tried aggregator 2 times.
+MIP Presolve eliminated 22080 rows and 19535 columns.
+MIP Presolve modified 50 coefficients.
+Aggregator did 175 substitutions.
+Reduced MIP has 1007 rows, 980 columns, and 4424 nonzeros.
+Reduced MIP has 535 binaries, 85 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.02 sec. (19.71 ticks)
+Found incumbent of value 12915.000000 after 0.03 sec. (29.34 ticks)
+Probing fixed 0 vars, tightened 4 bounds.
+Probing time = 0.00 sec. (1.81 ticks)
+Tried aggregator 1 time.
+Detecting symmetries...
+MIP Presolve modified 55 coefficients.
+Reduced MIP has 1007 rows, 980 columns, and 4421 nonzeros.
+Reduced MIP has 535 binaries, 85 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.00 sec. (3.39 ticks)
+Probing time = 0.00 sec. (2.08 ticks)
+Clique table members: 688.
+MIP emphasis: balance optimality and feasibility.
+MIP search method: dynamic search.
+Parallel mode: none, using 1 thread.
+Root relaxation solution time = 0.00 sec. (5.45 ticks)
+
+        Nodes                                         Cuts/
+   Node  Left     Objective  IInf  Best Integer    Best Bound    ItCnt     Gap
+
+*     0+    0                        12915.0000    72905.0000           464.50%
+      0     0    24913.0000   110    12915.0000    24913.0000      353   92.90%
+      0     0    24913.0000    80    12915.0000      Cuts: 23      410   92.90%
+      0     0    24913.0000   102    12915.0000      Cuts: 64      535   92.90%
+      0     0    24913.0000    37    12915.0000       Cuts: 9      559   92.90%
+      0     0    24913.0000    62    12915.0000      Cuts: 18      670   92.90%
+*     0+    0                        21907.0000    24913.0000            13.72%
+      0     0        cutoff          21907.0000    24913.0000      670   13.72%
+Detecting symmetries...
+      0     2    24913.0000    34    21907.0000    24913.0000      670   13.72%
+Elapsed time = 0.12 sec. (147.85 ticks, tree = 0.01 MB, solutions = 2)
+    288   216    infeasible          21907.0000    24913.0000     7520   13.72%
+    637   421    24913.0000    22    21907.0000    24913.0000    14729   13.72%
+    846   435    infeasible          21907.0000    24913.0000    22230   13.72%
+   1046   445    infeasible          21907.0000    24913.0000    31313   13.72%
+   1196   499    24913.0000    56    21907.0000    24913.0000    39277   13.72%
+   1446   597    24913.0000   107    21907.0000    24913.0000    47023   13.72%
+*  1503+  646                        23497.0000    24913.0000             6.03%
+*  1506+  645                        24132.0000    24913.0000             3.24%
+*  1506+    0                        24913.0000    24913.0000             0.00%
+
+Clique cuts applied:  4
+Cover cuts applied:  5
+Implied bound cuts applied:  123
+Flow cuts applied:  13
+Mixed integer rounding cuts applied:  7
+Zero-half cuts applied:  7
+Gomory fractional cuts applied:  2
+
+Root node processing (before b&c):
+  Real time             =    0.12 sec. (148.94 ticks)
+Sequential b&c:
+  Real time             =    1.14 sec. (1573.10 ticks)
+                          ------------
+Total (root+branch&cut) =    1.26 sec. (1722.04 ticks)
+Demanda total do estado:  24913
+Demanda atendida = 24913
+
+
+
+
+Distancia da rota realizada pela MMU do deposito Brasiléia: 293.776398
+Distancia da rota realizada pela MMU do deposito Cruzeiro do Sul: 405.064087
+Distancia da rota realizada pela MMU do deposito Rio Branco: 542.166077
+Distancia da rota realizada pela MMU do deposito Sena Madureira: 667.414673
+Distancia da rota realizada pela MMU do deposito Tarauacá: 346.988403
+Distancia total: 2255.409668
+
+
+A carreta do municipio Brasiléia faz a seguinte rota: 
+
+Assis Brasil(346.000000/346.000000)
+Brasiléia(1385.000000/1385.000000)
+Xapuri(957.000000/957.000000)
+taxa de utilizacao da MMU: 39.775082%
+-------------------------------------------
+A carreta do municipio Cruzeiro do Sul faz a seguinte rota: 
+
+Jordão(178.000000/178.000000)
+Porto Walter(295.000000/295.000000)
+Rodrigues Alves(635.000000/635.000000)
+Cruzeiro do Sul(4076.000000/4076.000000)
+Mâncio Lima(827.000000/827.000000)
+Marechal Thaumaturgo(494.000000/494.000000)
+taxa de utilizacao da MMU: 96.256287%
+-------------------------------------------
+A carreta do municipio Rio Branco faz a seguinte rota: 
+
+Rio Branco(3957.000000/3957.000000)
+Plácido de Castro(158.000000/1094.000000)
+Porto Acre(986.000000/986.000000)
+Capixaba(596.000000/676.000000)
+Epitaciolândia(1004.000000/1004.000000)
+taxa de utilizacao da MMU: 99.156555%
+-------------------------------------------
+A carreta do municipio Sena Madureira faz a seguinte rota: 
+
+Sena Madureira(1975.000000/1975.000000)
+Senador Guiomard(1290.000000/1290.000000)
+Capixaba(80.000000/676.000000)
+Acrelândia(781.000000/781.000000)
+Bujari(563.000000/563.000000)
+Plácido de Castro(936.000000/1094.000000)
+taxa de utilizacao da MMU: 83.234688%
+-------------------------------------------
+A carreta do municipio Tarauacá faz a seguinte rota: 
+
+Tarauacá(1522.000000/1522.000000)
+Santa Rosa do Purus(200.000000/200.000000)
+Manoel Urbano(370.000000/370.000000)
+Feijó(1302.000000/1302.000000)
+taxa de utilizacao da MMU: 50.221962%
+-------------------------------------------

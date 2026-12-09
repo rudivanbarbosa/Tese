@@ -1,0 +1,154 @@
+Aracruz tem 2 mamografos fixos e atende os municipios:
+
+Aracruz (7155/7155) 
+Fundão (1650/1650) 
+Ibiraçu (986/986) 
+João Neiva (1438/1438) 
+Santa Leopoldina (291/954) 
+Santa Teresa (1996/1996) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Cachoeiro de Itapemirim tem 3 mamografos fixos e atende os municipios:
+
+Atílio Vivácqua (884/884) 
+Cachoeiro de Itapemirim (16810/16810) 
+Muqui (89/1263) 
+Rio Novo do Sul (925/925) 
+Vargem Alta (1566/1566) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Colatina tem 2 mamografos fixos e atende os municipios:
+
+Baixo Guandu (610/2540) 
+Colatina (10763/10763) 
+Marilândia (1129/1129) 
+São Roque do Canaã (1014/1014) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Guarapari tem 2 mamografos fixos e atende os municipios:
+
+Anchieta (2234/2234) 
+Guarapari (10447/10447) 
+Piúma (835/1822) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Linhares tem 2 mamografos fixos e atende os municipios:
+
+Linhares (11612/11612) 
+Rio Bananal (225/1432) 
+Sooretama (1679/1679) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+São Mateus tem 2 mamografos fixos e atende os municipios:
+
+Conceição da Barra (2091/2091) 
+Jaguaré (1666/1999) 
+São Mateus (9759/9759) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Serra tem 6 mamografos fixos e atende os municipios:
+
+Cariacica (3511/28642) 
+Serra (37037/37037) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Vitória tem 15 mamografos fixos e atende os municipios:
+
+Cariacica (25131/28642) 
+Viana (2362/5485) 
+Vila Velha (41881/41881) 
+Vitória (31996/31996) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+
+Cobertura possivel 269794 exames
+
+
+
+Cobertura provavel de 261366.758726 exames
+
+Distância da rota realizada pela MMU 1 da sede de MMUs Cachoeiro de Itapemirim: 345.882600
+Distância da rota realizada pela MMU 1 da sede de MMUs Colatina: 384.046600
+Distância da rota realizada pela MMU 1 da sede de MMUs Guarapari: 319.989200
+Distância da rota realizada pela MMU 1 da sede de MMUs Linhares: 573.271400
+Distância da rota realizada pela MMU 1 da sede de MMUs São Mateus: 282.547700
+Distância da rota realizada pela MMU 1 da sede de MMUs Vitória: 254.354200
+Distância total: 2160.091700
+
+
+============================================================
+ROTAS DAS MMUs (exames realizados pela MMU / demanda do municipio)
+============================================================
+A MMU 1 do municipio Cachoeiro de Itapemirim faz a seguinte rota:
+  Cachoeiro de Itapemirim (base)
+  Jerônimo Monteiro (1059/1059)
+  Divino de São Lourenço (322/322)
+  Dores do Rio Preto (487/487)
+  Apiacá (609/609)
+  Bom Jesus do Norte (830/830)
+  Mimoso do Sul (2212/2212)
+  Muqui (1174/1263)
+  Cachoeiro de Itapemirim (base)
+Distância: 345.88 km  |  Utilizacao: 99.79% (capacidade efetiva: 6706.94)
+============================================================
+A MMU 1 do municipio Colatina faz a seguinte rota:
+  Colatina (base)
+  Itaguaçu (1272/1272)
+  Laranja da Terra (964/964)
+  Itarana (902/902)
+  Baixo Guandu (1930/2540)
+  Governador Lindenberg (920/920)
+  São Domingos do Norte (650/650)
+  Colatina (base)
+Distância: 384.05 km  |  Utilizacao: 98.95% (capacidade efetiva: 6708.40)
+============================================================
+A MMU 1 do municipio Guarapari faz a seguinte rota:
+  Guarapari (base)
+  Santa Leopoldina (663/954)
+  Alfredo Chaves (1261/1261)
+  Iconha (1183/1183)
+  Itapemirim (2594/2594)
+  Piúma (987/1822)
+  Guarapari (base)
+Distância: 319.99 km  |  Utilizacao: 99.57% (capacidade efetiva: 6716.67)
+============================================================
+A MMU 1 do municipio Linhares faz a seguinte rota:
+  Linhares (base)
+  Jaguaré (333/1999)
+  Mucurici (440/440)
+  Vila Valério (1024/1024)
+  São Gabriel da Palha (2885/2885)
+  Águia Branca (712/712)
+  Rio Bananal (1207/1432)
+  Linhares (base)
+Distância: 573.27 km  |  Utilizacao: 98.58% (capacidade efetiva: 6695.78)
+============================================================
+A MMU 1 do municipio São Mateus faz a seguinte rota:
+  São Mateus (base)
+  Boa Esperança (1122/1122)
+  Pinheiros (1827/1827)
+  Ponto Belo (623/623)
+  Montanha (1445/1445)
+  Pedro Canário (1670/1670)
+  São Mateus (base)
+Distância: 282.55 km  |  Utilizacao: 99.52% (capacidade efetiva: 6719.16)
+============================================================
+A MMU 1 do municipio Vitória faz a seguinte rota:
+  Vitória (base)
+  Conceição do Castelo (959/959)
+  Domingos Martins (2633/2633)
+  Viana (3123/5485)
+  Vitória (base)
+Distância: 254.35 km  |  Utilizacao: 99.79% (capacidade efetiva: 6729.04)
+============================================================
+
+SOLUCAO VIAVEL: todas as restricoes foram satisfeitas.
+

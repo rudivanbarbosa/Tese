@@ -1,0 +1,942 @@
+Alegrete tem 2 mamografos fixos e atende os municipios:
+
+Alegrete (6622/6622) 
+Manoel Viana (647/647) 
+Taxa de utilizacao 53.7807%
+
+-------------------------------------------------
+Alvorada tem 3 mamografos fixos e atende os municipios:
+
+Alvorada (15987/15987) 
+Ivoti (1643/2304) 
+Taxa de utilizacao 86.9587%
+
+-------------------------------------------------
+Arroio Grande tem 1 mamografos fixos e atende os municipios:
+
+Arroio Grande (1556/1556) 
+Herval (539/539) 
+Jaguarão (2451/2451) 
+Taxa de utilizacao 67.2684%
+
+-------------------------------------------------
+Bagé tem 2 mamografos fixos e atende os municipios:
+
+Aceguá (347/347) 
+Bagé (10356/10356) 
+Hulha Negra (456/456) 
+Taxa de utilizacao 82.5614%
+
+-------------------------------------------------
+Bento Gonçalves tem 2 mamografos fixos e atende os municipios:
+
+Bento Gonçalves (10677/10677) 
+Garibaldi (2839/3204) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Bom Princípio tem 2 mamografos fixos e atende os municipios:
+
+Alto Feliz (275/275) 
+Barão (516/516) 
+Bom Princípio (1191/1191) 
+Brochier (465/465) 
+Carlos Barbosa (2678/2678) 
+Farroupilha (453/6323) 
+Feliz (1253/1253) 
+Garibaldi (365/3204) 
+Harmonia (423/423) 
+Linha Nova (162/162) 
+Maratá (262/262) 
+Nova Petrópolis (1205/1918) 
+Picada Café (540/540) 
+Presidente Lucena (253/253) 
+Salvador do Sul (648/648) 
+São José do Hortêncio (431/431) 
+São Pedro da Serra (299/299) 
+São Sebastião do Caí (1042/2241) 
+São Vendelino (211/211) 
+Tupandi (345/345) 
+Vale Real (499/499) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Cacequi tem 1 mamografos fixos e atende os municipios:
+
+Cacequi (1073/1073) 
+Mata (428/428) 
+Rosário do Sul (3470/3470) 
+São Vicente do Sul (782/782) 
+Taxa de utilizacao 85.1287%
+
+-------------------------------------------------
+Cachoeira do Sul tem 2 mamografos fixos e atende os municipios:
+
+Cachoeira do Sul (7707/7707) 
+Candelária (2673/2673) 
+Cerro Branco (436/436) 
+Novo Cabrais (373/373) 
+Taxa de utilizacao 82.7834%
+
+-------------------------------------------------
+Cachoeirinha tem 2 mamografos fixos e atende os municipios:
+
+Cachoeirinha (11152/11152) 
+Dois Irmãos (2364/2863) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Camaquã tem 2 mamografos fixos e atende os municipios:
+
+Arambaré (17/364) 
+Camaquã (5726/5726) 
+Chuvisca (387/387) 
+Cristal (628/628) 
+Dom Feliciano (1093/1093) 
+Taxa de utilizacao 58.0867%
+
+-------------------------------------------------
+Canela tem 1 mamografos fixos e atende os municipios:
+
+Canela (3606/3606) 
+Gramado (3152/3220) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Canguçu tem 1 mamografos fixos e atende os municipios:
+
+Arroio do Padre (226/226) 
+Canguçu (4655/4655) 
+Piratini (1793/1793) 
+Taxa de utilizacao 98.757%
+
+-------------------------------------------------
+Canoas tem 5 mamografos fixos e atende os municipios:
+
+Campo Bom (767/6058) 
+Canoas (28732/28732) 
+Estância Velha (4291/4291) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Capão da Canoa tem 2 mamografos fixos e atende os municipios:
+
+Capão da Canoa (4550/4550) 
+Itati (223/223) 
+Terra de Areia (947/947) 
+Três Forquilhas (228/239) 
+Xangri-lá (1265/1265) 
+Taxa de utilizacao 53.3664%
+
+-------------------------------------------------
+Carazinho tem 2 mamografos fixos e atende os municipios:
+
+Carazinho (5719/5719) 
+Não-Me-Toque (822/1518) 
+Saldanha Marinho (280/280) 
+Santo Antônio do Planalto (217/217) 
+Taxa de utilizacao 52.0716%
+
+-------------------------------------------------
+Caxias do Sul tem 8 mamografos fixos e atende os municipios:
+
+Caxias do Sul (41436/41436) 
+Farroupilha (5870/6323) 
+Ipê (512/551) 
+Monte Belo do Sul (258/258) 
+Nova Petrópolis (713/1918) 
+Pinto Bandeira (285/285) 
+Taxa de utilizacao 90.7702%
+
+-------------------------------------------------
+Encantado tem 1 mamografos fixos e atende os municipios:
+
+Bom Retiro do Sul (388/1107) 
+Capitão (222/222) 
+Coqueiro Baixo (146/146) 
+Coronel Pilar (157/157) 
+Cotiporã (221/379) 
+Doutor Ricardo (179/179) 
+Encantado (2136/2136) 
+Forquetinha (241/241) 
+Marques de Souza (380/380) 
+Mato Leitão (117/406) 
+Muçum (487/487) 
+Nova Bréscia (332/332) 
+Putinga (374/374) 
+Relvado (190/190) 
+Santa Clara do Sul (295/565) 
+Santa Tereza (169/169) 
+Travesseiro (236/236) 
+Taxa de utilizacao 92.7789%
+
+-------------------------------------------------
+Erechim tem 3 mamografos fixos e atende os municipios:
+
+Aratiba (649/649) 
+Áurea (334/334) 
+Barão de Cotegipe (621/621) 
+Barra do Rio Azul (170/170) 
+Benjamin Constant do Sul (137/137) 
+Campinas do Sul (578/578) 
+Carlos Gomes (129/129) 
+Centenário (263/263) 
+Cruzaltense (175/175) 
+Entre Rios do Sul (266/266) 
+Erebango (256/256) 
+Erechim (9347/9347) 
+Erval Grande (432/432) 
+Estação (557/557) 
+Faxinalzinho (211/211) 
+Gaurama (561/561) 
+Getúlio Vargas (1531/1531) 
+Ipiranga do Sul (199/199) 
+Itatiba do Sul (326/326) 
+Jacutinga (357/357) 
+Marcelino Ramos (424/424) 
+Mariano Moro (211/211) 
+Paulo Bento (212/212) 
+Ponte Preta (158/158) 
+Quatro Irmãos (136/136) 
+São Valentim (323/323) 
+Sertão (565/565) 
+Severiano de Almeida (349/349) 
+Três Arroios (293/293) 
+Viadutos (483/483) 
+Taxa de utilizacao 99.8964%
+
+-------------------------------------------------
+Esteio tem 2 mamografos fixos e atende os municipios:
+
+Dois Irmãos (499/2863) 
+Esteio (7354/7354) 
+Lindolfo Collor (464/464) 
+Morro Reuter (617/617) 
+São Sebastião do Caí (355/2241) 
+Sapiranga (4227/6314) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Faxinal do Soturno tem 1 mamografos fixos e atende os municipios:
+
+Agudo (1376/1461) 
+Dona Francisca (281/281) 
+Faxinal do Soturno (611/611) 
+Ivorá (177/177) 
+Júlio de Castilhos (1683/1683) 
+Nova Palma (549/549) 
+Pinhal Grande (352/352) 
+Restinga Sêca (783/1482) 
+São João do Polêsine (267/267) 
+Taxa de utilizacao 89.9526%
+
+-------------------------------------------------
+Flores da Cunha tem 1 mamografos fixos e atende os municipios:
+
+Antônio Prado (1309/1309) 
+Flores da Cunha (2799/2799) 
+Ipê (39/551) 
+Nova Pádua (259/259) 
+Nova Roma do Sul (339/339) 
+São Marcos (2013/2013) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Fortaleza dos Valos tem 1 mamografos fixos e atende os municipios:
+
+Alto Alegre (106/155) 
+Boa Vista do Incra (226/226) 
+Campos Borges (323/323) 
+Cruz Alta (2269/5367) 
+Fortaleza dos Valos (416/416) 
+Quinze de Novembro (346/346) 
+Taxa de utilizacao 54.5428%
+
+-------------------------------------------------
+Frederico Westphalen tem 2 mamografos fixos e atende os municipios:
+
+Ametista do Sul (613/613) 
+Caiçara (460/460) 
+Erval Seco (620/620) 
+Frederico Westphalen (2627/2627) 
+Iraí (622/622) 
+Palmitinho (661/661) 
+Pinheirinho do Vale (379/379) 
+Seberi (955/955) 
+Taquaruçu do Sul (264/264) 
+Vicente Dutra (383/383) 
+Vista Alegre (267/267) 
+Taxa de utilizacao 58.0867%
+
+-------------------------------------------------
+Gravataí tem 4 mamografos fixos e atende os municipios:
+
+Glorinha (681/681) 
+Gravataí (22986/22986) 
+Taquara (3365/4928) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Guaíba tem 2 mamografos fixos e atende os municipios:
+
+Barra do Ribeiro (1161/1161) 
+Charqueadas (885/3014) 
+Eldorado do Sul (2882/3176) 
+Guaíba (8588/8588) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Guaporé tem 2 mamografos fixos e atende os municipios:
+
+Anta Gorda (595/595) 
+Casca (888/888) 
+Cotiporã (158/379) 
+Dois Lajeados (345/345) 
+Fagundes Varela (251/251) 
+Guaporé (2265/2265) 
+Itapuca (172/172) 
+Montauri (146/146) 
+Nova Alvorada (318/318) 
+Paraí (711/711) 
+Santo Antônio do Palma (92/181) 
+São Domingos do Sul (316/316) 
+São Valentim do Sul (231/231) 
+Serafina Corrêa (1396/1396) 
+União da Serra (105/105) 
+Vanini (197/197) 
+Vespasiano Corrêa (177/177) 
+Vila Maria (421/421) 
+Vista Alegre do Prata (29/149) 
+Taxa de utilizacao 65.2042%
+
+-------------------------------------------------
+Igrejinha tem 2 mamografos fixos e atende os municipios:
+
+Araricá (497/497) 
+Gramado (68/3220) 
+Igrejinha (2895/2895) 
+Nova Hartz (1064/1616) 
+Riozinho (402/402) 
+Santa Maria do Herval (603/603) 
+São Francisco de Paula (1685/1685) 
+Três Coroas (2144/2144) 
+Taxa de utilizacao 69.2365%
+
+-------------------------------------------------
+Ijuí tem 3 mamografos fixos e atende os municipios:
+
+Ajuricaba (671/671) 
+Augusto Pestana (692/692) 
+Boa Vista do Cadeado (214/214) 
+Bozano (205/205) 
+Catuípe (893/893) 
+Coronel Barros (243/243) 
+Cruz Alta (1135/5367) 
+Entre-Ijuís (819/819) 
+Eugênio de Castro (249/249) 
+Ijuí (7496/7496) 
+Jóia (750/750) 
+Pejuçara (363/363) 
+Taxa de utilizacao 67.7222%
+
+-------------------------------------------------
+Lagoa Vermelha tem 1 mamografos fixos e atende os municipios:
+
+Capão Bonito do Sul (130/130) 
+Esmeralda (280/280) 
+Guabiju (154/154) 
+Ibiraiaras (673/673) 
+Lagoa Vermelha (2486/2486) 
+Santo Expedito do Sul (237/237) 
+São Jorge (275/275) 
+Tupanci do Sul (143/143) 
+Taxa de utilizacao 64.7825%
+
+-------------------------------------------------
+Lajeado tem 3 mamografos fixos e atende os municipios:
+
+Arroio do Meio (1949/1949) 
+Canudos do Vale (157/157) 
+Cruzeiro do Sul (1133/1133) 
+Estrela (2961/2961) 
+Lajeado (7203/7203) 
+Pouso Novo (20/138) 
+Progresso (529/529) 
+Santa Clara do Sul (270/565) 
+Sério (183/183) 
+Taxa de utilizacao 71.0516%
+
+-------------------------------------------------
+Montenegro tem 1 mamografos fixos e atende os municipios:
+
+Montenegro (5353/5353) 
+Pareci Novo (342/342) 
+São José do Sul (219/219) 
+São Sebastião do Caí (844/2241) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Nova Prata tem 1 mamografos fixos e atende os municipios:
+
+André da Rocha (132/132) 
+Nova Araçá (406/406) 
+Nova Bassano (837/837) 
+Nova Prata (2290/2290) 
+Protásio Alves (191/191) 
+Veranópolis (2437/2437) 
+Vila Flores (345/345) 
+Vista Alegre do Prata (120/149) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Novo Hamburgo tem 4 mamografos fixos e atende os municipios:
+
+Campo Bom (5274/6058) 
+Novo Hamburgo (21758/21758) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Palmeira das Missões tem 1 mamografos fixos e atende os municipios:
+
+Boa Vista das Missões (193/193) 
+Cerro Grande (218/218) 
+Coronel Bicaco (659/659) 
+Dois Irmãos das Missões (167/167) 
+Jaboticaba (347/347) 
+Lajeado do Bugre (180/180) 
+Nova Ramada (201/201) 
+Novo Tiradentes (190/190) 
+Palmeira das Missões (2822/2822) 
+Pinhal (238/238) 
+Redentora (637/637) 
+Rodeio Bonito (440/566) 
+Sagrada Família (240/240) 
+São José das Missões (58/243) 
+São Pedro das Missões (168/168) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Panambi tem 1 mamografos fixos e atende os municipios:
+
+Condor (567/567) 
+Cruz Alta (1963/5367) 
+Panambi (3429/3429) 
+Santa Bárbara do Sul (799/799) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Parobé tem 1 mamografos fixos e atende os municipios:
+
+Nova Hartz (552/1616) 
+Parobé (4643/4643) 
+Taquara (1563/4928) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Passo Fundo tem 4 mamografos fixos e atende os municipios:
+
+Camargo (258/258) 
+Coxilha (232/232) 
+Marau (3439/3439) 
+Mato Castelhano (201/201) 
+Passo Fundo (17191/17191) 
+Pontão (340/340) 
+Taxa de utilizacao 80.131%
+
+-------------------------------------------------
+Pelotas tem 6 mamografos fixos e atende os municipios:
+
+Capão do Leão (1995/1995) 
+Morro Redondo (606/606) 
+Pedro Osório (718/718) 
+Pelotas (30937/30937) 
+Turuçu (252/285) 
+Taxa de utilizacao 85.1041%
+
+-------------------------------------------------
+Porto Alegre tem 21 mamografos fixos e atende os municipios:
+
+Capela de Santana (1000/1000) 
+Eldorado do Sul (294/3176) 
+Nova Santa Rita (2116/2116) 
+Portão (2927/2927) 
+Porto Alegre (135581/135581) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Rio Grande tem 3 mamografos fixos e atende os municipios:
+
+Rio Grande (17680/17680) 
+São José do Norte (2305/2305) 
+Taxa de utilizacao 98.5745%
+
+-------------------------------------------------
+Rio Pardo tem 1 mamografos fixos e atende os municipios:
+
+Minas do Leão (682/682) 
+Pantano Grande (787/787) 
+Passo do Sobrado (583/583) 
+Rio Pardo (3474/3474) 
+Sinimbu (229/817) 
+Vale Verde (295/295) 
+Vera Cruz (708/2353) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Santa Cruz do Sul tem 3 mamografos fixos e atende os municipios:
+
+Herveiras (210/210) 
+Santa Cruz do Sul (11871/11871) 
+Sinimbu (588/817) 
+Vale do Sol (938/938) 
+Vera Cruz (1645/2353) 
+Taxa de utilizacao 75.2294%
+
+-------------------------------------------------
+Santa Maria tem 5 mamografos fixos e atende os municipios:
+
+Dilermando de Aguiar (273/273) 
+Itaara (479/479) 
+Santa Maria (24950/24950) 
+São Martinho da Serra (290/290) 
+São Pedro do Sul (1531/1531) 
+Silveira Martins (205/205) 
+Taxa de utilizacao 82.0598%
+
+-------------------------------------------------
+Sant'Ana do Livramento tem 2 mamografos fixos e atende os municipios:
+
+Sant'Ana do Livramento (7017/7017) 
+Taxa de utilizacao 51.9162%
+
+-------------------------------------------------
+Santiago tem 1 mamografos fixos e atende os municipios:
+
+Capão do Cipó (270/270) 
+Jaguari (1038/1038) 
+Nova Esperança do Sul (482/482) 
+Santiago (4677/4677) 
+Unistalda (217/217) 
+Taxa de utilizacao 98.905%
+
+-------------------------------------------------
+Santo Ângelo tem 2 mamografos fixos e atende os municipios:
+
+Giruá (1532/1532) 
+Guarani das Missões (784/784) 
+Santa Rosa (3492/6558) 
+Santo Ângelo (6919/6919) 
+Senador Salgado Filho (270/270) 
+Sete de Setembro (201/201) 
+Vitória das Missões (318/318) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Santo Antônio da Patrulha tem 1 mamografos fixos e atende os municipios:
+
+Caraá (719/719) 
+Osório (404/4004) 
+Rolante (1806/1806) 
+Santo Antônio da Patrulha (3829/3829) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+São Borja tem 1 mamografos fixos e atende os municipios:
+
+São Borja (5227/5227) 
+Taxa de utilizacao 77.3454%
+
+-------------------------------------------------
+São Gabriel tem 1 mamografos fixos e atende os municipios:
+
+Santa Margarida do Sul (211/211) 
+São Gabriel (5349/5349) 
+Vila Nova do Sul (415/415) 
+Taxa de utilizacao 88.4137%
+
+-------------------------------------------------
+São Jerônimo tem 2 mamografos fixos e atende os municipios:
+
+Arroio dos Ratos (1233/1233) 
+Barão do Triunfo (531/531) 
+Butiá (1747/1747) 
+Charqueadas (2129/3014) 
+General Câmara (766/766) 
+Mariana Pimentel (31/349) 
+São Jerônimo (1981/1981) 
+Tabaí (362/362) 
+Taquari (2427/2427) 
+Triunfo (2309/2309) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+São Leopoldo tem 3 mamografos fixos e atende os municipios:
+
+Campo Bom (17/6058) 
+Ivoti (661/2304) 
+São Leopoldo (19596/19596) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+São Lourenço do Sul tem 1 mamografos fixos e atende os municipios:
+
+São Lourenço do Sul (3905/3905) 
+Turuçu (33/285) 
+Taxa de utilizacao 58.2717%
+
+-------------------------------------------------
+São Luiz Gonzaga tem 2 mamografos fixos e atende os municipios:
+
+Bossoroca (584/584) 
+Caibaté (478/478) 
+Dezesseis de Novembro (229/229) 
+Mato Queimado (143/143) 
+Rolador (228/228) 
+Roque Gonzales (651/651) 
+Santo Antônio das Missões (923/923) 
+São Luiz Gonzaga (2970/2970) 
+São Miguel das Missões (657/657) 
+São Pedro do Butiá (281/281) 
+Taxa de utilizacao 52.8559%
+
+-------------------------------------------------
+São Paulo das Missões tem 1 mamografos fixos e atende os municipios:
+
+Campina das Missões (606/606) 
+Cândido Godói (647/647) 
+Cerro Largo (1241/1241) 
+Pirapó (257/257) 
+Porto Lucena (510/510) 
+Porto Xavier (913/913) 
+Salvador das Missões (295/295) 
+São Nicolau (490/490) 
+São Paulo das Missões (608/608) 
+Ubiretama (227/227) 
+Taxa de utilizacao 85.7354%
+
+-------------------------------------------------
+São Sepé tem 1 mamografos fixos e atende os municipios:
+
+Caçapava do Sul (3199/3199) 
+Formigueiro (627/627) 
+Restinga Sêca (699/1482) 
+São Sepé (2233/2233) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Sapucaia do Sul tem 2 mamografos fixos e atende os municipios:
+
+Sapiranga (2087/6314) 
+Sapucaia do Sul (11429/11429) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Sarandi tem 1 mamografos fixos e atende os municipios:
+
+Almirante Tamandaré do Sul (190/190) 
+Barra Funda (248/248) 
+Chapada (954/954) 
+Constantina (884/884) 
+Coqueiros do Sul (224/224) 
+Nova Boa Vista (196/196) 
+Novo Barreiro (386/386) 
+Ronda Alta (900/900) 
+Rondinha (512/512) 
+São José das Missões (185/243) 
+Sarandi (2079/2079) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Sobradinho tem 1 mamografos fixos e atende os municipios:
+
+Agudo (85/1461) 
+Arroio do Tigre (1108/1108) 
+Estrela Velha (300/300) 
+Ibarama (310/310) 
+Lagoa Bonita do Sul (199/199) 
+Lagoão (469/469) 
+Paraíso do Sul (677/677) 
+Passa Sete (397/397) 
+Salto do Jacuí (1004/1004) 
+Segredo (550/550) 
+Sobradinho (1325/1325) 
+Tunas (334/334) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Soledade tem 1 mamografos fixos e atende os municipios:
+
+Arvorezinha (928/928) 
+Barros Cassal (869/869) 
+Ernestina (283/283) 
+Fontoura Xavier (836/836) 
+Ibirapuitã (312/312) 
+Ilópolis (385/385) 
+Nicolau Vergueiro (155/155) 
+Pouso Novo (118/138) 
+São José do Herval (170/170) 
+Soledade (2702/2702) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Tapejara tem 2 mamografos fixos e atende os municipios:
+
+Água Santa (307/307) 
+Caseiros (321/321) 
+Charrua (247/247) 
+Ciríaco (413/413) 
+David Canabarro (457/457) 
+Floriano Peixoto (173/173) 
+Gentil (137/137) 
+Ibiaçá (515/515) 
+Muliterno (172/172) 
+Sananduva (1552/1552) 
+Santa Cecília do Sul (166/166) 
+Santo Antônio do Palma (89/181) 
+São João da Urtiga (475/475) 
+Tapejara (1997/1997) 
+Vila Lângaro (212/212) 
+Taxa de utilizacao 53.5144%
+
+-------------------------------------------------
+Tapera tem 1 mamografos fixos e atende os municipios:
+
+Alto Alegre (49/155) 
+Colorado (338/338) 
+Espumoso (1408/1408) 
+Ibirubá (1807/1807) 
+Lagoa dos Três Cantos (177/177) 
+Mormaço (256/256) 
+Não-Me-Toque (696/1518) 
+Selbach (522/522) 
+Tapera (980/980) 
+Tio Hugo (247/247) 
+Victor Graeff (278/278) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Tapes tem 1 mamografos fixos e atende os municipios:
+
+Arambaré (347/364) 
+Cerro Grande do Sul (780/780) 
+Mariana Pimentel (318/349) 
+Sentinela do Sul (466/466) 
+Sertão Santana (514/514) 
+Tapes (1574/1574) 
+Taxa de utilizacao 59.1743%
+
+-------------------------------------------------
+Teutônia tem 1 mamografos fixos e atende os municipios:
+
+Boa Vista do Sul (260/260) 
+Bom Retiro do Sul (719/1107) 
+Colinas (234/234) 
+Fazenda Vilanova (340/340) 
+Imigrante (278/278) 
+Paverama (726/726) 
+Poço das Antas (189/189) 
+Roca Sales (951/951) 
+Teutônia (2784/2784) 
+Westfália (277/277) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Torres tem 1 mamografos fixos e atende os municipios:
+
+Arroio do Sal (1093/1093) 
+Dom Pedro de Alcântara (244/244) 
+Mampituba (262/262) 
+Morrinhos do Sul (299/299) 
+Torres (3825/3825) 
+Três Cachoeiras (1024/1024) 
+Três Forquilhas (11/239) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Tramandaí tem 3 mamografos fixos e atende os municipios:
+
+Balneário Pinhal (1512/1512) 
+Cidreira (1890/1890) 
+Imbé (2318/2318) 
+Maquiné (595/595) 
+Osório (3600/4004) 
+Tramandaí (4917/4917) 
+Taxa de utilizacao 73.1577%
+
+-------------------------------------------------
+Três de Maio tem 2 mamografos fixos e atende os municipios:
+
+Alegria (356/356) 
+Boa Vista do Buricá (676/676) 
+Chiapetta (354/354) 
+Doutor Maurício Cardoso (103/468) 
+Horizontina (1783/1783) 
+Independência (604/604) 
+Inhacorá (210/210) 
+Santa Rosa (864/6558) 
+São José do Inhacorá (192/192) 
+Três de Maio (2283/2283) 
+Taxa de utilizacao 54.9349%
+
+-------------------------------------------------
+Três Passos tem 2 mamografos fixos e atende os municipios:
+
+Bom Progresso (182/182) 
+Braga (285/285) 
+Campo Novo (429/429) 
+Crissiumal (1244/1244) 
+Derrubadas (260/260) 
+Esperança do Sul (285/285) 
+Humaitá (483/483) 
+Miraguaí (425/425) 
+Nova Candelária (255/255) 
+Santo Augusto (1305/1305) 
+São Martinho (576/576) 
+São Valério do Sul (187/187) 
+Sede Nova (263/263) 
+Tenente Portela (1109/1109) 
+Tiradentes do Sul (548/548) 
+Três Passos (2298/2298) 
+Vista Gaúcha (287/287) 
+Taxa de utilizacao 77.1012%
+
+-------------------------------------------------
+Trindade do Sul tem 1 mamografos fixos e atende os municipios:
+
+Alpestre (595/595) 
+Cristal do Sul (244/244) 
+Engenho Velho (72/72) 
+Gramado dos Loureiros (205/205) 
+Liberato Salzano (475/475) 
+Nonoai (985/985) 
+Novo Xingu (167/167) 
+Planalto (916/916) 
+Rio dos Índios (256/256) 
+Rodeio Bonito (126/566) 
+Três Palmeiras (358/358) 
+Trindade do Sul (496/496) 
+Taxa de utilizacao 72.4327%
+
+-------------------------------------------------
+Tuparendi tem 1 mamografos fixos e atende os municipios:
+
+Alecrim (649/649) 
+Doutor Maurício Cardoso (365/468) 
+Novo Machado (369/369) 
+Porto Mauá (248/248) 
+Santa Rosa (2202/6558) 
+Santo Cristo (1451/1451) 
+Tucunduva (604/604) 
+Tuparendi (870/870) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Uruguaiana tem 2 mamografos fixos e atende os municipios:
+
+Uruguaiana (9856/9856) 
+Taxa de utilizacao 72.921%
+
+-------------------------------------------------
+Vacaria tem 1 mamografos fixos e atende os municipios:
+
+Campestre da Serra (313/313) 
+Monte Alegre dos Campos (266/266) 
+Muitos Capões (205/205) 
+Vacaria (5336/5336) 
+Taxa de utilizacao 90.5593%
+
+-------------------------------------------------
+Venâncio Aires tem 1 mamografos fixos e atende os municipios:
+
+Mato Leitão (289/406) 
+Venâncio Aires (6469/6469) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Viamão tem 4 mamografos fixos e atende os municipios:
+
+Capivari do Sul (417/417) 
+Viamão (20507/20507) 
+Taxa de utilizacao 77.4046%
+
+-------------------------------------------------
+
+Cobertura possivel 980683 exames
+
+
+
+Cobertura provavel de 938029.083556 exames
+
+Distância da rota realizada pela MMU 1 da sede de MMUs Caxias do Sul: 828.876000
+Distância da rota realizada pela MMU 1 da sede de MMUs Passo Fundo: 1428.783500
+Distância da rota realizada pela MMU 1 da sede de MMUs Pelotas: 833.011900
+Distância da rota realizada pela MMU 1 da sede de MMUs Porto Alegre: 464.748500
+Distância da rota realizada pela MMU 1 da sede de MMUs Santa Maria: 523.268000
+Distância total: 4078.687900
+
+
+============================================================
+ROTAS DAS MMUs (exames realizados pela MMU / demanda do municipio)
+============================================================
+A MMU 1 do municipio Caxias do Sul faz a seguinte rota:
+  Caxias do Sul (base)
+  Cambará do Sul (499/499)
+  Jaquirana (305/305)
+  São José dos Ausentes (261/261)
+  Bom Jesus (872/872)
+  Pinhal da Serra (146/146)
+  Barracão (458/458)
+  Machadinho (458/458)
+  Maximiliano de Almeida (409/409)
+  Paim Filho (390/390)
+  Cacique Doble (434/434)
+  São José do Ouro (676/676)
+  Caxias do Sul (base)
+Distância: 828.88 km  |  Utilizacao: 73.71% (capacidade efetiva: 6658.74)
+============================================================
+A MMU 1 do municipio Passo Fundo faz a seguinte rota:
+  Passo Fundo (base)
+  Boqueirão do Leão (535/535)
+  Gramado Xavier (270/270)
+  Jacuizinho (223/223)
+  Tupanciretã (1964/1964)
+  Jari (278/278)
+  Itacurubi (298/298)
+  Garruchos (271/271)
+  Maçambará (350/350)
+  São Francisco de Assis (1762/1762)
+  Toropi (255/255)
+  Quevedos (220/220)
+  Passo Fundo (base)
+Distância: 1428.78 km  |  Utilizacao: 97.09% (capacidade efetiva: 6618.75)
+============================================================
+A MMU 1 do municipio Pelotas faz a seguinte rota:
+  Pelotas (base)
+  Amaral Ferrador (502/502)
+  Encruzilhada do Sul (2150/2150)
+  Santana da Boa Vista (744/744)
+  Lavras do Sul (635/635)
+  Candiota (682/682)
+  Pedras Altas (146/146)
+  Pinheiro Machado (1115/1115)
+  Cerrito (549/549)
+  Pelotas (base)
+Distância: 833.01 km  |  Utilizacao: 97.79% (capacidade efetiva: 6670.47)
+============================================================
+A MMU 1 do municipio Porto Alegre faz a seguinte rota:
+  Porto Alegre (base)
+  Mostardas (1124/1124)
+  Tavares (529/529)
+  Palmares do Sul (1223/1223)
+  Porto Alegre (base)
+Distância: 464.75 km  |  Utilizacao: 42.83% (capacidade efetiva: 6715.02)
+============================================================
+A MMU 1 do municipio Santa Maria faz a seguinte rota:
+  Santa Maria (base)
+  Dom Pedrito (3295/3295)
+  Santa Maria (base)
+Distância: 523.27 km  |  Utilizacao: 49.04% (capacidade efetiva: 6719.12)
+============================================================
+
+SOLUCAO VIAVEL: todas as restricoes foram satisfeitas.
+

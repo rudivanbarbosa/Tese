@@ -1,0 +1,30 @@
+Version identifier: 20.1.0.0 | 2020-11-10 | 9bedb6d68
+CPXPARAM_LPMethod                                2
+CPXPARAM_QPMethod                                2
+CPXPARAM_Threads                                 1
+CPXPARAM_MIP_Strategy_StartAlgorithm             2
+CPXPARAM_TimeLimit                               7200
+Tried aggregator 1 time.
+LP Presolve eliminated 83610 rows and 73731 columns.
+Aggregator did 1584 substitutions.
+Reduced LP has 35270 rows, 46199 columns, and 186982 nonzeros.
+Presolve time = 0.24 sec. (120.16 ticks)
+Initializing dual steep norms . . .
+
+Iteration log . . .
+Iteration:     1   Dual objective     =       3681680.308174
+Perturbation started.
+Iteration:   606   Dual objective     =        582640.714945
+Iteration:  1185   Dual objective     =        582507.536133
+Iteration:  1721   Dual objective     =        582430.949715
+Iteration:  2125   Dual objective     =        582426.359292
+Iteration:  2492   Dual objective     =        582426.359292
+Iteration:  2895   Dual objective     =        582426.359291
+Iteration:  3265   Dual objective     =        582426.359291
+Iteration:  3594   Dual objective     =        582426.359291
+Iteration:  3859   Dual objective     =        582426.359291
+Iteration:  4066   Dual objective     =        582426.359291
+Iteration:  4284   Dual objective     =        582426.359291
+Iteration:  4469   Dual objective     =        582426.359291
+Removing perturbation.
+RELAXACAO_LINEAR 582426.359372

@@ -1,0 +1,220 @@
+Version identifier: 20.1.0.0 | 2020-11-10 | 9bedb6d68
+CPXPARAM_Threads                                 1
+CPXPARAM_TimeLimit                               3600
+Tried aggregator 2 times.
+MIP Presolve eliminated 29980 rows and 20308 columns.
+MIP Presolve modified 180 coefficients.
+Aggregator did 916 substitutions.
+Reduced MIP has 4207 rows, 5416 columns, and 21974 nonzeros.
+Reduced MIP has 2755 binaries, 441 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.08 sec. (46.63 ticks)
+Found incumbent of value 206102.000000 after 0.15 sec. (83.01 ticks)
+Probing time = 0.05 sec. (19.56 ticks)
+Tried aggregator 1 time.
+Detecting symmetries...
+MIP Presolve eliminated 11 rows and 9 columns.
+MIP Presolve modified 40 coefficients.
+Reduced MIP has 4196 rows, 5407 columns, and 21952 nonzeros.
+Reduced MIP has 2746 binaries, 441 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.04 sec. (19.55 ticks)
+Probing time = 0.01 sec. (3.80 ticks)
+Clique table members: 2448.
+MIP emphasis: balance optimality and feasibility.
+MIP search method: dynamic search.
+Parallel mode: none, using 1 thread.
+Root relaxation solution time = 0.10 sec. (74.42 ticks)
+
+        Nodes                                         Cuts/
+   Node  Left     Objective  IInf  Best Integer    Best Bound    ItCnt     Gap
+
+*     0+    0                       206102.0000  1373328.0000           566.33%
+      0     0   270320.0000    87   206102.0000   270320.0000     1546   31.16%
+      0     0   270320.0000    29   206102.0000      Cuts: 26     1886   31.16%
+      0     0   270320.0000    41   206102.0000      Cuts: 24     2356   31.16%
+      0     0   270320.0000    42   206102.0000       Cuts: 7     2608   31.16%
+*     0+    0                       267890.0000   270320.0000             0.91%
+*     0+    0                       268671.0000   270320.0000             0.61%
+      0     0        cutoff         268671.0000   270320.0000     2608    0.61%
+*     0+    0                       268738.0000   270320.0000             0.59%
+*     0+    0                       269042.0000   270320.0000             0.48%
+      0     0        cutoff         269042.0000   270320.0000     2608    0.48%
+      0     2   270320.0000    18   269042.0000   270320.0000     2608    0.48%
+Elapsed time = 2.10 sec. (1533.00 ticks, tree = 0.01 MB, solutions = 5)
+     10    12   270320.0000    18   269042.0000   270320.0000     4456    0.48%
+     20    22   270320.0000    38   269042.0000   270320.0000     6461    0.48%
+     34    36   270320.0000    12   269042.0000   270320.0000     8612    0.48%
+     40    42   270320.0000    14   269042.0000   270320.0000     9682    0.48%
+     55    57   270320.0000    20   269042.0000   270320.0000    12442    0.48%
+     78    80   270320.0000    18   269042.0000   270320.0000    15164    0.48%
+     82    84   270320.0000    30   269042.0000   270320.0000    16225    0.48%
+     96    98   270320.0000    14   269042.0000   270320.0000    19228    0.48%
+    100   102   270320.0000    25   269042.0000   270320.0000    20724    0.48%
+    190   188   270320.0000    21   269042.0000   270320.0000    34417    0.48%
+Elapsed time = 6.79 sec. (5172.82 ticks, tree = 1.14 MB, solutions = 5)
+*   283     1      integral     0   270320.0000   270320.0000    48018    0.00%
+
+Implied bound cuts applied:  5
+Flow cuts applied:  7
+Mixed integer rounding cuts applied:  14
+Gomory fractional cuts applied:  4
+
+Root node processing (before b&c):
+  Real time             =    2.08 sec. (1524.13 ticks)
+Sequential b&c:
+  Real time             =    5.84 sec. (4553.91 ticks)
+                          ------------
+Total (root+branch&cut) =    7.92 sec. (6078.04 ticks)
+
+Demanda total do estado:  313013
+Demanda atendida = 270320
+Demanda atendida pelos mamografos fixos = 229772
+Demanda atendida pelas MMUs = 40548
+-------------------------------------------------------------
+Aracruz tem 2 mamografos alocados e atende as seguintes cidades: 
+Aracruz (7155/7155)
+Serra (6361/37037)
+Taxa de utilizacao: 100%
+Distancia total ate a sede: 56
+Distancia media: 56
+-------------------------------------------------------------
+Cachoeiro de Itapemirim tem 3 mamografos alocados e atende as seguintes cidades: 
+Atílio Vivácqua (884/884)
+Cachoeiro de Itapemirim (16810/16810)
+Castelo (1014/3140)
+Vargem Alta (1566/1566)
+Taxa de utilizacao: 100%
+Distancia total ate a sede: 89
+Distancia media: 30
+-------------------------------------------------------------
+Colatina tem 2 mamografos alocados e atende as seguintes cidades: 
+Baixo Guandu (712/2540)
+Colatina (10763/10763)
+Marilândia (1129/1129)
+São Roque do Canaã (912/1014)
+Taxa de utilizacao: 100%
+Distancia total ate a sede: 107
+Distancia media: 36
+-------------------------------------------------------------
+Guarapari tem 2 mamografos alocados e atende as seguintes cidades: 
+Alfredo Chaves (1261/1261)
+Anchieta (1808/2234)
+Guarapari (10447/10447)
+Taxa de utilizacao: 100%
+Distancia total ate a sede: 62
+Distancia media: 31
+-------------------------------------------------------------
+Jaguaré tem 1 mamografos alocados e atende as seguintes cidades: 
+Boa Esperança (1009/1122)
+Jaguaré (1999/1999)
+Nova Venécia (2829/3936)
+Vila Valério (921/1024)
+Taxa de utilizacao: 100%
+Distancia total ate a sede: 154
+Distancia media: 51
+-------------------------------------------------------------
+Linhares tem 2 mamografos alocados e atende as seguintes cidades: 
+João Neiva (1294/1438)
+Linhares (11612/11612)
+Sooretama (610/1679)
+Taxa de utilizacao: 100%
+Distancia total ate a sede: 81
+Distancia media: 40
+-------------------------------------------------------------
+São Mateus tem 2 mamografos alocados e atende as seguintes cidades: 
+Conceição da Barra (2091/2091)
+Pedro Canário (597/1670)
+São Mateus (9759/9759)
+Sooretama (1069/1679)
+Taxa de utilizacao: 100%
+Distancia total ate a sede: 141
+Distancia media: 47
+-------------------------------------------------------------
+Vitória tem 20 mamografos alocados e atende as seguintes cidades: 
+Cariacica (28642/28642)
+Domingos Martins (1965/2633)
+Serra (30676/37037)
+Vila Velha (41881/41881)
+Vitória (31996/31996)
+Taxa de utilizacao: 100%
+Distancia total ate a sede: 106
+Distancia media: 26
+
+
+A carreta da cidade Cachoeiro de Itapemirim faz a seguinte rota: 
+
+Piúma (1822/1822)
+Dores do Rio Preto (487/487)
+Irupi (94/933)
+Laranja da Terra (97/964)
+Iúna (212/2111)
+Ibitirama (608/608)
+Marechal Floriano (1284/1284)
+Marataízes (2154/3171)
+Taxa de utilizacao da MMU: 100%
+Distancia da rota da MMU: 771
+-------------------------------------------
+A carreta da cidade Colatina faz a seguinte rota: 
+
+Guaçuí (2493/2493)
+Iconha (1183/1183)
+Anchieta (426/2234)
+Muqui (1191/1263)
+Santa Maria de Jetibá (282/2814)
+Santa Teresa (200/1996)
+Vila Valério (103/1024)
+Mucurici (44/440)
+Água Doce do Norte (836/836)
+Taxa de utilizacao da MMU: 100%
+Distancia da rota da MMU: 918
+-------------------------------------------
+A carreta da cidade Guarapari faz a seguinte rota: 
+
+Ibiraçu (986/986)
+Governador Lindenberg (103/920)
+Vila Pavão (659/659)
+Montanha (1445/1445)
+Boa Esperança (113/1122)
+Ecoporanga (1787/1787)
+Pancas (1665/1665)
+Taxa de utilizacao da MMU: 100%
+Distancia da rota da MMU: 625
+-------------------------------------------
+A carreta da cidade Linhares faz a seguinte rota: 
+
+Rio Bananal (1432/1432)
+Mantenópolis (1179/1179)
+São Domingos do Norte (650/650)
+Itarana (902/902)
+Fundão (1650/1650)
+Venda Nova do Imigrante (197/1965)
+Castelo (748/3140)
+Taxa de utilizacao da MMU: 100%
+Distancia da rota da MMU: 631
+-------------------------------------------
+A carreta da cidade São Mateus faz a seguinte rota: 
+
+Conceição do Castelo (959/959)
+Mimoso do Sul (2212/2212)
+Jerônimo Monteiro (1059/1059)
+Santa Leopoldina (848/954)
+João Neiva (144/1438)
+Domingos Martins (264/2633)
+Itaguaçu (1272/1272)
+Taxa de utilizacao da MMU: 100%
+Distancia da rota da MMU: 631
+-------------------------------------------
+A carreta da cidade Vitória faz a seguinte rota: 
+
+São Roque do Canaã (102/1014)
+Ibatiba (187/1866)
+Rio Novo do Sul (93/925)
+Divino de São Lourenço (322/322)
+Muniz Freire (130/1295)
+Viana (5056/5485)
+Afonso Cláudio (868/2407)
+Taxa de utilizacao da MMU: 100%
+Distancia da rota da MMU: 762
+-------------------------------------------
+
+
+Distancia total das rotas: 4337

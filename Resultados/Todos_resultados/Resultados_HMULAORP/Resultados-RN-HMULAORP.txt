@@ -1,0 +1,318 @@
+Açu tem 1 mamografos fixos e atende os municipios:
+
+Açu (4197/4197) 
+Carnaubais (730/730) 
+Ipanguaçu (908/908) 
+Itajá (466/466) 
+Paraú (290/290) 
+São Rafael (167/654) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Apodi tem 1 mamografos fixos e atende os municipios:
+
+Apodi (2875/2875) 
+Caraúbas (1583/1583) 
+Felipe Guerra (498/498) 
+Itaú (515/515) 
+Riacho da Cruz (230/230) 
+Rodolfo Fernandes (363/363) 
+Severiano Melo (165/165) 
+Taboleiro Grande (190/190) 
+Viçosa (143/143) 
+Taxa de utilizacao 97.0997%
+
+-------------------------------------------------
+Caicó tem 1 mamografos fixos e atende os municipios:
+
+Caicó (5643/5643) 
+Jardim de Piranhas (617/1066) 
+São Fernando (286/286) 
+Timbaúba dos Batistas (212/212) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Currais Novos tem 1 mamografos fixos e atende os municipios:
+
+Acari (912/912) 
+Cerro Corá (642/770) 
+Currais Novos (3673/3673) 
+Lagoa Nova (1027/1027) 
+São Vicente (504/504) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Parnamirim tem 4 mamografos fixos e atende os municipios:
+
+Parnamirim (20331/20331) 
+Macaíba (5239/5239) 
+São José de Mipibu (1462/2821) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Frutuoso Gomes tem 1 mamografos fixos e atende os municipios:
+
+Alexandria (1085/1085) 
+Almino Afonso (334/334) 
+Antônio Martins (542/542) 
+Frutuoso Gomes (322/322) 
+Janduís (270/400) 
+João Dias (172/172) 
+Lucrécia (291/291) 
+Martins (662/662) 
+Messias Targino (340/340) 
+Olho d'Água do Borges (353/353) 
+Patu (951/951) 
+Rafael Godeiro (254/254) 
+Serrinha dos Pintos (355/355) 
+Umarizal (827/827) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Goianinha tem 1 mamografos fixos e atende os municipios:
+
+Arês (986/986) 
+Canguaretama (1964/1964) 
+Espírito Santo (694/694) 
+Goianinha (1590/1590) 
+Pedro Velho (52/871) 
+Senador Georgino Avelino (247/247) 
+Tibau do Sul (862/862) 
+Várzea (363/363) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Luís Gomes tem 1 mamografos fixos e atende os municipios:
+
+Coronel João Pessoa (339/339) 
+Luís Gomes (706/706) 
+Major Sales (290/290) 
+Paraná (317/317) 
+São Miguel (1678/1678) 
+Tenente Ananias (687/687) 
+Venha-Ver (251/251) 
+Taxa de utilizacao 63.1548%
+
+-------------------------------------------------
+Monte Alegre tem 1 mamografos fixos e atende os municipios:
+
+Brejinho (838/838) 
+Lagoa de Pedras (460/460) 
+Lagoa Salgada (191/503) 
+Monte Alegre (1460/1460) 
+Nísia Floresta (1659/1659) 
+São José de Mipibu (1359/2821) 
+Vera Cruz (791/791) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Mossoró tem 4 mamografos fixos e atende os municipios:
+
+Areia Branca (597/2173) 
+Baraúna (1661/1661) 
+Governador Dix-Sept Rosado (928/928) 
+Grossos (747/747) 
+Mossoró (22145/22145) 
+Tibau (290/290) 
+Serra do Mel (664/664) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Natal tem 11 mamografos fixos e atende os municipios:
+
+Extremoz (1232/1956) 
+Natal (73106/73106) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Nova Cruz tem 1 mamografos fixos e atende os municipios:
+
+Lagoa d'Anta (436/436) 
+Montanhas (726/726) 
+Nova Cruz (2490/2490) 
+Passa e Fica (875/875) 
+Pedro Velho (234/871) 
+Santo Antônio (1607/1607) 
+Serrinha (390/390) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Parazinho tem 1 mamografos fixos e atende os municipios:
+
+Caiçara do Norte (402/402) 
+João Câmara (2094/2094) 
+Parazinho (294/294) 
+Pedra Grande (181/181) 
+São Bento do Norte (183/183) 
+São Miguel do Gostoso (562/562) 
+Touros (1917/1917) 
+Taxa de utilizacao 83.3531%
+
+-------------------------------------------------
+Pau dos Ferros tem 1 mamografos fixos e atende os municipios:
+
+Água Nova (235/235) 
+Doutor Severiano (528/528) 
+Encanto (418/418) 
+Francisco Dantas (222/222) 
+José da Penha (503/503) 
+Marcelino Vieira (647/647) 
+Pau dos Ferros (2433/2433) 
+Pilões (304/304) 
+Portalegre (444/636) 
+Rafael Fernandes (379/379) 
+Riacho de Santana (316/316) 
+São Francisco do Oeste (329/329) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Pendências tem 1 mamografos fixos e atende os municipios:
+
+Afonso Bezerra (736/736) 
+Alto do Rodrigues (972/972) 
+Guamaré (882/882) 
+Macau (2439/2439) 
+Pedro Avelino (285/448) 
+Pendências (1035/1035) 
+Porto do Mangue (409/409) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Santa Cruz tem 1 mamografos fixos e atende os municipios:
+
+Campo Redondo (773/773) 
+Coronel Ezequiel (348/348) 
+Jaçanã (627/627) 
+Japi (337/337) 
+Lajes Pintadas (328/328) 
+Santa Cruz (2653/2653) 
+São Bento do Trairí (273/273) 
+São Tomé (438/816) 
+Tangará (981/981) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+São Gonçalo do Amarante tem 1 mamografos fixos e atende os municipios:
+
+Ceará-Mirim (67/4617) 
+São Gonçalo do Amarante (6691/6691) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+São José do Seridó tem 1 mamografos fixos e atende os municipios:
+
+Carnaúba dos Dantas (568/568) 
+Cruzeta (658/658) 
+Florânia (741/741) 
+Jardim do Seridó (1183/1183) 
+Ouro Branco (403/403) 
+Parelhas (1598/1598) 
+Santana do Seridó (195/195) 
+São João do Sabugi (505/505) 
+São José do Seridó (353/353) 
+Taxa de utilizacao 91.8023%
+
+-------------------------------------------------
+São Paulo do Potengi tem 1 mamografos fixos e atende os municipios:
+
+Barcelona (302/302) 
+Bento Fernandes (357/357) 
+Bom Jesus (673/673) 
+Caiçara do Rio do Vento (280/280) 
+Ielmo Marinho (815/815) 
+Januário Cicco (8/615) 
+Lagoa de Velhos (198/198) 
+Santa Maria (345/345) 
+Serra Caiada (581/581) 
+Riachuelo (532/532) 
+Ruy Barbosa (243/243) 
+São Paulo do Potengi (1233/1233) 
+São Pedro (421/421) 
+Senador Elói de Souza (430/430) 
+Sítio Novo (340/340) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Taipu tem 1 mamografos fixos e atende os municipios:
+
+Ceará-Mirim (4545/4617) 
+Poço Branco (893/893) 
+Pureza (573/573) 
+Taipu (747/747) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+
+Cobertura possivel 257225 exames
+
+
+
+Cobertura provavel de 245917.321752 exames
+
+Distância da rota realizada pela MMU 1 da sede de MMUs Açu: 514.649300
+Distância da rota realizada pela MMU 1 da sede de MMUs Caicó: 932.959500
+Distância da rota realizada pela MMU 1 da sede de MMUs Parnamirim: 475.214500
+Distância da rota realizada pela MMU 1 da sede de MMUs Mossoró: 138.207000
+Distância total: 2061.030300
+
+
+============================================================
+ROTAS DAS MMUs (exames realizados pela MMU / demanda do municipio)
+============================================================
+A MMU 1 do municipio Açu faz a seguinte rota:
+  Açu (base)
+  São Rafael (487/654)
+  Jucurutu (1392/1392)
+  Triunfo Potiguar (187/187)
+  Campo Grande (669/669)
+  Janduís (130/400)
+  Upanema (974/974)
+  Areia Branca (1576/2173)
+  Pedro Avelino (163/448)
+  Lajes (840/840)
+  Pedra Preta (172/172)
+Distância: 514.65 km  |  Utilizacao: 98.60% (capacidade efetiva: 6683.69)
+============================================================
+A MMU 1 do municipio Caicó faz a seguinte rota:
+  Caicó (base)
+  Jardim de Piranhas (449/1066)
+  Serra Negra do Norte (611/611)
+  Ipueira (196/196)
+  Equador (408/408)
+  Tenente Laurentino Cruz (346/346)
+  Santana do Matos (967/967)
+  Bodó (135/135)
+  Cerro Corá (128/770)
+  São Tomé (378/816)
+  Jardim de Angicos (168/168)
+  Jandaíra (392/392)
+  Galinhos (159/159)
+  Angicos (894/894)
+  Fernando Pedroza (228/228)
+  Januário Cicco (607/615)
+  Lagoa Salgada (312/503)
+  Jundiá (242/242)
+Distância: 932.96 km  |  Utilizacao: 99.88% (capacidade efetiva: 6627.80)
+============================================================
+A MMU 1 do municipio Parnamirim faz a seguinte rota:
+  Parnamirim (base)
+  Extremoz (724/1956)
+  Maxaranguape (685/685)
+  Rio do Fogo (551/551)
+  Passagem (197/197)
+  São José do Campestre (872/872)
+  Serra de São Bento (367/367)
+  Monte das Gameleiras (135/135)
+  Pedro Velho (585/871)
+  Vila Flor (175/175)
+  Baía Formosa (609/609)
+Distância: 475.21 km  |  Utilizacao: 73.28% (capacidade efetiva: 6686.32)
+============================================================
+A MMU 1 do municipio Mossoró faz a seguinte rota:
+  Mossoró (base)
+  Portalegre (192/636)
+Distância: 138.21 km  |  Utilizacao: 2.85% (capacidade efetiva: 6744.79)
+============================================================
+
+SOLUCAO VIAVEL: todas as restricoes foram satisfeitas.
+

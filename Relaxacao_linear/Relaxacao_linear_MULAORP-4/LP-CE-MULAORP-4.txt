@@ -1,0 +1,39 @@
+Version identifier: 20.1.0.0 | 2020-11-10 | 9bedb6d68
+CPXPARAM_LPMethod                                2
+CPXPARAM_QPMethod                                2
+CPXPARAM_Threads                                 1
+CPXPARAM_MIP_Strategy_StartAlgorithm             2
+CPXPARAM_TimeLimit                               7200
+Tried aggregator 1 time.
+LP Presolve eliminated 30540 rows and 26973 columns.
+Aggregator did 1322 substitutions.
+Reduced LP has 13261 rows, 17574 columns, and 71342 nonzeros.
+Presolve time = 0.07 sec. (45.78 ticks)
+Initializing dual steep norms . . .
+
+Iteration log . . .
+Iteration:     1   Dual objective     =       2885229.123546
+Perturbation started.
+Iteration:   303   Dual objective     =        557955.395308
+Iteration:   643   Dual objective     =        547397.999937
+Iteration:   950   Dual objective     =        547397.999933
+Iteration:  1176   Dual objective     =        547397.999932
+Iteration:  1384   Dual objective     =        547397.999931
+Iteration:  1583   Dual objective     =        547397.999931
+Iteration:  1749   Dual objective     =        547397.999931
+Iteration:  1913   Dual objective     =        547397.999931
+Iteration:  2074   Dual objective     =        547397.999931
+Iteration:  2217   Dual objective     =        547397.999931
+Iteration:  2370   Dual objective     =        547397.999931
+Iteration:  2518   Dual objective     =        547397.999930
+Iteration:  2670   Dual objective     =        547397.999930
+Iteration:  2814   Dual objective     =        547397.999930
+Iteration:  2948   Dual objective     =        547397.999930
+Iteration:  3094   Dual objective     =        547397.999930
+Iteration:  3230   Dual objective     =        547397.999930
+Iteration:  3375   Dual objective     =        547397.999930
+Iteration:  3521   Dual objective     =        547397.999930
+Iteration:  3657   Dual objective     =        547397.999930
+Iteration:  3791   Dual objective     =        547397.999930
+Removing perturbation.
+RELAXACAO_LINEAR 547398.000000

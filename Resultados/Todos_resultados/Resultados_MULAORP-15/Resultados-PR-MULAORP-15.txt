@@ -1,0 +1,206 @@
+Version identifier: 20.1.0.0 | 2020-11-10 | 9bedb6d68
+CPXPARAM_Threads                                 1
+CPXPARAM_TimeLimit                               3600
+Tried aggregator 3 times.
+MIP Presolve eliminated 2933667 rows and 994863 columns.
+MIP Presolve modified 50815 coefficients.
+Aggregator did 8346 substitutions.
+Reduced MIP has 889350 rows, 592668 columns, and 3345488 nonzeros.
+Reduced MIP has 199376 binaries, 5356 generals, 0 SOSs, and 0 indicators.
+Presolve time = 9.92 sec. (7798.49 ticks)
+Found incumbent of value 517142.189351 after 14.07 sec. (11047.61 ticks)
+Probing fixed 0 vars, tightened 18 bounds.
+Probing time = 0.87 sec. (313.44 ticks)
+Tried aggregator 1 time.
+Detecting symmetries...
+MIP Presolve modified 66 coefficients.
+Reduced MIP has 889350 rows, 592668 columns, and 3345488 nonzeros.
+Reduced MIP has 199376 binaries, 5356 generals, 0 SOSs, and 0 indicators.
+Presolve time = 3.58 sec. (2281.03 ticks)
+Probing fixed 0 vars, tightened 14 bounds.
+Probing time = 0.74 sec. (430.15 ticks)
+Clique table members: 104441.
+MIP emphasis: balance optimality and feasibility.
+MIP search method: dynamic search.
+Parallel mode: none, using 1 thread.
+Root relaxation solution time = 1469.35 sec. (1207703.67 ticks)
+
+        Nodes                                         Cuts/
+   Node  Left     Objective  IInf  Best Integer    Best Bound    ItCnt     Gap
+
+*     0+    0                       517142.1894  7724512.1665              --- 
+      0     0   905243.2262   473   517142.1894   905243.2262   197969   75.05%
+      0     0   885348.1077   635   517142.1894     Cuts: 675   280882   71.20%
+      0     0   884440.6241   729   517142.1894     Cuts: 203   319118   71.02%
+
+Implied bound cuts applied:  254
+Flow cuts applied:  106
+Mixed integer rounding cuts applied:  351
+Zero-half cuts applied:  67
+Gomory fractional cuts applied:  124
+
+Root node processing (before b&c):
+  Real time             = 3600.16 sec. (3125277.57 ticks)
+Sequential b&c:
+  Real time             =    0.00 sec. (0.00 ticks)
+                          ------------
+Total (root+branch&cut) = 3600.16 sec. (3125277.57 ticks)
+Demanda total do estado:  936152
+Capacidade de atendimento = 919088
+Demanda provavelmente atendida = 517142.189351
+Demanda maxima possivel de atender = 561273
+
+-------------------------------------------------------------
+Apucarana tem 14.000000 mamografos alocados e atende as seguintes municipios: 
+Apucarana(11521.000000/11521.000000)
+Arapongas(10199.000000/10199.000000)
+Cambé(9189.000000/9189.000000)
+Londrina(50085.000000/50085.000000)
+Sarandi(7675.000000/7675.000000)
+Taxa de utilizacao: 93.718556%
+Distancia total ate a sede: 170.311600
+Distancia media: 42.577900
+-------------------------------------------------------------
+Campo Mourão tem 2.000000 mamografos alocados e atende as seguintes municipios: 
+Campo Mourão(8154.000000/8154.000000)
+Taxa de utilizacao: 60.328500%
+Distancia total ate a sede: 0.000000
+Distancia media: 0
+-------------------------------------------------------------
+Cianorte tem 2.000000 mamografos alocados e atende as seguintes municipios: 
+Cianorte(6804.000000/6804.000000)
+Taxa de utilizacao: 50.340337%
+Distancia total ate a sede: 0.000000
+Distancia media: 0
+-------------------------------------------------------------
+Curiúva tem 1.000000 mamografos alocados e atende as seguintes municipios: 
+Curiúva(1129.000000/1129.000000)
+São Jerônimo da Serra(801.000000/801.000000)
+Telêmaco Borba(1449.000000/5624.000000)
+Taxa de utilizacao: 50.000000%
+Distancia total ate a sede: 106.858597
+Distancia media: 53.429298
+-------------------------------------------------------------
+Fazenda Rio Grande tem 5.000000 mamografos alocados e atende as seguintes municipios: 
+Colombo(17646.000000/17646.000000)
+Fazenda Rio Grande(6974.000000/6974.000000)
+Piraquara(7224.000000/7224.000000)
+Taxa de utilizacao: 94.240900%
+Distancia total ate a sede: 93.667603
+Distancia media: 46.833801
+-------------------------------------------------------------
+Foz do Iguaçu tem 4.000000 mamografos alocados e atende as seguintes municipios: 
+Foz do Iguaçu(21403.000000/21403.000000)
+Taxa de utilizacao: 79.176532%
+Distancia total ate a sede: 0.000000
+Distancia media: 0
+-------------------------------------------------------------
+Guarapuava tem 3.000000 mamografos alocados e atende as seguintes municipios: 
+Guarapuava(14319.000000/14319.000000)
+Pinhão(2173.000000/2173.000000)
+Turvo(953.000000/953.000000)
+Taxa de utilizacao: 86.046168%
+Distancia total ate a sede: 96.214005
+Distancia media: 48.107002
+-------------------------------------------------------------
+Maringá tem 6.000000 mamografos alocados e atende as seguintes municipios: 
+Maringá(38204.000000/38204.000000)
+Taxa de utilizacao: 94.219197%
+Distancia total ate a sede: 0.000000
+Distancia media: 0
+-------------------------------------------------------------
+Paranaguá tem 2.000000 mamografos alocados e atende as seguintes municipios: 
+Paranaguá(11197.000000/11197.000000)
+Taxa de utilizacao: 82.842557%
+Distancia total ate a sede: 0.000000
+Distancia media: 0
+-------------------------------------------------------------
+Paranavaí tem 2.000000 mamografos alocados e atende as seguintes municipios: 
+Paranavaí(7884.000000/7884.000000)
+Taxa de utilizacao: 58.330867%
+Distancia total ate a sede: 0.000000
+Distancia media: 0
+-------------------------------------------------------------
+Pato Branco tem 3.000000 mamografos alocados e atende as seguintes municipios: 
+Francisco Beltrão(7173.000000/7173.000000)
+Pato Branco(6780.000000/6780.000000)
+Taxa de utilizacao: 68.822137%
+Distancia total ate a sede: 56.354599
+Distancia media: 56.354599
+-------------------------------------------------------------
+Pinhais tem 30.000000 mamografos alocados e atende as seguintes municipios: 
+Almirante Tamandaré(8306.000000/8306.000000)
+Araucária(10380.000000/10380.000000)
+Curitiba(170588.000000/170588.000000)
+Pinhais(10467.000000/10467.000000)
+Taxa de utilizacao: 98.520766%
+Distancia total ate a sede: 64.616302
+Distancia media: 21.538767
+-------------------------------------------------------------
+Ponta Grossa tem 4.000000 mamografos alocados e atende as seguintes municipios: 
+Ponta Grossa(26836.000000/26836.000000)
+Taxa de utilizacao: 99.274933%
+Distancia total ate a sede: 0.000000
+Distancia media: 0
+-------------------------------------------------------------
+São José dos Pinhais tem 5.000000 mamografos alocados e atende as seguintes municipios: 
+Campo Largo(10560.000000/10560.000000)
+São José dos Pinhais(22959.000000/22959.000000)
+Taxa de utilizacao: 99.197988%
+Distancia total ate a sede: 46.575500
+Distancia media: 46.575500
+-------------------------------------------------------------
+Toledo tem 6.000000 mamografos alocados e atende as seguintes municipios: 
+Cascavel(26163.000000/26163.000000)
+Toledo(11691.000000/11691.000000)
+Taxa de utilizacao: 93.356022%
+Distancia total ate a sede: 45.926601
+Distancia media: 45.926601
+-------------------------------------------------------------
+Umuarama tem 2.000000 mamografos alocados e atende as seguintes municipios: 
+Umuarama(9762.000000/9762.000000)
+Taxa de utilizacao: 72.225511%
+Distancia total ate a sede: 0.000000
+Distancia media: 0
+
+
+
+Distancia da rota realizada pela MMU do deposito Cascavel: 0.000000
+Distancia da rota realizada pela MMU do deposito Curitiba: 0.000000
+Distancia da rota realizada pela MMU do deposito Foz do Iguaçu: 0.000000
+Distancia da rota realizada pela MMU do deposito Guarapuava: 0.000000
+Distancia da rota realizada pela MMU do deposito Maringá: 0.000000
+Distancia da rota realizada pela MMU do deposito Ponta Grossa: 0.000000
+Distancia da rota realizada pela MMU do deposito União da Vitória: 0.000000
+Distancia total: 0.000000
+
+
+A carreta da municipio Cascavel faz a seguinte rota: 
+
+taxa de utilizacao da MMU: 0.000000%
+-------------------------------------------
+A carreta da municipio Curitiba faz a seguinte rota: 
+
+taxa de utilizacao da MMU: 0.000000%
+-------------------------------------------
+A carreta da municipio Foz do Iguaçu faz a seguinte rota: 
+
+taxa de utilizacao da MMU: 0.000000%
+-------------------------------------------
+A carreta da municipio Guarapuava faz a seguinte rota: 
+
+taxa de utilizacao da MMU: 0.000000%
+-------------------------------------------
+A carreta da municipio Maringá faz a seguinte rota: 
+
+taxa de utilizacao da MMU: 0.000000%
+-------------------------------------------
+A carreta da municipio Ponta Grossa faz a seguinte rota: 
+
+taxa de utilizacao da MMU: 0.000000%
+-------------------------------------------
+A carreta da municipio União da Vitória faz a seguinte rota: 
+
+União da Vitória(4625.000000/4625.000000)
+taxa de utilizacao da MMU: 68.437408%
+-------------------------------------------

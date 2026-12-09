@@ -1,0 +1,301 @@
+Version identifier: 20.1.0.0 | 2020-11-10 | 9bedb6d68
+CPXPARAM_Threads                                 1
+CPXPARAM_TimeLimit                               3600
+Tried aggregator 3 times.
+MIP Presolve eliminated 35593 rows and 23780 columns.
+MIP Presolve modified 149 coefficients.
+Aggregator did 650 substitutions.
+Reduced MIP has 2014 rows, 2539 columns, and 10242 nonzeros.
+Reduced MIP has 1437 binaries, 194 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.06 sec. (43.94 ticks)
+Found incumbent of value 73116.000000 after 0.10 sec. (63.54 ticks)
+Probing fixed 19 vars, tightened 32 bounds.
+Probing time = 0.03 sec. (11.66 ticks)
+Tried aggregator 1 time.
+Detecting symmetries...
+MIP Presolve eliminated 62 rows and 59 columns.
+MIP Presolve modified 53 coefficients.
+Reduced MIP has 1952 rows, 2480 columns, and 10022 nonzeros.
+Reduced MIP has 1394 binaries, 193 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.02 sec. (9.45 ticks)
+Probing time = 0.01 sec. (2.97 ticks)
+Cover probing fixed 0 vars, tightened 1 bounds.
+Clique table members: 3995.
+MIP emphasis: balance optimality and feasibility.
+MIP search method: dynamic search.
+Parallel mode: none, using 1 thread.
+Root relaxation solution time = 0.06 sec. (43.69 ticks)
+
+        Nodes                                         Cuts/
+   Node  Left     Objective  IInf  Best Integer    Best Bound    ItCnt     Gap
+
+*     0+    0                        73116.0000   505449.0000           591.30%
+      0     0   204690.0000   124    73116.0000   204690.0000     1560  179.95%
+      0     0   204690.0000    78    73116.0000      Cuts: 29     1767  179.95%
+      0     0   204690.0000   152    73116.0000      Cuts: 57     2198  179.95%
+      0     0   204690.0000    55    73116.0000       Cuts: 2     2265  179.95%
+      0     0   204690.0000    76    73116.0000      Cuts: 27     2514  179.95%
+*     0+    0                       196817.0000   204690.0000             4.00%
+*     0+    0                       196976.0000   204690.0000             3.92%
+*     0+    0                       197047.0000   204690.0000             3.88%
+      0     0        cutoff         197047.0000   204690.0000     2514    3.88%
+      0     2   204690.0000    36   197047.0000   204690.0000     2514    3.88%
+Elapsed time = 1.31 sec. (872.75 ticks, tree = 0.01 MB, solutions = 4)
+     10    12   204690.0000    57   197047.0000   204690.0000     3326    3.88%
+     31    33   204690.0000    54   197047.0000   204690.0000     6463    3.88%
+     47    49   204690.0000    27   197047.0000   204690.0000     7881    3.88%
+     65    67   204690.0000    59   197047.0000   204690.0000    13459    3.88%
+    100   102   203476.0000    36   197047.0000   204690.0000    20781    3.88%
+    156   156   202499.0109    35   197047.0000   204690.0000    34900    3.88%
+    205   201   204690.0000    60   197047.0000   204690.0000    43517    3.88%
+    233   229   204690.0000    49   197047.0000   204690.0000    49299    3.88%
+*   286   269      integral     0   199413.0000   204690.0000    54270    2.65%
+    289   271   204690.0000    81   199413.0000   204690.0000    55436    2.65%
+    454   423   204690.0000   106   199413.0000   204690.0000    75539    2.65%
+Elapsed time = 6.31 sec. (4066.86 ticks, tree = 1.18 MB, solutions = 5)
+*   486+  400                       199807.0000   204690.0000             2.44%
+*   486+  397                       200467.0000   204690.0000             2.11%
+*   487+  398                       200624.0000   204690.0000             2.03%
+    487   400   204690.0000    98   200624.0000   204690.0000    81149    2.03%
+*   488+  397                       200993.0000   204690.0000             1.84%
+*   488+  396                       200995.0000   204690.0000             1.84%
+*   488+  395                       201112.0000   204690.0000             1.78%
+*   488+  375                       202248.0000   204690.0000             1.21%
+    561   444   202760.0000    63   202248.0000   204690.0000    90553    1.21%
+
+Performing restart 1
+
+Repeating presolve.
+Tried aggregator 1 time.
+MIP Presolve eliminated 4 rows and 1 columns.
+MIP Presolve modified 2235 coefficients.
+Reduced MIP has 1948 rows, 2479 columns, and 9251 nonzeros.
+Reduced MIP has 1393 binaries, 193 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.03 sec. (8.80 ticks)
+Tried aggregator 1 time.
+Reduced MIP has 1948 rows, 2479 columns, and 9251 nonzeros.
+Reduced MIP has 1393 binaries, 193 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.01 sec. (6.74 ticks)
+Represolve time = 0.12 sec. (56.70 ticks)
+    598     0   204690.0000    46   202248.0000      Cuts: 22    94087    1.21%
+    598     0   204690.0000    89   202248.0000      Cuts: 47    94831    1.21%
+    598     0   204690.0000    28   202248.0000      Cuts: 12    94980    1.21%
+    598     0   204690.0000    83   202248.0000      Cuts: 37    96485    1.21%
+    598     0   204690.0000    37   202248.0000       Cuts: 5    96608    1.21%
+    598     0   204690.0000    40   202248.0000      Cuts: 27    96885    1.21%
+    598     0   204690.0000    96   202248.0000      Cuts: 38    97358    1.21%
+*   598+    0                       204051.0000   204690.0000             0.31%
+*   598+    0                       204655.0000   204690.0000             0.02%
+    598     0        cutoff         204655.0000   204690.0000    97358    0.02%
+    598     2   204690.0000    26   204655.0000   204690.0000    97358    0.02%
+    623    27   204690.0000    39   204655.0000   204690.0000   101015    0.02%
+    655    56   204690.0000    26   204655.0000   204690.0000   107738    0.02%
+    688    82   204690.0000    40   204655.0000   204690.0000   119108    0.02%
+*   698+   85                       204679.0000   204690.0000             0.01%
+
+Clique cuts applied:  3
+Cover cuts applied:  3
+Implied bound cuts applied:  15
+Flow cuts applied:  7
+Mixed integer rounding cuts applied:  4
+Gomory fractional cuts applied:  2
+
+Root node processing (before b&c):
+  Real time             =    1.31 sec. (875.95 ticks)
+Sequential b&c:
+  Real time             =   16.33 sec. (10501.83 ticks)
+                          ------------
+Total (root+branch&cut) =   17.64 sec. (11377.77 ticks)
+
+Demanda total do estado:  204690
+Demanda atendida = 204679
+Demanda atendida pelos mamografos fixos = 172486
+Demanda atendida pelas MMUs = 32193
+-------------------------------------------------------------
+Anastácio tem 1 mamografos alocados e atende as seguintes cidades: 
+Anastácio(1848/1848)
+Aquidauana(3472/3472)
+Taxa de utilizacao: 79%
+Distancia total ate a sede: 4
+Distancia media: 4
+-------------------------------------------------------------
+Aparecida do Taboado tem 1 mamografos alocados e atende as seguintes cidades: 
+Aparecida do Taboado(1935/1935)
+Paranaíba(3540/3540)
+Selvíria(506/506)
+Taxa de utilizacao: 89%
+Distancia total ate a sede: 107
+Distancia media: 54
+-------------------------------------------------------------
+Aral Moreira tem 1 mamografos alocados e atende as seguintes cidades: 
+Amambai(2461/2461)
+Aral Moreira(639/639)
+Coronel Sapucaia(952/952)
+Taxa de utilizacao: 60%
+Distancia total ate a sede: 106
+Distancia media: 53
+-------------------------------------------------------------
+Campo Grande tem 11 mamografos alocados e atende as seguintes cidades: 
+Campo Grande(72713/72713)
+Jaraguari(71/649)
+Terenos(1554/1727)
+Taxa de utilizacao: 100%
+Distancia total ate a sede: 80
+Distancia media: 40
+-------------------------------------------------------------
+Coxim tem 1 mamografos alocados e atende as seguintes cidades: 
+Coxim(2587/2587)
+Pedro Gomes(553/615)
+Rio Verde de Mato Grosso(1591/1591)
+Taxa de utilizacao: 70%
+Distancia total ate a sede: 110
+Distancia media: 55
+-------------------------------------------------------------
+Deodápolis tem 1 mamografos alocados e atende as seguintes cidades: 
+Angélica(720/720)
+Deodápolis(1011/1011)
+Fátima do Sul(1655/1839)
+Glória de Dourados(850/850)
+Ivinhema(1899/1899)
+Taxa de utilizacao: 91%
+Distancia total ate a sede: 167
+Distancia media: 42
+-------------------------------------------------------------
+Dourados tem 3 mamografos alocados e atende as seguintes cidades: 
+Dourados(16844/16844)
+Itaporã(1608/1608)
+Laguna Carapã(416/463)
+Vicentina(550/550)
+Taxa de utilizacao: 96%
+Distancia total ate a sede: 125
+Distancia media: 42
+-------------------------------------------------------------
+Eldorado tem 1 mamografos alocados e atende as seguintes cidades: 
+Eldorado(926/926)
+Iguatemi(1222/1222)
+Itaquiraí(1513/1513)
+Japorã(418/418)
+Mundo Novo(1514/1514)
+Taxa de utilizacao: 83%
+Distancia total ate a sede: 119
+Distancia media: 30
+-------------------------------------------------------------
+Juti tem 1 mamografos alocados e atende as seguintes cidades: 
+Caarapó(1816/1816)
+Juti(456/456)
+Naviraí(3923/3923)
+Taxa de utilizacao: 92%
+Distancia total ate a sede: 88
+Distancia media: 44
+-------------------------------------------------------------
+Ladário tem 2 mamografos alocados e atende as seguintes cidades: 
+Corumbá(7155/7155)
+Ladário(1406/1406)
+Taxa de utilizacao: 63%
+Distancia total ate a sede: 7
+Distancia media: 7
+-------------------------------------------------------------
+Nioaque tem 1 mamografos alocados e atende as seguintes cidades: 
+Guia Lopes da Laguna(755/755)
+Jardim(1928/1928)
+Nioaque(973/973)
+Taxa de utilizacao: 54%
+Distancia total ate a sede: 100
+Distancia media: 50
+-------------------------------------------------------------
+Nova Andradina tem 1 mamografos alocados e atende as seguintes cidades: 
+Batayporã(900/900)
+Nova Andradina(4021/4021)
+Taquarussu(283/283)
+Taxa de utilizacao: 77%
+Distancia total ate a sede: 46
+Distancia media: 23
+-------------------------------------------------------------
+Ponta Porã tem 1 mamografos alocados e atende as seguintes cidades: 
+Antônio João(479/533)
+Ponta Porã(6243/6243)
+Taxa de utilizacao: 99%
+Distancia total ate a sede: 59
+Distancia media: 59
+-------------------------------------------------------------
+Rio Brilhante tem 1 mamografos alocados e atende as seguintes cidades: 
+Douradina(429/429)
+Nova Alvorada do Sul(1221/1221)
+Rio Brilhante(2331/2331)
+Taxa de utilizacao: 59%
+Distancia total ate a sede: 78
+Distancia media: 39
+-------------------------------------------------------------
+Sidrolândia tem 1 mamografos alocados e atende as seguintes cidades: 
+Sidrolândia(4057/4057)
+Taxa de utilizacao: 60%
+Distancia total ate a sede: 0
+Distancia media: 0
+-------------------------------------------------------------
+Três Lagoas tem 2 mamografos alocados e atende as seguintes cidades: 
+Três Lagoas(8542/8542)
+Taxa de utilizacao: 63%
+Distancia total ate a sede: 0
+Distancia media: 0
+
+
+A carreta da cidade Campo Grande faz a seguinte rota: 
+
+Miranda(1714/1714)
+Bodoquena(560/560)
+Bonito(1584/1584)
+Bela Vista(1640/1640)
+Antônio João(54/533)
+Caracol(377/377)
+Porto Murtinho(829/831)
+Taxa de utilizacao da MMU: 100%
+Distancia da rota da MMU: 628
+-------------------------------------------
+A carreta da cidade Corumbá faz a seguinte rota: 
+
+Sonora(998/998)
+Pedro Gomes(62/615)
+São Gabriel do Oeste(1843/1843)
+Jaraguari(578/649)
+Rio Negro(381/381)
+Corguinho(492/492)
+Terenos(173/1727)
+Dois Irmãos do Buriti(736/736)
+Rochedo(421/421)
+Taxa de utilizacao da MMU: 84%
+Distancia da rota da MMU: 946
+-------------------------------------------
+A carreta da cidade Dourados faz a seguinte rota: 
+
+Paranhos(576/576)
+Sete Quedas(798/798)
+Taxa de utilizacao da MMU: 20%
+Distancia da rota da MMU: 58
+-------------------------------------------
+A carreta da cidade Nova Andradina faz a seguinte rota: 
+
+Camapuã(1098/1098)
+Paraíso das Águas(390/390)
+Figueirão(215/215)
+Bandeirantes(569/569)
+Ribas do Rio Pardo(1453/1453)
+Santa Rita do Pardo(526/526)
+Bataguassu(1634/1634)
+Brasilândia(842/842)
+Taxa de utilizacao da MMU: 100%
+Distancia da rota da MMU: 925
+-------------------------------------------
+A carreta da cidade Três Lagoas faz a seguinte rota: 
+
+Água Clara(950/959)
+Inocência(614/614)
+Cassilândia(1882/1882)
+Chapadão do Sul(1542/1542)
+Costa Rica(1419/1419)
+Alcinópolis(351/351)
+Taxa de utilizacao da MMU: 100%
+Distancia da rota da MMU: 487
+-------------------------------------------
+
+
+Distancia total das rotas: 3044

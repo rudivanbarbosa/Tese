@@ -1,0 +1,110 @@
+Version identifier: 20.1.0.0 | 2020-11-10 | 9bedb6d68
+CPXPARAM_Threads                                 1
+CPXPARAM_TimeLimit                               3600
+Tried aggregator 2 times.
+MIP Presolve eliminated 2591 rows and 1671 columns.
+MIP Presolve modified 3 coefficients.
+Aggregator did 20 substitutions.
+Reduced MIP has 152 rows, 165 columns, and 625 nonzeros.
+Reduced MIP has 101 binaries, 0 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.00 sec. (2.57 ticks)
+Found incumbent of value 12915.000000 after 0.01 sec. (2.96 ticks)
+Probing fixed 0 vars, tightened 1 bounds.
+Probing time = 0.00 sec. (0.21 ticks)
+Tried aggregator 1 time.
+MIP Presolve eliminated 43 rows and 46 columns.
+MIP Presolve modified 3 coefficients.
+Reduced MIP has 109 rows, 119 columns, and 451 nonzeros.
+Reduced MIP has 73 binaries, 0 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.00 sec. (0.25 ticks)
+Probing time = 0.00 sec. (0.15 ticks)
+Tried aggregator 1 time.
+Detecting symmetries...
+MIP Presolve modified 1 coefficients.
+Reduced MIP has 109 rows, 119 columns, and 451 nonzeros.
+Reduced MIP has 73 binaries, 0 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.00 sec. (0.29 ticks)
+Probing time = 0.00 sec. (0.15 ticks)
+Clique table members: 88.
+MIP emphasis: balance optimality and feasibility.
+MIP search method: dynamic search.
+Parallel mode: none, using 1 thread.
+Root relaxation solution time = 0.00 sec. (0.25 ticks)
+
+        Nodes                                         Cuts/
+   Node  Left     Objective  IInf  Best Integer    Best Bound    ItCnt     Gap
+
+*     0+    0                        18336.0000    24913.0000            35.87%
+      0     0    24913.0000     6    18336.0000    24913.0000       38   35.87%
+*     0     0      integral     0    24913.0000       Cuts: 9       47    0.00%
+      0     0        cutoff          24913.0000    24913.0000       47    0.00%
+Elapsed time = 0.02 sec. (8.06 ticks, tree = 0.01 MB, solutions = 4)
+
+Cover cuts applied:  1
+Implied bound cuts applied:  1
+Flow cuts applied:  2
+Lift and project cuts applied:  2
+Gomory fractional cuts applied:  2
+
+Root node processing (before b&c):
+  Real time             =    0.02 sec. (8.15 ticks)
+Sequential b&c:
+  Real time             =    0.00 sec. (0.00 ticks)
+                          ------------
+Total (root+branch&cut) =    0.02 sec. (8.15 ticks)
+Demanda total do estado:  24913
+Demanda atendida = 24913
+Demanda atendida pelos mamografos fixos = 0
+Demanda atendida pelas MMUs = 24913
+
+
+A carreta da cidade Brasiléia faz a seguinte rota: 
+
+Brasiléia(1385)
+Epitaciolândia(1004)
+Assis Brasil(346)
+Taxa de utilizacao da MMU: 40%
+Distancia da rota da MMU: 122
+-------------------------------------------
+A carreta da cidade Cruzeiro do Sul faz a seguinte rota: 
+
+Cruzeiro do Sul(4076)
+Rodrigues Alves(635)
+Jordão(178)
+Porto Walter(295)
+Mâncio Lima(827)
+Marechal Thaumaturgo(494)
+Taxa de utilizacao da MMU: 96%
+Distancia da rota da MMU: 364
+-------------------------------------------
+A carreta da cidade Rio Branco faz a seguinte rota: 
+
+Rio Branco(3957)
+Porto Acre(986)
+Capixaba(676)
+Xapuri(957)
+Taxa de utilizacao da MMU: 97%
+Distancia da rota da MMU: 311
+-------------------------------------------
+A carreta da cidade Sena Madureira faz a seguinte rota: 
+
+Sena Madureira(1975)
+Bujari(563)
+Acrelândia(781)
+Plácido de Castro(1094)
+Senador Guiomard(1290)
+Taxa de utilizacao da MMU: 84%
+Distancia da rota da MMU: 425
+-------------------------------------------
+A carreta da cidade Tarauacá faz a seguinte rota: 
+
+Tarauacá(1522)
+Feijó(1302)
+Santa Rosa do Purus(200)
+Manoel Urbano(370)
+Taxa de utilizacao da MMU: 50%
+Distancia da rota da MMU: 201
+-------------------------------------------
+
+
+Distancia total das rotas: 1422

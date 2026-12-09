@@ -1,0 +1,8 @@
+__pycache__/
+*.aux
+*.log
+*.out
+# saídas dos scripts de Resultados/
+Resultados/dados-por-estado.csv
+Resultados/ranking-modelos.csv
+Resultados/tabela-ranking.tex

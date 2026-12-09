@@ -1,0 +1,231 @@
+Version identifier: 20.1.0.0 | 2020-11-10 | 9bedb6d68
+CPXPARAM_Threads                                 1
+CPXPARAM_TimeLimit                               3600
+Tried aggregator 2 times.
+MIP Presolve eliminated 29980 rows and 20308 columns.
+MIP Presolve modified 180 coefficients.
+Aggregator did 916 substitutions.
+Reduced MIP has 4207 rows, 5416 columns, and 21974 nonzeros.
+Reduced MIP has 2755 binaries, 441 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.08 sec. (46.63 ticks)
+Found incumbent of value 190215.132324 after 0.15 sec. (83.01 ticks)
+Probing time = 0.05 sec. (19.56 ticks)
+Tried aggregator 1 time.
+Detecting symmetries...
+MIP Presolve eliminated 11 rows and 9 columns.
+MIP Presolve modified 40 coefficients.
+Reduced MIP has 4196 rows, 5407 columns, and 21952 nonzeros.
+Reduced MIP has 2746 binaries, 441 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.04 sec. (19.53 ticks)
+Probing time = 0.01 sec. (3.80 ticks)
+Clique table members: 2448.
+MIP emphasis: balance optimality and feasibility.
+MIP search method: dynamic search.
+Parallel mode: none, using 1 thread.
+Root relaxation solution time = 0.17 sec. (127.25 ticks)
+
+        Nodes                                         Cuts/
+   Node  Left     Objective  IInf  Best Integer    Best Bound    ItCnt     Gap
+
+*     0+    0                       190215.1323  1195417.1023           528.46%
+      0     0   268743.4704   141   190215.1323   268743.4704     2604   41.28%
+      0     0   265577.2534    53   190215.1323      Cuts: 40     3089   39.62%
+      0     0   265519.4380   105   190215.1323      Cuts: 37     3602   39.59%
+      0     0   265506.7410   108   190215.1323      Cuts: 48     4108   39.58%
+*     0+    0                       253844.8696   265506.7410             4.59%
+*     0+    0                       253904.7790   265506.7410             4.57%
+*     0+    0                       255236.7309   265506.7410             4.02%
+*     0+    0                       258435.9966   265506.7410             2.74%
+      0     0        cutoff         258435.9966   265506.7410     4108    2.74%
+      0     0   265506.7410   149   258435.9966      Cuts: 60     4837    2.74%
+      0     0   265506.7410    46   258435.9966       Cuts: 6     4986    2.74%
+      0     0   265506.7410    94   258435.9966      Cuts: 29     7138    2.74%
+*     0+    0                       258781.5087   265506.7410             2.60%
+*     0+    0                       259118.4978   265506.7410             2.47%
+*     0+    0                       261078.5087   265506.7410             1.70%
+*     0+    0                       261948.8887   265506.7410             1.36%
+      0     0        cutoff         261948.8887   265506.7410     7138    1.36%
+      0     2   265506.7410    42   261948.8887   265502.4258     7138    1.36%
+Elapsed time = 4.75 sec. (3292.83 ticks, tree = 0.01 MB, solutions = 9)
+     19    18   263853.8062    17   261948.8887   264347.9595     9487    0.92%
+*    20+   16                       263215.8062   264347.9595             0.43%
+     28    26   263853.8062    33   263215.8062   264347.9595    11113    0.43%
+     30    28   263853.8062    34   263215.8062   264347.9595    11642    0.43%
+     40    38   263853.8062    17   263215.8062   264347.9595    13033    0.43%
+     49    47   263853.8062    17   263215.8062   264347.9595    15393    0.43%
+     57    55   263853.8062    14   263215.8062   264347.9595    17451    0.43%
+     68    66   263853.8062    33   263215.8062   264347.9595    20084    0.43%
+     94    92   263853.8062    11   263215.8062   264347.9595    27377    0.43%
+    122   120   263853.8062    10   263215.8062   264347.9595    36280    0.43%
+*   195   162      integral     0   263843.1173   264347.9595    44404    0.19%
+    251   209   264085.0039    18   263843.1173   264231.5528    61605    0.15%
+Elapsed time = 9.19 sec. (6731.41 ticks, tree = 1.20 MB, solutions = 11)
+*   295+   88                       263976.3149   264231.5528             0.10%
+*   295+   88                       263987.0039   264231.5528             0.09%
+*   295+    4                       264085.0039   264231.5528             0.06%
+
+Clique cuts applied:  6
+Implied bound cuts applied:  57
+Flow cuts applied:  20
+Mixed integer rounding cuts applied:  31
+Gomory fractional cuts applied:  4
+
+Root node processing (before b&c):
+  Real time             =    4.69 sec. (3266.94 ticks)
+Sequential b&c:
+  Real time             =    5.29 sec. (4049.89 ticks)
+                          ------------
+Total (root+branch&cut) =    9.98 sec. (7316.83 ticks)
+
+Demanda total do estado:  313013
+Demanda atendida = 270320
+Demanda atendida pelos mamografos fixos = 229772
+Demanda atendida pelas MMUs = 40548
+-------------------------------------------------------------
+Aracruz tem 2 mamografos alocados e atende as seguintes cidades: 
+Aracruz(7155/7155)
+Fundão(1650/1650)
+Ibiraçu(986/986)
+João Neiva(1438/1438)
+Santa Leopoldina(291/954)
+Santa Teresa(1996/1996)
+Taxa de utilizacao: 100%
+Distancia total ate a sede: 178
+Distancia media: 36
+-------------------------------------------------------------
+Cachoeiro de Itapemirim tem 3 mamografos alocados e atende as seguintes cidades: 
+Atílio Vivácqua(884/884)
+Cachoeiro de Itapemirim(16810/16810)
+Muqui(89/1263)
+Rio Novo do Sul(925/925)
+Vargem Alta(1566/1566)
+Taxa de utilizacao: 100%
+Distancia total ate a sede: 113
+Distancia media: 28
+-------------------------------------------------------------
+Colatina tem 2 mamografos alocados e atende as seguintes cidades: 
+Baixo Guandu(610/2540)
+Colatina(10763/10763)
+Marilândia(1129/1129)
+São Roque do Canaã(1014/1014)
+Taxa de utilizacao: 100%
+Distancia total ate a sede: 107
+Distancia media: 36
+-------------------------------------------------------------
+Guarapari tem 2 mamografos alocados e atende as seguintes cidades: 
+Anchieta(2234/2234)
+Guarapari(10447/10447)
+Piúma(835/1822)
+Taxa de utilizacao: 100%
+Distancia total ate a sede: 60
+Distancia media: 30
+-------------------------------------------------------------
+Linhares tem 2 mamografos alocados e atende as seguintes cidades: 
+Linhares(11612/11612)
+Rio Bananal(225/1432)
+Sooretama(1679/1679)
+Taxa de utilizacao: 100%
+Distancia total ate a sede: 70
+Distancia media: 35
+-------------------------------------------------------------
+São Mateus tem 2 mamografos alocados e atende as seguintes cidades: 
+Conceição da Barra(2091/2091)
+Jaguaré(1666/1999)
+São Mateus(9759/9759)
+Taxa de utilizacao: 100%
+Distancia total ate a sede: 70
+Distancia media: 35
+-------------------------------------------------------------
+Serra tem 6 mamografos alocados e atende as seguintes cidades: 
+Cariacica(2848/28642)
+Santa Leopoldina(663/954)
+Serra(37037/37037)
+Taxa de utilizacao: 100%
+Distancia total ate a sede: 77
+Distancia media: 39
+-------------------------------------------------------------
+Vila Velha tem 7 mamografos alocados e atende as seguintes cidades: 
+Cariacica(3726/28642)
+Viana(1699/5485)
+Vila Velha(41881/41881)
+Taxa de utilizacao: 100%
+Distancia total ate a sede: 57
+Distancia media: 28
+-------------------------------------------------------------
+Vitória tem 8 mamografos alocados e atende as seguintes cidades: 
+Cariacica(22068/28642)
+Vitória(31996/31996)
+Taxa de utilizacao: 100%
+Distancia total ate a sede: 17
+Distancia media: 17
+
+
+A carreta da cidade Cachoeiro de Itapemirim faz a seguinte rota: 
+
+Barra de São Francisco(3422/3422)
+Mucurici(440/440)
+Nova Venécia(2896/3936)
+Taxa de utilizacao da MMU: 100%
+Distancia da rota da MMU: 236
+-------------------------------------------
+A carreta da cidade Colatina faz a seguinte rota: 
+
+Ibitirama(608/608)
+Laranja da Terra(964/964)
+Águia Branca(712/712)
+Alto Rio Novo(636/636)
+Afonso Cláudio(1543/2407)
+Itapemirim(1137/2594)
+Bom Jesus do Norte(84/830)
+Divino de São Lourenço(322/322)
+Brejetuba(752/752)
+Taxa de utilizacao da MMU: 100%
+Distancia da rota da MMU: 1025
+-------------------------------------------
+A carreta da cidade Guarapari faz a seguinte rota: 
+
+Dores do Rio Preto(487/487)
+Ibatiba(1866/1866)
+Marataízes(318/3171)
+Alfredo Chaves(1261/1261)
+Iúna(939/2111)
+São José do Calçado(900/900)
+Piúma(987/1822)
+Taxa de utilizacao da MMU: 100%
+Distancia da rota da MMU: 763
+-------------------------------------------
+A carreta da cidade Linhares faz a seguinte rota: 
+
+São Domingos do Norte(650/650)
+Baixo Guandu(1930/2540)
+Governador Lindenberg(920/920)
+Boa Esperança(1122/1122)
+Vila Pavão(66/659)
+Rio Bananal(405/1432)
+Pancas(1665/1665)
+Taxa de utilizacao da MMU: 100%
+Distancia da rota da MMU: 587
+-------------------------------------------
+A carreta da cidade São Mateus faz a seguinte rota: 
+
+Marechal Floriano(1284/1284)
+Castelo(3140/3140)
+Itarana(902/902)
+Alegre(1432/2516)
+Taxa de utilizacao da MMU: 100%
+Distancia da rota da MMU: 390
+-------------------------------------------
+A carreta da cidade Vitória faz a seguinte rota: 
+
+Ecoporanga(1787/1787)
+Mantenópolis(1179/1179)
+Ponto Belo(623/623)
+Montanha(1309/1445)
+Água Doce do Norte(836/836)
+Vila Valério(1024/1024)
+Taxa de utilizacao da MMU: 100%
+Distancia da rota da MMU: 577
+-------------------------------------------
+
+
+Distancia total das rotas: 3577

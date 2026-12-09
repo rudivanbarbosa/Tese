@@ -1,0 +1,363 @@
+Version identifier: 20.1.0.0 | 2020-11-10 | 9bedb6d68
+CPXPARAM_Threads                                 1
+CPXPARAM_TimeLimit                               3600
+Tried aggregator 3 times.
+MIP Presolve eliminated 266026 rows and 177419 columns.
+MIP Presolve modified 405 coefficients.
+Aggregator did 2989 substitutions.
+Reduced MIP has 12099 rows, 16049 columns, and 65032 nonzeros.
+Reduced MIP has 8515 binaries, 1104 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.63 sec. (318.81 ticks)
+Probing fixed 110 vars, tightened 187 bounds.
+Probing time = 0.46 sec. (152.71 ticks)
+Tried aggregator 1 time.
+Detecting symmetries...
+MIP Presolve eliminated 248 rows and 258 columns.
+MIP Presolve modified 175 coefficients.
+Reduced MIP has 11851 rows, 15791 columns, and 63999 nonzeros.
+Reduced MIP has 8347 binaries, 1103 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.12 sec. (57.36 ticks)
+Probing time = 0.02 sec. (6.54 ticks)
+Cover probing fixed 0 vars, tightened 1 bounds.
+Clique table members: 37303.
+MIP emphasis: balance optimality and feasibility.
+MIP search method: dynamic search.
+Parallel mode: none, using 1 thread.
+Root relaxation solution time = 0.30 sec. (218.68 ticks)
+
+        Nodes                                         Cuts/
+   Node  Left     Objective  IInf  Best Integer    Best Bound    ItCnt     Gap
+
+      0     0   281940.0000   315                 281940.0000     3105         
+      0     0   281940.0000   106                    Cuts: 95     3729         
+      0     0   281940.0000   175                    Cuts: 74     4522         
+      0     0   281940.0000    57                     Cuts: 8     4547         
+      0     0   281940.0000    65                    Cuts: 27     4622         
+*     0+    0                       198993.0000   281940.0000            41.68%
+*     0+    0                       274261.0000   281940.0000             2.80%
+      0     0        cutoff         274261.0000   281940.0000     4622    2.80%
+      0     2   281940.0000    65   274261.0000   281940.0000     4622    2.80%
+Elapsed time = 7.66 sec. (5067.39 ticks, tree = 0.01 MB, solutions = 2)
+     22    24   281940.0000    44   274261.0000   281940.0000     5175    2.80%
+     30    32   281940.0000    37   274261.0000   281940.0000     6243    2.80%
+     40    41   278257.0000    49   274261.0000   281940.0000     7969    2.80%
+     58    59   278257.0000    24   274261.0000   281940.0000     8969    2.80%
+     74    75   278257.0000    64   274261.0000   281940.0000     9805    2.80%
+     80    81   278257.0000    24   274261.0000   281940.0000    10429    2.80%
+     97    98   278257.0000    39   274261.0000   281940.0000    11520    2.80%
+    106   107   278257.0000    30   274261.0000   281940.0000    13266    2.80%
+    118   119   278257.0000    64   274261.0000   281940.0000    14664    2.80%
+    170   171   278257.0000    42   274261.0000   281940.0000    18953    2.80%
+Elapsed time = 12.62 sec. (8779.01 ticks, tree = 4.11 MB, solutions = 2)
+    208   209   278257.0000    56   274261.0000   281940.0000    24386    2.80%
+    260   261   278257.0000    23   274261.0000   281940.0000    29311    2.80%
+    322   323   278257.0000    65   274261.0000   281940.0000    35769    2.80%
+    383   383   278257.0000    71   274261.0000   281940.0000    42478    2.80%
+    442   442   278257.0000    37   274261.0000   281940.0000    48986    2.80%
+*   466+  464                       276429.0000   281940.0000             1.99%
+*   466+  464                       277037.0000   281940.0000             1.77%
+*   467+  465                       277301.0000   281940.0000             1.67%
+*   467+  465                       277775.0000   281940.0000             1.50%
+*   467+  465                       277886.0000   281940.0000             1.46%
+*   467+  465                       277994.0000   281940.0000             1.42%
+    467   467   281940.0000    42   277994.0000   281940.0000    51222    1.42%
+    468   468   281940.0000    45   277994.0000   281940.0000    51431    1.42%
+    510   505   278257.0000    50   277994.0000   281940.0000    56949    1.42%
+    543   538   278257.0000    63   277994.0000   281940.0000    61521    1.42%
+    572   567   278257.0000    34   277994.0000   281940.0000    64179    1.42%
+Elapsed time = 27.03 sec. (19240.46 ticks, tree = 10.05 MB, solutions = 8)
+
+Performing restart 1
+
+Repeating presolve.
+Tried aggregator 1 time.
+MIP Presolve eliminated 1 rows and 1 columns.
+MIP Presolve modified 13079 coefficients.
+Reduced MIP has 11850 rows, 15790 columns, and 59333 nonzeros.
+Reduced MIP has 8347 binaries, 1102 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.12 sec. (53.21 ticks)
+Tried aggregator 1 time.
+Reduced MIP has 11850 rows, 15790 columns, and 59333 nonzeros.
+Reduced MIP has 8347 binaries, 1102 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.09 sec. (45.97 ticks)
+Represolve time = 0.96 sec. (382.65 ticks)
+    577     0   281940.0000   155   277994.0000      Cuts: 66    75018    1.42%
+    577     0   281940.0000   189   277994.0000      Cuts: 75    77181    1.42%
+    577     0   281940.0000   116   277994.0000      Cuts: 15    78683    1.42%
+    577     0   281940.0000   219   277994.0000      Cuts: 71    81212    1.42%
+    577     0   281940.0000    78   277994.0000      Cuts: 19    82767    1.42%
+    577     0   281940.0000   200   277994.0000      Cuts: 85    85012    1.42%
+    577     0   281940.0000    73   277994.0000      Cuts: 14    85575    1.42%
+    577     0   281940.0000   141   277994.0000      Cuts: 58    88484    1.42%
+*   577+    0                       278096.0000   281940.0000             1.38%
+*   577+    0                       278257.0000   281940.0000             1.32%
+    577     2   281940.0000    49   278257.0000   281940.0000    88484    1.32%
+    587    11   281940.0000    57   278257.0000   281940.0000    88522    1.32%
+    597    10   281940.0000    49   278257.0000   281940.0000    88552    1.32%
+    607    12   281940.0000    54   278257.0000   281940.0000    88609    1.32%
+    617    11   281940.0000    50   278257.0000   281940.0000    88665    1.32%
+    636     8   281940.0000    58   278257.0000   281940.0000    88731    1.32%
+    667    11   281940.0000    55   278257.0000   281940.0000    88819    1.32%
+    689    11   281940.0000    56   278257.0000   281940.0000    88908    1.32%
+
+Clique cuts applied:  2
+Implied bound cuts applied:  39
+Flow cuts applied:  67
+Mixed integer rounding cuts applied:  42
+Zero-half cuts applied:  3
+Lift and project cuts applied:  2
+Gomory fractional cuts applied:  16
+
+Root node processing (before b&c):
+  Real time             =    7.64 sec. (5060.30 ticks)
+Sequential b&c:
+  Real time             =   88.60 sec. (59573.78 ticks)
+                          ------------
+Total (root+branch&cut) =   96.24 sec. (64634.08 ticks)
+
+Demanda total do estado:  413749
+Demanda atendida = 278257
+Demanda atendida pelos mamografos fixos = 224193
+Demanda atendida pelas MMUs = 54064
+-------------------------------------------------------------
+Afonso Cunha tem 1 mamografos alocados e atende as seguintes cidades: 
+Afonso Cunha(303/303)
+Chapadinha(4090/4090)
+Coelho Neto(2365/3025)
+Taxa de utilizacao: 100%
+Distancia total ate a sede: 100
+Distancia media: 50
+-------------------------------------------------------------
+Bela Vista do Maranhão tem 1 mamografos alocados e atende as seguintes cidades: 
+Bela Vista do Maranhão(610/610)
+Monção(1634/1634)
+Pindaré-Mirim(1917/1917)
+Santa Luzia(2597/3666)
+Taxa de utilizacao: 100%
+Distancia total ate a sede: 118
+Distancia media: 39
+-------------------------------------------------------------
+Bernardo do Mearim tem 1 mamografos alocados e atende as seguintes cidades: 
+Bernardo do Mearim(361/361)
+Esperantinópolis(1132/1132)
+Lago da Pedra(2898/2898)
+Lago dos Rodrigues(326/604)
+Lima Campos(847/847)
+Poção de Pedras(1194/1194)
+Taxa de utilizacao: 100%
+Distancia total ate a sede: 179
+Distancia media: 36
+-------------------------------------------------------------
+Caxias tem 2 mamografos alocados e atende as seguintes cidades: 
+Aldeias Altas(1188/1188)
+Caxias(10631/10631)
+Taxa de utilizacao: 87%
+Distancia total ate a sede: 29
+Distancia media: 29
+-------------------------------------------------------------
+Central do Maranhão tem 1 mamografos alocados e atende as seguintes cidades: 
+Bequimão(1367/1380)
+Cedral(685/685)
+Central do Maranhão(449/449)
+Cururupu(2178/2178)
+Guimarães(804/804)
+Mirinzal(848/848)
+Porto Rico do Maranhão(427/427)
+Taxa de utilizacao: 100%
+Distancia total ate a sede: 231
+Distancia media: 38
+-------------------------------------------------------------
+Codó tem 2 mamografos alocados e atende as seguintes cidades: 
+Codó(7399/7399)
+Timbiras(1595/1595)
+Taxa de utilizacao: 67%
+Distancia total ate a sede: 28
+Distancia media: 28
+-------------------------------------------------------------
+Governador Newton Bello tem 1 mamografos alocados e atende as seguintes cidades: 
+Governador Newton Bello(465/465)
+Santa Inês(5378/5378)
+Zé Doca(915/2866)
+Taxa de utilizacao: 100%
+Distancia total ate a sede: 68
+Distancia media: 34
+-------------------------------------------------------------
+Imperatriz tem 3 mamografos alocados e atende as seguintes cidades: 
+Buritirana(880/880)
+Davinópolis(687/687)
+Governador Edison Lobão(1001/1001)
+Imperatriz(17187/17187)
+João Lisboa(519/1465)
+Taxa de utilizacao: 100%
+Distancia total ate a sede: 109
+Distancia media: 27
+-------------------------------------------------------------
+Itapecuru Mirim tem 1 mamografos alocados e atende as seguintes cidades: 
+Itapecuru Mirim(3663/3663)
+Matões do Norte(800/800)
+Vargem Grande(2295/2523)
+Taxa de utilizacao: 100%
+Distancia total ate a sede: 110
+Distancia media: 55
+-------------------------------------------------------------
+Lago do Junco tem 1 mamografos alocados e atende as seguintes cidades: 
+Bom Lugar(812/812)
+Lago do Junco(625/625)
+Lago Verde(822/822)
+Pedreiras(2045/2691)
+São Luís Gonzaga do Maranhão(1075/1075)
+Trizidela do Vale(1379/1379)
+Taxa de utilizacao: 100%
+Distancia total ate a sede: 236
+Distancia media: 47
+-------------------------------------------------------------
+Morros tem 1 mamografos alocados e atende as seguintes cidades: 
+Axixá(670/670)
+Cachoeira Grande(423/423)
+Icatu(1210/1210)
+Morros(902/902)
+Rosário(2458/2458)
+Santa Rita(1095/2028)
+Taxa de utilizacao: 100%
+Distancia total ate a sede: 121
+Distancia media: 24
+-------------------------------------------------------------
+Santa Filomena do Maranhão tem 1 mamografos alocados e atende as seguintes cidades: 
+Presidente Dutra(3057/3057)
+Santa Filomena do Maranhão(388/388)
+São Domingos do Maranhão(2008/2008)
+Tuntum(1305/2363)
+Taxa de utilizacao: 100%
+Distancia total ate a sede: 92
+Distancia media: 31
+-------------------------------------------------------------
+São José de Ribamar tem 2 mamografos alocados e atende as seguintes cidades: 
+São José de Ribamar(11426/11426)
+Taxa de utilizacao: 85%
+Distancia total ate a sede: 0
+Distancia media: 0
+-------------------------------------------------------------
+São Luís tem 14 mamografos alocados e atende as seguintes cidades: 
+Bacabeira(855/855)
+Paço do Lumiar(7937/7937)
+Raposa(1653/1653)
+São Luís(82574/82574)
+Taxa de utilizacao: 98%
+Distancia total ate a sede: 117
+Distancia media: 39
+-------------------------------------------------------------
+São Vicente Ferrer tem 1 mamografos alocados e atende as seguintes cidades: 
+São Bento(2512/2872)
+São Vicente Ferrer(1268/1268)
+Viana(2978/2978)
+Taxa de utilizacao: 100%
+Distancia total ate a sede: 96
+Distancia media: 48
+-------------------------------------------------------------
+Timon tem 2 mamografos alocados e atende as seguintes cidades: 
+Timon(11081/11081)
+Taxa de utilizacao: 82%
+Distancia total ate a sede: 0
+Distancia media: 0
+
+
+A carreta da cidade Açailândia faz a seguinte rota: 
+
+Açailândia(5106/6211)
+Vila Nova dos Martírios(56/557)
+Itinga do Maranhão(1596/1596)
+Taxa de utilizacao da MMU: 100%
+Distancia da rota da MMU: 253
+-------------------------------------------
+A carreta da cidade Bacabal faz a seguinte rota: 
+
+Bacabal(6720/6720)
+Marajá do Sena(38/258)
+Taxa de utilizacao da MMU: 100%
+Distancia da rota da MMU: 123
+-------------------------------------------
+A carreta da cidade Balsas faz a seguinte rota: 
+
+Balsas(4425/4425)
+Loreto(679/679)
+Benedito Leite(384/384)
+São Domingos do Azeitão(416/416)
+Sambaíba(355/355)
+São Raimundo das Mangabeiras(499/1052)
+Taxa de utilizacao da MMU: 100%
+Distancia da rota da MMU: 495
+-------------------------------------------
+A carreta da cidade Caxias faz a seguinte rota: 
+
+Parnarama(2004/2004)
+Senador Alexandre Costa(572/572)
+Barra do Corda(4140/5029)
+Fernando Falcão(42/413)
+Taxa de utilizacao da MMU: 100%
+Distancia da rota da MMU: 432
+-------------------------------------------
+A carreta da cidade Codó faz a seguinte rota: 
+
+Olho d'Água das Cunhãs(131/1301)
+Alto Alegre do Pindaré(1597/1597)
+Pio XII(1218/1249)
+Lago dos Rodrigues(278/604)
+Peritoró(130/1294)
+Dom Pedro(1485/1485)
+Jatobá(540/540)
+Mirador(1137/1137)
+Passagem Franca(117/1168)
+Lagoa do Mato(62/619)
+Nova Iorque(32/314)
+São Félix de Balsas(31/304)
+Taxa de utilizacao da MMU: 100%
+Distancia da rota da MMU: 1189
+-------------------------------------------
+A carreta da cidade Imperatriz faz a seguinte rota: 
+
+Lagoa Grande do Maranhão(537/537)
+Itaipava do Grajaú(68/677)
+Arame(137/1367)
+Buriticupu(3119/3119)
+Altamira do Maranhão(540/540)
+Araguanã(686/686)
+Pedro do Rosário(1090/1090)
+Maranhãozinho(470/908)
+Carutapera(111/1101)
+Taxa de utilizacao da MMU: 100%
+Distancia da rota da MMU: 867
+-------------------------------------------
+A carreta da cidade São Luís faz a seguinte rota: 
+
+Centro do Guilherme(50/497)
+Godofredo Viana(551/551)
+Boa Vista do Gurupi(208/373)
+Cândido Mendes(957/957)
+Luís Domingues(347/347)
+Amapá do Maranhão(33/330)
+Centro Novo do Maranhão(698/698)
+Presidente Médici(372/372)
+Presidente Sarney(895/895)
+Cajapió(56/556)
+Presidente Juscelino(53/521)
+Primeira Cruz(664/664)
+Paulino Neves(658/658)
+Humberto de Campos(1216/1216)
+Taxa de utilizacao da MMU: 100%
+Distancia da rota da MMU: 1344
+-------------------------------------------
+A carreta da cidade Timon faz a seguinte rota: 
+
+Carolina(149/1488)
+Riachão(1172/1198)
+Feira Nova do Maranhão(474/474)
+Nova Colinas(286/286)
+Grajaú(3164/3164)
+Jenipapo dos Vieiras(674/674)
+Formosa da Serra Negra(839/839)
+Taxa de utilizacao da MMU: 100%
+Distancia da rota da MMU: 688
+-------------------------------------------
+
+
+Distancia total das rotas: 5391

@@ -1,0 +1,57 @@
+Macapá tem 6 mamografos fixos e atende os municipios:
+
+Macapá (27049/27049) 
+Mazagão (843/843) 
+Santana (6085/6085) 
+Taxa de utilizacao 83.7945%
+
+-------------------------------------------------
+
+Cobertura possivel 42403 exames
+
+
+
+Cobertura provavel de 41660.381490 exames
+
+Distância da rota realizada pela MMU 1 da sede de MMUs Laranjal do Jari: 27.065800
+Distância da rota realizada pela MMU 1 da sede de MMUs Macapá: 398.636200
+Distância da rota realizada pela MMU 1 da sede de MMUs Oiapoque: 0.000000
+Distância da rota realizada pela MMU 1 da sede de MMUs Porto Grande: 147.759200
+Distância total: 573.461200
+
+
+============================================================
+ROTAS DAS MMUs (exames realizados pela MMU / demanda do municipio)
+============================================================
+A MMU 1 do municipio Laranjal do Jari faz a seguinte rota:
+  Laranjal do Jari (base)
+  Laranjal do Jari (2232/2232)
+  Vitória do Jari (657/657)
+Distância: 27.07 km  |  Utilizacao: 42.81% (capacidade efetiva: 6748.20)
+============================================================
+A MMU 1 do municipio Macapá faz a seguinte rota:
+  Macapá (base)
+  Itaubal (226/226)
+  Cutias (247/247)
+  Tartarugalzinho (737/737)
+  Pracuúba (173/173)
+  Amapá (424/424)
+  Calçoene (470/470)
+Distância: 398.64 km  |  Utilizacao: 33.95% (capacidade efetiva: 6707.42)
+============================================================
+A MMU 1 do municipio Oiapoque faz a seguinte rota:
+  Oiapoque (base)
+  Oiapoque (1095/1095)
+Distância: 0.00 km  |  Utilizacao: 16.21% (capacidade efetiva: 6754.00)
+============================================================
+A MMU 1 do municipio Porto Grande faz a seguinte rota:
+  Porto Grande (base)
+  Porto Grande (1001/1001)
+  Ferreira Gomes (349/349)
+  Pedra Branca do Amapari (529/529)
+  Serra do Navio (286/286)
+Distância: 147.76 km  |  Utilizacao: 32.16% (capacidade efetiva: 6732.15)
+============================================================
+
+SOLUCAO VIAVEL: todas as restricoes foram satisfeitas.
+

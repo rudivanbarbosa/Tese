@@ -1,0 +1,323 @@
+Version identifier: 20.1.0.0 | 2020-11-10 | 9bedb6d68
+CPXPARAM_Threads                                 1
+CPXPARAM_TimeLimit                               3600
+Tried aggregator 3 times.
+MIP Presolve eliminated 175039 rows and 98812 columns.
+MIP Presolve modified 891 coefficients.
+Aggregator did 1500 substitutions.
+Reduced MIP has 11068 rows, 8176 columns, and 41587 nonzeros.
+Reduced MIP has 3362 binaries, 438 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.39 sec. (211.15 ticks)
+Found incumbent of value 258848.000000 after 0.53 sec. (284.73 ticks)
+Probing fixed 49 vars, tightened 116 bounds.
+Probing time = 0.16 sec. (60.97 ticks)
+Tried aggregator 1 time.
+Detecting symmetries...
+MIP Presolve eliminated 166 rows and 125 columns.
+MIP Presolve modified 96 coefficients.
+Reduced MIP has 10902 rows, 8051 columns, and 40980 nonzeros.
+Reduced MIP has 3288 binaries, 437 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.07 sec. (38.97 ticks)
+Probing fixed 0 vars, tightened 2138 bounds.
+Probing time = 0.15 sec. (64.85 ticks)
+Clique table members: 10118.
+MIP emphasis: balance optimality and feasibility.
+MIP search method: dynamic search.
+Parallel mode: none, using 1 thread.
+Root relaxation solution time = 0.41 sec. (274.48 ticks)
+
+        Nodes                                         Cuts/
+   Node  Left     Objective  IInf  Best Integer    Best Bound    ItCnt     Gap
+
+*     0+    0                       258848.0000  1318311.0000           409.30%
+      0     0   391869.0000   139   258848.0000   391869.0000     3503   51.39%
+      0     0   391869.0000    90   258848.0000      Cuts: 87     4912   51.39%
+      0     0   391869.0000   142   258848.0000      Cuts: 72     6758   51.39%
+      0     0   391869.0000    99   258848.0000      Cuts: 19     8296   51.39%
+*     0+    0                       379693.0000   391869.0000             3.21%
+*     0+    0                       382170.0000   391869.0000             2.54%
+*     0+    0                       382425.0000   391869.0000             2.47%
+*     0+    0                       382895.0000   391869.0000             2.34%
+*     0+    0                       383941.0000   391869.0000             2.06%
+*     0+    0                       384109.0000   391869.0000             2.02%
+*     0+    0                       384399.0000   391869.0000             1.94%
+      0     0        cutoff         384399.0000   391869.0000     8296    1.94%
+      0     0   391869.0000   104   384399.0000      Cuts: 61     9735    1.94%
+*     0+    0                       391084.0000   391869.0000             0.20%
+*     0+    0                       391183.0000   391869.0000             0.18%
+      0     0        cutoff         391183.0000   391869.0000     9735    0.18%
+      0     2   391869.0000    68   391183.0000   391869.0000     9735    0.18%
+Elapsed time = 14.76 sec. (8577.95 ticks, tree = 0.01 MB, solutions = 10)
+      4     6   391869.0000   101   391183.0000   391869.0000    11490    0.18%
+      7     9   391869.0000    80   391183.0000   391869.0000    12838    0.18%
+     12    12   391869.0000    79   391183.0000   391869.0000    15324    0.18%
+     15    15   391869.0000    64   391183.0000   391869.0000    17902    0.18%
+     29    27   391869.0000    99   391183.0000   391869.0000    20707    0.18%
+     40    34   391869.0000    61   391183.0000   391869.0000    22547    0.18%
+     48    36   391869.0000    56   391183.0000   391869.0000    26487    0.18%
+     50    38   391869.0000    83   391183.0000   391869.0000    28693    0.18%
+     53    41   391869.0000    70   391183.0000   391869.0000    30413    0.18%
+     74    62   391869.0000    52   391183.0000   391869.0000    37997    0.18%
+Elapsed time = 20.27 sec. (12258.47 ticks, tree = 1.83 MB, solutions = 10)
+     99    87   391869.0000    56   391183.0000   391869.0000    47430    0.18%
+    132   117   391869.0000    36   391183.0000   391869.0000    56532    0.18%
+    166   147   391845.8306    70   391183.0000   391869.0000    64889    0.18%
+    199   174   391869.0000    60   391183.0000   391869.0000    80491    0.18%
+    240   213   391869.0000    15   391183.0000   391869.0000    91190    0.18%
+*   272     0      integral     0   391869.0000   391869.0000    96545    0.00%
+
+Clique cuts applied:  6
+Implied bound cuts applied:  58
+Flow cuts applied:  28
+Mixed integer rounding cuts applied:  36
+Zero-half cuts applied:  3
+Gomory fractional cuts applied:  10
+
+Root node processing (before b&c):
+  Real time             =   14.66 sec. (8534.27 ticks)
+Sequential b&c:
+  Real time             =   13.82 sec. (9107.66 ticks)
+                          ------------
+Total (root+branch&cut) =   28.48 sec. (17641.93 ticks)
+
+Demanda total do estado:  486471
+Demanda atendida = 391869
+Demanda atendida pelos mamografos fixos = 344563
+Demanda atendida pelas MMUs = 47306
+-------------------------------------------------------------
+Abaetetuba tem 2 mamografos alocados e atende as seguintes cidades: 
+Abaetetuba(8597/8597)
+Barcarena(879/6423)
+Igarapé-Miri(2537/3077)
+Ponta de Pedras(1503/1503)
+Taxa de utilizacao: 100%
+Distancia total ate a sede: 135
+Distancia media: 45
+-------------------------------------------------------------
+Ananindeua tem 6 mamografos alocados e atende as seguintes cidades: 
+Ananindeua(39119/39119)
+Barcarena(92/6423)
+Marituba(1337/7221)
+Taxa de utilizacao: 100%
+Distancia total ate a sede: 63
+Distancia media: 32
+-------------------------------------------------------------
+Belém tem 20 mamografos alocados e atende as seguintes cidades: 
+Belém(122167/122167)
+Benevides(3866/3866)
+Marituba(4075/7221)
+Santa Bárbara do Pará(1262/1262)
+Santa Izabel do Pará(3790/4071)
+Taxa de utilizacao: 100%
+Distancia total ate a sede: 156
+Distancia media: 39
+-------------------------------------------------------------
+Bragança tem 2 mamografos alocados e atende as seguintes cidades: 
+Augusto Corrêa(2053/2053)
+Bragança(6697/6697)
+Capanema(3276/4697)
+Tracuateua(1490/1490)
+Taxa de utilizacao: 100%
+Distancia total ate a sede: 90
+Distancia media: 30
+-------------------------------------------------------------
+Breves tem 1 mamografos alocados e atende as seguintes cidades: 
+Bagre(385/1075)
+Breves(4353/4353)
+Portel(2020/2020)
+Taxa de utilizacao: 100%
+Distancia total ate a sede: 23
+Distancia media: 12
+-------------------------------------------------------------
+Castanhal tem 3 mamografos alocados e atende as seguintes cidades: 
+Bujaru(1294/1294)
+Castanhal(12523/12523)
+Igarapé-Açu(2438/2438)
+Inhangapi(667/667)
+Marituba(1809/7221)
+Santa Maria do Pará(511/1637)
+São Francisco do Pará(1032/1032)
+Taxa de utilizacao: 100%
+Distancia total ate a sede: 211
+Distancia media: 35
+-------------------------------------------------------------
+Concórdia do Pará tem 1 mamografos alocados e atende as seguintes cidades: 
+Acará(2331/2527)
+Concórdia do Pará(1442/1442)
+Tomé-Açu(2985/2985)
+Taxa de utilizacao: 100%
+Distancia total ate a sede: 86
+Distancia media: 43
+-------------------------------------------------------------
+Curuçá tem 1 mamografos alocados e atende as seguintes cidades: 
+Colares(709/709)
+Curuçá(2367/2367)
+Marapanim(1582/1746)
+São Caetano de Odivelas(1076/1076)
+São João da Ponta(326/326)
+Terra Alta(698/698)
+Taxa de utilizacao: 100%
+Distancia total ate a sede: 210
+Distancia media: 42
+-------------------------------------------------------------
+Irituia tem 2 mamografos alocados e atende as seguintes cidades: 
+Aurora do Pará(1490/1490)
+Capitão Poço(2908/2908)
+Irituia(1766/1766)
+Mãe do Rio(1752/1752)
+Santa Maria do Pará(1126/1637)
+São Domingos do Capim(1316/1316)
+São Miguel do Guamá(3158/3158)
+Taxa de utilizacao: 100%
+Distancia total ate a sede: 269
+Distancia media: 45
+-------------------------------------------------------------
+Limoeiro do Ajuru tem 1 mamografos alocados e atende as seguintes cidades: 
+Cametá(5588/6275)
+Limoeiro do Ajuru(1170/1170)
+Taxa de utilizacao: 100%
+Distancia total ate a sede: 52
+Distancia media: 52
+-------------------------------------------------------------
+Marabá tem 3 mamografos alocados e atende as seguintes cidades: 
+Itupiranga(2407/2407)
+Marabá(13739/13739)
+São Domingos do Araguaia(1401/1401)
+São João do Araguaia(701/701)
+Taxa de utilizacao: 90%
+Distancia total ate a sede: 149
+Distancia media: 50
+-------------------------------------------------------------
+Muaná tem 1 mamografos alocados e atende as seguintes cidades: 
+Igarapé-Miri(540/3077)
+Moju(3366/3366)
+Muaná(1697/1697)
+São Sebastião da Boa Vista(1155/1155)
+Taxa de utilizacao: 100%
+Distancia total ate a sede: 135
+Distancia media: 45
+-------------------------------------------------------------
+Paragominas tem 1 mamografos alocados e atende as seguintes cidades: 
+Ipixuna do Pará(1371/2317)
+Paragominas(5387/5387)
+Taxa de utilizacao: 100%
+Distancia total ate a sede: 55
+Distancia media: 55
+-------------------------------------------------------------
+Parauapebas tem 2 mamografos alocados e atende as seguintes cidades: 
+Curionópolis(1005/1005)
+Parauapebas(8237/8237)
+Taxa de utilizacao: 68%
+Distancia total ate a sede: 37
+Distancia media: 37
+-------------------------------------------------------------
+Santarém tem 3 mamografos alocados e atende as seguintes cidades: 
+Belterra(1033/1033)
+Mojuí dos Campos(1006/1006)
+Santarém(17682/17682)
+Taxa de utilizacao: 97%
+Distancia total ate a sede: 86
+Distancia media: 43
+-------------------------------------------------------------
+São João de Pirabas tem 1 mamografos alocados e atende as seguintes cidades: 
+Capanema(258/4697)
+Nova Timboteua(1009/1009)
+Primavera(702/702)
+Quatipuru(751/751)
+Salinópolis(2443/2443)
+Santarém Novo(342/342)
+São João de Pirabas(1253/1253)
+Taxa de utilizacao: 100%
+Distancia total ate a sede: 281
+Distancia media: 47
+-------------------------------------------------------------
+Vigia tem 1 mamografos alocados e atende as seguintes cidades: 
+Marapanim(164/1746)
+Santa Izabel do Pará(281/4071)
+Santo Antônio do Tauá(1868/1868)
+Soure(1399/1555)
+Vigia(3046/3046)
+Taxa de utilizacao: 100%
+Distancia total ate a sede: 198
+Distancia media: 50
+
+
+A carreta da cidade Altamira faz a seguinte rota: 
+
+Altamira(2861/6675)
+Senador José Porfírio(527/527)
+Anapu(1103/1103)
+Vitória do Xingu(725/725)
+Gurupá(302/1215)
+Porto de Moz(1240/1240)
+Taxa de utilizacao da MMU: 100%
+Distancia da rota da MMU: 522
+-------------------------------------------
+A carreta da cidade Belém faz a seguinte rota: 
+
+Floresta do Araguaia(772/981)
+Rio Maria(114/1136)
+Bannach(203/203)
+Cumaru do Norte(449/449)
+Redenção(5220/5220)
+Taxa de utilizacao da MMU: 100%
+Distancia da rota da MMU: 372
+-------------------------------------------
+A carreta da cidade Breves faz a seguinte rota: 
+
+Trairão(560/804)
+Aveiro(718/718)
+Placas(1209/1209)
+Uruará(1869/1869)
+Brasil Novo(920/920)
+Medicilândia(1482/1482)
+Taxa de utilizacao da MMU: 100%
+Distancia da rota da MMU: 546
+-------------------------------------------
+A carreta da cidade Itaituba faz a seguinte rota: 
+
+Itaituba(5572/5595)
+Rurópolis(1186/2194)
+Taxa de utilizacao da MMU: 100%
+Distancia da rota da MMU: 150
+-------------------------------------------
+A carreta da cidade Paragominas faz a seguinte rota: 
+
+Dom Eliseu(1769/2950)
+Abel Figueiredo(212/425)
+Palestina do Pará(217/441)
+Brejo Grande do Araguaia(43/421)
+Piçarra(708/708)
+Sapucaia(33/326)
+Canaã dos Carajás(150/1500)
+Água Azul do Norte(1143/1143)
+Pau D'Arco(34/331)
+Conceição do Araguaia(2449/3173)
+Taxa de utilizacao da MMU: 100%
+Distancia da rota da MMU: 1111
+-------------------------------------------
+A carreta da cidade Parauapebas faz a seguinte rota: 
+
+Óbidos(293/2679)
+Juruti(2063/2063)
+Oriximiná(3526/3526)
+Curuá(601/601)
+Alenquer(275/2749)
+Taxa de utilizacao da MMU: 100%
+Distancia da rota da MMU: 265
+-------------------------------------------
+A carreta da cidade Santarém faz a seguinte rota: 
+
+Barcarena(3909/6423)
+Bonito(735/735)
+Maracanã(864/1683)
+Peixe-Boi(51/510)
+Magalhães Barata(479/479)
+Soure(156/1555)
+Santa Cruz do Arari(564/564)
+Taxa de utilizacao da MMU: 100%
+Distancia da rota da MMU: 672
+-------------------------------------------
+
+
+Distancia total das rotas: 3639

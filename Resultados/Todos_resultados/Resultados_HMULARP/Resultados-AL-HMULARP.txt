@@ -1,0 +1,249 @@
+Arapiraca tem 3 mamografos fixos e atende os municipios:
+
+Arapiraca (16490/16490) 
+Feira Grande (1371/1371) 
+Lagoa da Canoa (1269/1269) 
+Limoeiro de Anadia (1144/1849) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Atalaia tem 1 mamografos fixos e atende os municipios:
+
+Atalaia (2707/2707) 
+Cajueiro (815/1198) 
+Capela (985/985) 
+Pilar (2251/2251) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Cacimbinhas tem 1 mamografos fixos e atende os municipios:
+
+Cacimbinhas (731/731) 
+Craíbas (1344/1596) 
+Estrela de Alagoas (1289/1289) 
+Igaci (576/1785) 
+Jaramataia (259/339) 
+Major Isidoro (1292/1292) 
+Maravilha (319/593) 
+Minador do Negrão (391/391) 
+Taxa de utilizacao 91.7579%
+
+-------------------------------------------------
+Campo Alegre tem 1 mamografos fixos e atende os municipios:
+
+Anadia (1202/1202) 
+Campo Alegre (3023/3023) 
+Limoeiro de Anadia (705/1849) 
+Teotônio Vilela (1828/2621) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Coruripe tem 1 mamografos fixos e atende os municipios:
+
+Coruripe (3484/3484) 
+Feliz Deserto (302/302) 
+Taxa de utilizacao 56.0225%
+
+-------------------------------------------------
+Delmiro Gouveia tem 1 mamografos fixos e atende os municipios:
+
+Água Branca (1173/1173) 
+Delmiro Gouveia (3546/3546) 
+Olho d'Água do Casado (522/522) 
+Pariconha (615/615) 
+Piranhas (902/1455) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Girau do Ponciano tem 1 mamografos fixos e atende os municipios:
+
+Campo Grande (600/600) 
+Craíbas (48/1596) 
+Girau do Ponciano (2488/2488) 
+Olho d'Água Grande (281/281) 
+Porto Real do Colégio (1253/1253) 
+São Brás (494/494) 
+Traipu (1594/1594) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Maceió tem 14 mamografos fixos e atende os municipios:
+
+Barra de São Miguel (491/491) 
+Coqueiro Seco (387/387) 
+Maceió (81995/81995) 
+Marechal Deodoro (3525/3525) 
+Messias (1023/1023) 
+Murici (532/1598) 
+Rio Largo (5152/5152) 
+Santa Luzia do Norte (503/503) 
+Satuba (916/916) 
+Taxa de utilizacao 99.907%
+
+-------------------------------------------------
+Mata Grande tem 1 mamografos fixos e atende os municipios:
+
+Canapi (987/987) 
+Inhapi (1031/1031) 
+Mata Grande (1429/1429) 
+Ouro Branco (746/746) 
+Taxa de utilizacao 62.045%
+
+-------------------------------------------------
+Palmeira dos Índios tem 1 mamografos fixos e atende os municipios:
+
+Igaci (1209/1785) 
+Palmeira dos Índios (5549/5549) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Penedo tem 1 mamografos fixos e atende os municipios:
+
+Igreja Nova (1316/1477) 
+Penedo (4354/4354) 
+Piaçabuçu (1088/1088) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Porto Calvo tem 1 mamografos fixos e atende os municipios:
+
+Campestre (386/386) 
+Colônia Leopoldina (220/1144) 
+Jacuípe (364/364) 
+Japaratinga (490/490) 
+Jundiá (263/263) 
+Maragogi (1774/1774) 
+Novo Lino (721/721) 
+Porto Calvo (1605/1605) 
+Porto de Pedras (463/463) 
+São Miguel dos Milagres (472/504) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Santana do Ipanema tem 1 mamografos fixos e atende os municipios:
+
+Dois Riachos (673/673) 
+Maravilha (274/593) 
+Olho d'Água das Flores (1420/1420) 
+Olivença (703/703) 
+Poço das Trincheiras (763/763) 
+Santana do Ipanema (2925/2925) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+São José da Tapera tem 1 mamografos fixos e atende os municipios:
+
+Batalha (1170/1170) 
+Carneiros (491/491) 
+Jacaré dos Homens (339/339) 
+Jaramataia (80/339) 
+Monteirópolis (407/407) 
+Palestina (318/318) 
+Pão de Açúcar (1507/1507) 
+São José da Tapera (1703/1703) 
+Senador Rui Palmeira (743/743) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+São Luís do Quitunde tem 2 mamografos fixos e atende os municipios:
+
+Barra de Santo Antônio (972/972) 
+Flexeiras (774/774) 
+Joaquim Gomes (1276/1276) 
+Matriz de Camaragibe (1600/1600) 
+Paripueira (809/809) 
+Passo de Camaragibe (812/812) 
+São Luís do Quitunde (1759/1759) 
+São Miguel dos Milagres (32/504) 
+Taxa de utilizacao 59.4407%
+
+-------------------------------------------------
+São Miguel dos Campos tem 1 mamografos fixos e atende os municipios:
+
+Boca da Mata (1826/1826) 
+Jequiá da Praia (625/625) 
+Roteiro (293/293) 
+São Miguel dos Campos (3771/3771) 
+Teotônio Vilela (243/2621) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+São Sebastião tem 1 mamografos fixos e atende os municipios:
+
+Coité do Nóia (782/782) 
+Craíbas (204/1596) 
+Igreja Nova (161/1477) 
+Junqueiro (1589/1589) 
+São Sebastião (2045/2045) 
+Taquarana (1427/1427) 
+Teotônio Vilela (550/2621) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+União dos Palmares tem 1 mamografos fixos e atende os municipios:
+
+Branquinha (575/575) 
+Murici (620/1598) 
+São José da Laje (1445/1445) 
+União dos Palmares (4118/4118) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Viçosa tem 1 mamografos fixos e atende os municipios:
+
+Cajueiro (383/1198) 
+Chã Preta (442/442) 
+Maribondo (931/931) 
+Mar Vermelho (274/274) 
+Murici (446/1598) 
+Paulo Jacinto (520/520) 
+Pindoba (200/200) 
+Quebrangulo (760/760) 
+Santana do Mundaú (639/639) 
+Tanque d'Arca (424/424) 
+Viçosa (1739/1739) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+
+Cobertura possivel 228011 exames
+
+
+
+Cobertura provavel de 217813.357152 exames
+
+Distância da rota realizada pela MMU 1 da sede de MMUs Arapiraca: 767.295300
+Distância da rota realizada pela MMU 1 da sede de MMUs Delmiro Gouveia: 0.000000
+Distância da rota realizada pela MMU 1 da sede de MMUs Maceió: 0.000000
+Distância da rota realizada pela MMU 1 da sede de MMUs Penedo: 0.000000
+Distância da rota realizada pela MMU 1 da sede de MMUs São Miguel dos Campos: 0.000000
+Distância da rota realizada pela MMU 1 da sede de MMUs União dos Palmares: 0.000000
+Distância total: 767.295300
+
+
+============================================================
+ROTAS DAS MMUs (exames realizados pela MMU / demanda do municipio)
+============================================================
+A MMU 1 do municipio Arapiraca faz a seguinte rota:
+  Arapiraca (base)
+  Piranhas (553/1455)
+  Belo Monte (417/417)
+  Belém (317/317)
+  Ibateguara (934/934)
+  Colônia Leopoldina (924/1144)
+  Arapiraca (base)
+Distância: 767.30 km  |  Utilizacao: 47.03% (capacidade efetiva: 6686.85)
+============================================================
+A MMU 1 do municipio Delmiro Gouveia: rota vazia
+============================================================
+A MMU 1 do municipio Maceió: rota vazia
+============================================================
+A MMU 1 do municipio Penedo: rota vazia
+============================================================
+A MMU 1 do municipio São Miguel dos Campos: rota vazia
+============================================================
+A MMU 1 do municipio União dos Palmares: rota vazia
+============================================================
+
+SOLUCAO VIAVEL: todas as restricoes foram satisfeitas.
+

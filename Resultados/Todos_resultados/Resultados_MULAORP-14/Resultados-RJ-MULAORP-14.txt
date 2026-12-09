@@ -1,0 +1,237 @@
+Version identifier: 20.1.0.0 | 2020-11-10 | 9bedb6d68
+CPXPARAM_Threads                                 1
+CPXPARAM_TimeLimit                               3600
+Tried aggregator 2 times.
+MIP Presolve eliminated 2017104 rows and 1820885 columns.
+MIP Presolve modified 59616 coefficients.
+Aggregator did 2961 substitutions.
+Reduced MIP has 203959 rows, 135778 columns, and 764419 nonzeros.
+Reduced MIP has 46115 binaries, 1823 generals, 0 SOSs, and 0 indicators.
+Presolve time = 3.85 sec. (1974.88 ticks)
+Found incumbent of value 600897.000000 after 4.50 sec. (2305.78 ticks)
+Probing fixed 27 vars, tightened 4183 bounds.
+Probing time = 8.33 sec. (4225.15 ticks)
+Tried aggregator 1 time.
+Detecting symmetries...
+MIP Presolve eliminated 135 rows and 81 columns.
+MIP Presolve modified 4202 coefficients.
+Reduced MIP has 203824 rows, 135697 columns, and 763933 nonzeros.
+Reduced MIP has 46088 binaries, 1823 generals, 0 SOSs, and 0 indicators.
+Presolve time = 1.46 sec. (508.31 ticks)
+Probing time = 0.12 sec. (46.66 ticks)
+Clique table members: 223578.
+MIP emphasis: balance optimality and feasibility.
+MIP search method: dynamic search.
+Parallel mode: none, using 1 thread.
+Root relaxation solution time = 0.89 sec. (710.42 ticks)
+
+        Nodes                                         Cuts/
+   Node  Left     Objective  IInf  Best Integer    Best Bound    ItCnt     Gap
+
+*     0+    0                       600897.0000   1.47766e+07              --- 
+      0     0  1142054.0284    63   600897.0000  1142054.0284     4590   90.06%
+      0     0  1142054.0284    52   600897.0000     Cuts: 133     4618   90.06%
+      0     0  1142054.0284    47   600897.0000      Cuts: 53     4624   90.06%
+      0     0  1142054.0284    49   600897.0000       Cuts: 5     4639   90.06%
+*     0+    0                      1136315.0000  1142054.0284             0.51%
+*     0+    0                      1141999.0000  1142054.0284             0.00%
+      0     0        cutoff        1141999.0000  1142054.0284     4639    0.00%
+
+Implied bound cuts applied:  1
+Flow cuts applied:  1
+Mixed integer rounding cuts applied:  21
+Zero-half cuts applied:  1
+Lift and project cuts applied:  2
+Gomory fractional cuts applied:  10
+
+Root node processing (before b&c):
+  Real time             =   22.87 sec. (12049.26 ticks)
+Sequential b&c:
+  Real time             =    0.00 sec. (0.00 ticks)
+                          ------------
+Total (root+branch&cut) =   22.87 sec. (12049.26 ticks)
+Demanda total do estado:  1502052
+Demanda atendida = 1141999.000000
+
+-------------------------------------------------------------
+Bom Jesus do Itabapoana tem 1.000000 mamografos alocados e atende as seguintes cidades: 
+Bom Jesus do Itabapoana(3441.000000/3441.000000)
+Itaperuna(3317.000000/9526.000000)
+Taxa de utilizacao: 100.000000%
+Distancia total ate a sede: 36.335098
+Distancia media: 36.335098
+-------------------------------------------------------------
+Cambuci tem 1.000000 mamografos alocados e atende as seguintes cidades: 
+Cambuci(1429.000000/1429.000000)
+Cardoso Moreira(1081.000000/1081.000000)
+Santo Antônio de Pádua(212.000000/3836.000000)
+São Fidélis(3428.000000/3428.000000)
+São José de Ubá(608.000000/608.000000)
+Taxa de utilizacao: 100.000000%
+Distancia total ate a sede: 153.806503
+Distancia media: 38.451626
+-------------------------------------------------------------
+Carapebus tem 1.000000 mamografos alocados e atende as seguintes cidades: 
+Carapebus(1292.000000/1292.000000)
+Macaé(5466.000000/16894.000000)
+Taxa de utilizacao: 100.000000%
+Distancia total ate a sede: 28.508301
+Distancia media: 28.508301
+-------------------------------------------------------------
+Guapimirim tem 29.000000 mamografos alocados e atende as seguintes cidades: 
+Duque de Caxias(73095.000000/74223.000000)
+Guapimirim(4658.000000/4658.000000)
+Petrópolis(21410.000000/28164.000000)
+São Gonçalo(96819.000000/96819.000000)
+Taxa de utilizacao: 100.000000%
+Distancia total ate a sede: 162.839996
+Distancia media: 54.279999
+-------------------------------------------------------------
+Nilópolis tem 9.000000 mamografos alocados e atende as seguintes cidades: 
+Belford Roxo(39118.000000/40286.000000)
+Nilópolis(15121.000000/15121.000000)
+Seropédica(6583.000000/6583.000000)
+Taxa de utilizacao: 100.000000%
+Distancia total ate a sede: 52.532200
+Distancia media: 26.266100
+-------------------------------------------------------------
+Paraíba do Sul tem 2.000000 mamografos alocados e atende as seguintes cidades: 
+Comendador Levy Gasparian(760.000000/760.000000)
+Paraíba do Sul(3900.000000/3900.000000)
+Paty do Alferes(2407.000000/2407.000000)
+Três Rios(6449.000000/7224.000000)
+Taxa de utilizacao: 100.000000%
+Distancia total ate a sede: 85.071304
+Distancia media: 28.357101
+-------------------------------------------------------------
+Porciúncula tem 1.000000 mamografos alocados e atende as seguintes cidades: 
+Itaperuna(5203.000000/9526.000000)
+Porciúncula(1555.000000/1555.000000)
+Taxa de utilizacao: 100.000000%
+Distancia total ate a sede: 43.948700
+Distancia media: 43.948700
+-------------------------------------------------------------
+Rio de Janeiro tem 99.000000 mamografos alocados e atende as seguintes cidades: 
+Belford Roxo(13.000000/40286.000000)
+Duque de Caxias(13.000000/74223.000000)
+Itaboraí(13.000000/20431.000000)
+Mesquita(13.000000/15509.000000)
+Niterói(13.000000/50728.000000)
+Nova Iguaçu(67999.000000/67999.000000)
+Queimados(13.000000/11655.000000)
+Rio de Janeiro(600897.000000/600897.000000)
+São João de Meriti(13.000000/40725.000000)
+Taxa de utilizacao: 99.991779%
+Distancia total ate a sede: 268.047607
+Distancia media: 33.505951
+-------------------------------------------------------------
+São Francisco de Itabapoana tem 5.000000 mamografos alocados e atende as seguintes cidades: 
+Campos dos Goytacazes(30392.000000/41406.000000)
+São Francisco de Itabapoana(3398.000000/3398.000000)
+Taxa de utilizacao: 100.000000%
+Distancia total ate a sede: 50.667500
+Distancia media: 50.667500
+-------------------------------------------------------------
+Silva Jardim tem 3.000000 mamografos alocados e atende as seguintes cidades: 
+Rio Bonito(4962.000000/4962.000000)
+São Pedro da Aldeia(8861.000000/8861.000000)
+Saquarema(4788.000000/7976.000000)
+Silva Jardim(1663.000000/1663.000000)
+Taxa de utilizacao: 100.000000%
+Distancia total ate a sede: 145.906891
+Distancia media: 48.635632
+-------------------------------------------------------------
+Tanguá tem 2.000000 mamografos alocados e atende as seguintes cidades: 
+Maricá(10843.000000/15000.000000)
+Tanguá(2673.000000/2673.000000)
+Taxa de utilizacao: 100.000000%
+Distancia total ate a sede: 30.293400
+Distancia media: 30.293400
+-------------------------------------------------------------
+Trajano de Moraes tem 1.000000 mamografos alocados e atende as seguintes cidades: 
+Cantagalo(1444.000000/1716.000000)
+Conceição de Macabu(1941.000000/1941.000000)
+Cordeiro(2017.000000/2017.000000)
+Macuco(455.000000/455.000000)
+Trajano de Moraes(901.000000/901.000000)
+Taxa de utilizacao: 100.000000%
+Distancia total ate a sede: 172.958908
+Distancia media: 43.239727
+
+
+
+Distancia da rota realizada pela MMU do deposito Angra dos Reis: 0.000000
+Distancia da rota realizada pela MMU do deposito Cabo Frio: 0.000000
+Distancia da rota realizada pela MMU do deposito Campos dos Goytacazes: 0.000000
+Distancia da rota realizada pela MMU do deposito Itaguaí: 0.000000
+Distancia da rota realizada pela MMU do deposito Macaé: 0.000000
+Distancia da rota realizada pela MMU do deposito Niterói: 0.000000
+Distancia da rota realizada pela MMU do deposito Nova Friburgo: 0.000000
+Distancia da rota realizada pela MMU do deposito Petrópolis: 0.000000
+Distancia da rota realizada pela MMU do deposito Queimados: 0.000000
+Distancia da rota realizada pela MMU do deposito Resende: 0.000000
+Distancia da rota realizada pela MMU do deposito Teresópolis: 0.000000
+Distancia da rota realizada pela MMU do deposito Volta Redonda: 0.000000
+Distancia total: 0.000000
+
+
+A carreta da cidade Angra dos Reis faz a seguinte rota: 
+
+Angra dos Reis(6754.000000/14823.000000)
+taxa de utilizacao da MMU: 99.940811%
+-------------------------------------------
+A carreta da cidade Cabo Frio faz a seguinte rota: 
+
+Cabo Frio(6754.000000/20088.000000)
+taxa de utilizacao da MMU: 99.940811%
+-------------------------------------------
+A carreta da cidade Campos dos Goytacazes faz a seguinte rota: 
+
+Campos dos Goytacazes(6754.000000/41406.000000)
+taxa de utilizacao da MMU: 99.940811%
+-------------------------------------------
+A carreta da cidade Itaguaí faz a seguinte rota: 
+
+Itaguaí(6754.000000/9862.000000)
+taxa de utilizacao da MMU: 99.940811%
+-------------------------------------------
+A carreta da cidade Macaé faz a seguinte rota: 
+
+Macaé(6754.000000/16894.000000)
+taxa de utilizacao da MMU: 99.940811%
+-------------------------------------------
+A carreta da cidade Niterói faz a seguinte rota: 
+
+Niterói(6754.000000/50728.000000)
+taxa de utilizacao da MMU: 99.940811%
+-------------------------------------------
+A carreta da cidade Nova Friburgo faz a seguinte rota: 
+
+Nova Friburgo(6754.000000/18366.000000)
+taxa de utilizacao da MMU: 99.940811%
+-------------------------------------------
+A carreta da cidade Petrópolis faz a seguinte rota: 
+
+Petrópolis(6754.000000/28164.000000)
+taxa de utilizacao da MMU: 99.940811%
+-------------------------------------------
+A carreta da cidade Queimados faz a seguinte rota: 
+
+Queimados(6754.000000/11655.000000)
+taxa de utilizacao da MMU: 99.940811%
+-------------------------------------------
+A carreta da cidade Resende faz a seguinte rota: 
+
+Resende(6754.000000/11077.000000)
+taxa de utilizacao da MMU: 99.940811%
+-------------------------------------------
+A carreta da cidade Teresópolis faz a seguinte rota: 
+
+Teresópolis(6754.000000/16438.000000)
+taxa de utilizacao da MMU: 99.940811%
+-------------------------------------------
+A carreta da cidade Volta Redonda faz a seguinte rota: 
+
+Volta Redonda(6754.000000/26401.000000)
+taxa de utilizacao da MMU: 99.940811%
+-------------------------------------------

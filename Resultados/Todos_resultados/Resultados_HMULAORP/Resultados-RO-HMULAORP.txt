@@ -1,0 +1,132 @@
+Ariquemes tem 2 mamografos fixos e atende os municipios:
+
+Ariquemes (6973/6973) 
+Rio Crespo (253/253) 
+Alto Paraíso (1331/1331) 
+Monte Negro (1010/1010) 
+Taxa de utilizacao 70.7828%
+
+-------------------------------------------------
+Cacoal tem 1 mamografos fixos e atende os municipios:
+
+Cacoal (6346/6346) 
+Pimenta Bueno (412/2537) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Guajará-Mirim tem 1 mamografos fixos e atende os municipios:
+
+Guajará-Mirim (2674/2674) 
+Nova Mamoré (1686/1686) 
+Taxa de utilizacao 64.5161%
+
+-------------------------------------------------
+Ji-Paraná tem 2 mamografos fixos e atende os municipios:
+
+Ji-Paraná (9434/9434) 
+Ouro Preto do Oeste (2274/2736) 
+Presidente Médici (1496/1496) 
+Teixeirópolis (312/312) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Porto Velho tem 5 mamografos fixos e atende os municipios:
+
+Porto Velho (32431/32431) 
+Candeias do Jamari (1359/1490) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Rolim de Moura tem 1 mamografos fixos e atende os municipios:
+
+Alta Floresta d`Oeste (1626/1626) 
+Rolim de Moura (3918/3918) 
+Santa Luzia d`Oeste (500/500) 
+Novo Horizonte do Oeste (620/620) 
+São Felipe d`Oeste (94/373) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Vilhena tem 2 mamografos fixos e atende os municipios:
+
+Vilhena (6773/6773) 
+Taxa de utilizacao 50.111%
+
+-------------------------------------------------
+Theobroma tem 1 mamografos fixos e atende os municipios:
+
+Jaru (3505/3505) 
+Governador Jorge Teixeira (509/509) 
+Theobroma (678/678) 
+Vale do Anari (750/750) 
+Vale do Paraíso (493/493) 
+Taxa de utilizacao 87.8218%
+
+-------------------------------------------------
+
+Cobertura possivel 111204 exames
+
+
+
+Cobertura provavel de 107618.661200 exames
+
+Distância da rota realizada pela MMU 1 da sede de MMUs Ariquemes: 638.311200
+Distância da rota realizada pela MMU 1 da sede de MMUs Cacoal: 539.790900
+Distância da rota realizada pela MMU 1 da sede de MMUs Guajará-Mirim: 289.114400
+Distância da rota realizada pela MMU 1 da sede de MMUs Porto Velho: 309.058100
+Distância da rota realizada pela MMU 1 da sede de MMUs Vilhena: 227.071300
+Distância total: 2003.345900
+
+
+============================================================
+ROTAS DAS MMUs (exames realizados pela MMU / demanda do municipio)
+============================================================
+A MMU 1 do municipio Ariquemes faz a seguinte rota:
+  Ariquemes (base)
+  Cacaulândia (403/403)
+  Ouro Preto do Oeste (462/2736)
+  Nova União (471/471)
+  Mirante da Serra (753/753)
+  Urupá (822/822)
+  Alvorada d`Oeste (1017/1017)
+  Nova Brasilândia d`Oeste (1452/1452)
+  Castanheiras (233/233)
+  Ministro Andreazza (611/611)
+  Primavera de Rondônia (206/206)
+Distância: 638.31 km  |  Utilizacao: 96.32% (capacidade efetiva: 6675.45)
+============================================================
+A MMU 1 do municipio Cacoal faz a seguinte rota:
+  Cacoal (base)
+  Pimenta Bueno (2125/2537)
+  Espigão d`Oeste (2179/2179)
+  São Felipe d`Oeste (279/373)
+  Parecis (351/351)
+  Alto Alegre dos Parecis (837/837)
+  Chupinguaia (605/605)
+  Pimenteiras do Oeste (136/136)
+Distância: 539.79 km  |  Utilizacao: 97.28% (capacidade efetiva: 6694.01)
+============================================================
+A MMU 1 do municipio Guajará-Mirim faz a seguinte rota:
+  Guajará-Mirim (base)
+  Buritis (2529/2529)
+  Campo Novo de Rondônia (796/796)
+Distância: 289.11 km  |  Utilizacao: 49.40% (capacidade efetiva: 6730.73)
+============================================================
+A MMU 1 do municipio Porto Velho faz a seguinte rota:
+  Porto Velho (base)
+  Itapuã do Oeste (623/623)
+  Cujubim (1213/1213)
+  Machadinho d`Oeste (2348/2348)
+Distância: 309.06 km  |  Utilizacao: 62.21% (capacidade efetiva: 6725.40)
+============================================================
+A MMU 1 do municipio Vilhena faz a seguinte rota:
+  Vilhena (base)
+  Colorado do Oeste (1208/1208)
+  Cerejeiras (1249/1249)
+  Corumbiara (448/448)
+  Cabixi (391/391)
+Distância: 227.07 km  |  Utilizacao: 49.00% (capacidade efetiva: 6726.86)
+============================================================
+
+SOLUCAO VIAVEL: todas as restricoes foram satisfeitas.
+
