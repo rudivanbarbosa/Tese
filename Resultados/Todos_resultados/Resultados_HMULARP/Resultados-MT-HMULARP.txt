@@ -1,0 +1,266 @@
+Alta Floresta tem 1 mamografos fixos e atende os municipios:
+
+Alta Floresta (3858/3858) 
+Carlinda (783/783) 
+Taxa de utilizacao 68.6742%
+
+-------------------------------------------------
+Arenápolis tem 1 mamografos fixos e atende os municipios:
+
+Alto Paraguai (739/739) 
+Arenápolis (729/729) 
+Diamantino (1447/1447) 
+Nortelândia (463/463) 
+Santo Afonso (225/225) 
+Nova Marilândia (169/169) 
+Taxa de utilizacao 55.8153%
+
+-------------------------------------------------
+Barra do Garças tem 1 mamografos fixos e atende os municipios:
+
+Araguaiana (245/245) 
+Barra do Garças (4841/4841) 
+Pontal do Araguaia (510/510) 
+Torixoréu (347/347) 
+Taxa de utilizacao 87.9402%
+
+-------------------------------------------------
+Cáceres tem 2 mamografos fixos e atende os municipios:
+
+Cáceres (6769/6769) 
+Curvelândia (379/379) 
+Taxa de utilizacao 52.8855%
+
+-------------------------------------------------
+Colíder tem 1 mamografos fixos e atende os municipios:
+
+Colíder (2515/2515) 
+Nova Canaã do Norte (913/913) 
+Nova Guarita (360/360) 
+Taxa de utilizacao 56.0521%
+
+-------------------------------------------------
+Cuiabá tem 8 mamografos fixos e atende os municipios:
+
+Cuiabá (47805/47805) 
+Nossa Senhora do Livramento (944/944) 
+Santo Antônio do Leverger (1231/1231) 
+Taxa de utilizacao 92.446%
+
+-------------------------------------------------
+Dom Aquino tem 1 mamografos fixos e atende os municipios:
+
+Campo Verde (2784/2784) 
+Dom Aquino (624/624) 
+Jaciara (2077/2077) 
+São Pedro da Cipa (336/336) 
+Taxa de utilizacao 86.135%
+
+-------------------------------------------------
+Juína tem 1 mamografos fixos e atende os municipios:
+
+Castanheira (600/600) 
+Juína (2970/2970) 
+Taxa de utilizacao 52.8263%
+
+-------------------------------------------------
+Matupá tem 2 mamografos fixos e atende os municipios:
+
+Guarantã do Norte (2617/2617) 
+Matupá (1154/1154) 
+Novo Mundo (634/634) 
+Peixoto de Azevedo (2366/2366) 
+Terra Nova do Norte (765/765) 
+Taxa de utilizacao 55.7561%
+
+-------------------------------------------------
+Primavera do Leste tem 1 mamografos fixos e atende os municipios:
+
+Poxoréu (1308/1308) 
+Primavera do Leste (4369/4369) 
+Taxa de utilizacao 84.0041%
+
+-------------------------------------------------
+São José dos Quatro Marcos tem 1 mamografos fixos e atende os municipios:
+
+Araputanga (1253/1253) 
+Glória D'Oeste (253/253) 
+Lambari D'Oeste (357/357) 
+Mirassol d'Oeste (2035/2035) 
+Porto Esperidião (821/821) 
+São José dos Quatro Marcos (1572/1572) 
+Rio Branco (424/424) 
+Taxa de utilizacao 99.3637%
+
+-------------------------------------------------
+Rondonópolis tem 3 mamografos fixos e atende os municipios:
+
+Juscimeira (875/875) 
+Pedra Preta (1368/1368) 
+São José do Povo (353/353) 
+Rondonópolis (16382/16382) 
+Taxa de utilizacao 93.6076%
+
+-------------------------------------------------
+Sinop tem 2 mamografos fixos e atende os municipios:
+
+Santa Carmem (259/259) 
+Sinop (9410/9410) 
+Taxa de utilizacao 71.5374%
+
+-------------------------------------------------
+Sorriso tem 1 mamografos fixos e atende os municipios:
+
+Sorriso (5504/5504) 
+Taxa de utilizacao 81.4442%
+
+-------------------------------------------------
+Tangará da Serra tem 2 mamografos fixos e atende os municipios:
+
+Denise (571/571) 
+Nova Olímpia (1286/1286) 
+Tangará da Serra (7112/7112) 
+Taxa de utilizacao 66.3584%
+
+-------------------------------------------------
+Várzea Grande tem 3 mamografos fixos e atende os municipios:
+
+Várzea Grande (19804/19804) 
+Taxa de utilizacao 97.6818%
+
+-------------------------------------------------
+
+Cobertura possivel 216527 exames
+
+
+
+Cobertura provavel de 211115.344214 exames
+
+Distância da rota realizada pela MMU 1 da sede de MMUs Alta Floresta: 805.786200
+Distância da rota realizada pela MMU 1 da sede de MMUs Barra do Garças: 1833.347700
+Distância da rota realizada pela MMU 1 da sede de MMUs Cáceres: 1175.903600
+Distância da rota realizada pela MMU 1 da sede de MMUs Cuiabá: 950.539000
+Distância da rota realizada pela MMU 1 da sede de MMUs Lucas do Rio Verde: 963.220200
+Distância da rota realizada pela MMU 1 da sede de MMUs Nova Mutum: 0.000000
+Distância da rota realizada pela MMU 1 da sede de MMUs Pontes e Lacerda: 561.554200
+Distância da rota realizada pela MMU 1 da sede de MMUs Rondonópolis: 449.488000
+Distância da rota realizada pela MMU 1 da sede de MMUs Sinop: 652.194800
+Distância da rota realizada pela MMU 1 da sede de MMUs Tangará da Serra: 1170.906000
+Distância total: 8562.939700
+
+
+============================================================
+ROTAS DAS MMUs (exames realizados pela MMU / demanda do municipio)
+============================================================
+A MMU 1 do municipio Alta Floresta faz a seguinte rota:
+  Alta Floresta (base)
+  Nova Monte Verde (542/542)
+  Cotriguaçu (955/955)
+  Juruena (827/827)
+  Nova Bandeirantes (945/945)
+  Apiacás (600/600)
+  Paranaíta (864/864)
+  Alta Floresta (base)
+Distância: 805.79 km  |  Utilizacao: 70.85% (capacidade efetiva: 6680.28)
+============================================================
+A MMU 1 do municipio Barra do Garças faz a seguinte rota:
+  Barra do Garças (base)
+  Ponte Branca (143/143)
+  Alto Taquari (567/567)
+  Alto Araguaia (1321/1321)
+  Itiquira (828/828)
+  Guiratinga (1236/1236)
+  Tesouro (251/251)
+  Alto Garças (815/815)
+  Araguainha (80/80)
+  Ribeirãozinho (176/176)
+  General Carneiro (346/346)
+  Novo São Joaquim (403/403)
+  Santo Antônio do Leste (274/274)
+  Barra do Garças (base)
+Distância: 1833.35 km  |  Utilizacao: 97.76% (capacidade efetiva: 6587.78)
+============================================================
+A MMU 1 do municipio Cáceres faz a seguinte rota:
+  Cáceres (base)
+  Salto do Céu (239/239)
+  Jauru (631/631)
+  Conquista D'Oeste (221/221)
+  Vale de São Domingos (215/215)
+  Figueirópolis D'Oeste (266/266)
+  Indiavaí (216/216)
+  Reserva do Cabaçal (176/176)
+  Barra do Bugres (2029/2029)
+  Jangada (599/599)
+  Rosário Oeste (1275/1275)
+  Acorizal (428/428)
+  Porto Estrela (206/206)
+  Cáceres (base)
+Distância: 1175.90 km  |  Utilizacao: 98.03% (capacidade efetiva: 6631.61)
+============================================================
+A MMU 1 do municipio Cuiabá faz a seguinte rota:
+  Cuiabá (base)
+  Poconé (2257/2257)
+  Chapada dos Guimarães (1736/1736)
+  Nobres (1053/1053)
+  São José do Rio Claro (1271/1271)
+  Cuiabá (base)
+Distância: 950.54 km  |  Utilizacao: 94.59% (capacidade efetiva: 6678.63)
+============================================================
+A MMU 1 do municipio Lucas do Rio Verde faz a seguinte rota:
+  Lucas do Rio Verde (base)
+  Santa Rita do Trivelato (193/193)
+  Nova Ubiratã (640/640)
+  Vera (745/745)
+  Ipiranga do Norte (331/331)
+  Itanhangá (473/473)
+  Nova Maringá (459/459)
+  Tapurah (616/616)
+  Lucas do Rio Verde (2970/2970)
+  Lucas do Rio Verde (base)
+Distância: 963.22 km  |  Utilizacao: 96.48% (capacidade efetiva: 6661.79)
+============================================================
+A MMU 1 do municipio Nova Mutum faz a seguinte rota:
+  Nova Mutum (base)
+  Nova Mutum (2017/2017)
+  Nova Mutum (base)
+Distância: 0.00 km  |  Utilizacao: 29.86% (capacidade efetiva: 6754.00)
+============================================================
+A MMU 1 do municipio Pontes e Lacerda faz a seguinte rota:
+  Pontes e Lacerda (base)
+  Campos de Júlio (367/367)
+  Comodoro (1309/1309)
+  Nova Lacerda (393/393)
+  Vila Bela da Santíssima Trindade (914/914)
+  Pontes e Lacerda (3109/3109)
+  Pontes e Lacerda (base)
+Distância: 561.55 km  |  Utilizacao: 90.92% (capacidade efetiva: 6700.56)
+============================================================
+A MMU 1 do municipio Rondonópolis faz a seguinte rota:
+  Rondonópolis (base)
+  Barão de Melgaço (582/582)
+  Rondonópolis (base)
+Distância: 449.49 km  |  Utilizacao: 8.66% (capacidade efetiva: 6724.03)
+============================================================
+A MMU 1 do municipio Sinop faz a seguinte rota:
+  Sinop (base)
+  Itaúba (287/287)
+  Nova Santa Helena (298/298)
+  Marcelândia (738/738)
+  União do Sul (227/227)
+  Cláudia (846/846)
+  Feliz Natal (900/900)
+  Sinop (base)
+Distância: 652.19 km  |  Utilizacao: 49.26% (capacidade efetiva: 6690.52)
+============================================================
+A MMU 1 do municipio Tangará da Serra faz a seguinte rota:
+  Tangará da Serra (base)
+  Juara (2298/2298)
+  Brasnorte (994/994)
+  Sapezal (1280/1280)
+  Campo Novo do Parecis (2035/2035)
+  Tangará da Serra (base)
+Distância: 1170.91 km  |  Utilizacao: 99.15% (capacidade efetiva: 6663.94)
+============================================================
+
+SOLUCAO VIAVEL: todas as restricoes foram satisfeitas.
+

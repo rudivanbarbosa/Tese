@@ -1,0 +1,373 @@
+Version identifier: 20.1.0.0 | 2020-11-10 | 9bedb6d68
+CPXPARAM_Threads                                 1
+CPXPARAM_TimeLimit                               3600
+Tried aggregator 2 times.
+MIP Presolve eliminated 20656 rows and 20282 columns.
+MIP Presolve modified 261 coefficients.
+Aggregator did 1097 substitutions.
+Reduced MIP has 4425 rows, 5947 columns, and 23890 nonzeros.
+Reduced MIP has 3578 binaries, 181 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.04 sec. (64.69 ticks)
+Found incumbent of value 232093.345215 after 0.08 sec. (114.29 ticks)
+Probing fixed 59 vars, tightened 56 bounds.
+Probing changed sense of 4 constraints.
+Probing time = 0.05 sec. (50.61 ticks)
+Cover probing fixed 0 vars, tightened 2 bounds.
+Tried aggregator 1 time.
+Detecting symmetries...
+MIP Presolve eliminated 86 rows and 99 columns.
+MIP Presolve modified 89 coefficients.
+Reduced MIP has 4339 rows, 5848 columns, and 23444 nonzeros.
+Reduced MIP has 3511 binaries, 174 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.02 sec. (22.43 ticks)
+Probing time = 0.00 sec. (4.24 ticks)
+Clique table members: 15518.
+MIP emphasis: balance optimality and feasibility.
+MIP search method: dynamic search.
+Parallel mode: none, using 1 thread.
+Root relaxation solution time = 0.08 sec. (151.78 ticks)
+
+        Nodes                                         Cuts/
+   Node  Left     Objective  IInf  Best Integer    Best Bound    ItCnt     Gap
+
+*     0+    0                       232093.3452  1159235.3363           399.47%
+      0     0   386685.8289   137   232093.3452   386685.8289     2502   66.61%
+      0     0   382365.6721   138   232093.3452     Cuts: 120     3751   64.75%
+      0     0   380996.4789   166   232093.3452      Cuts: 86     5185   64.16%
+      0     0   380134.3689   151   232093.3452      Cuts: 86     5991   63.79%
+*     0+    0                       376029.8587   380134.3689             1.09%
+*     0+    0                       376086.3801   380134.3689             1.08%
+*     0+    0                       376594.0473   380134.3689             0.94%
+      0     0        cutoff         376594.0473   380134.3689     5991    0.94%
+      0     0   379529.1547   205   376594.0473      Cuts: 51     7293    0.78%
+      0     0   379126.5442   170   376594.0473      Cuts: 62     8299    0.67%
+      0     0   378657.4685   181   376594.0473      Cuts: 64     9469    0.55%
+      0     0   378331.0351   201   376594.0473      Cuts: 57    10302    0.46%
+      0     0   378163.7477   184   376594.0473      Cuts: 56    10981    0.42%
+      0     0   378132.7236   173   376594.0473      Cuts: 46    12119    0.41%
+      0     0   378114.4409   209   376594.0473      Cuts: 46    12591    0.40%
+      0     0   378099.4253   113   376594.0473      Cuts: 13    13278    0.40%
+      0     0   378070.7375   115   376594.0473      Cuts: 26    13938    0.39%
+      0     2   378070.7375    97   376594.0473   378070.4150    13938    0.39%
+Elapsed time = 2.17 sec. (3534.82 ticks, tree = 0.01 MB, solutions = 4)
+      5     7   377980.1526    83   376594.0473   378069.3689    16893    0.39%
+      8    10   376693.8375   103   376594.0473   378069.3689    22491    0.39%
+     10    12   377958.2417    95   376594.0473   378069.3689    24829    0.39%
+     20    22   377801.6708    74   376594.0473   378069.3689    27242    0.39%
+     56    48   376760.9780    53   376594.0473   378069.3689    29028    0.39%
+     62    54   376760.9780    62   376594.0473   378069.3689    30950    0.39%
+     81    73   376760.9780    27   376594.0473   378069.3689    32933    0.39%
+     93    85   376760.9780    58   376594.0473   378069.3689    35472    0.39%
+    101    93   376760.9780    71   376594.0473   378069.3689    39308    0.39%
+    121   113   376760.9780    54   376594.0473   378069.3689    46322    0.39%
+Elapsed time = 4.52 sec. (7745.17 ticks, tree = 3.38 MB, solutions = 4)
+*   150   122      integral     0   376729.9780   378069.3689    48478    0.36%
+    206   173   377448.0444    42   376729.9780   378001.6237    55144    0.34%
+    228   195   377448.0444    23   376729.9780   378001.6237    61432    0.34%
+*   250+  125                       377244.0892   378001.6237             0.20%
+    250   127   377448.0444    19   377244.0892   378001.6237    66808    0.20%
+*   322    51      integral     0   377448.0444   378001.6237    75580    0.15%
+    323    50   377973.2319   105   377448.0444   377968.3754    76199    0.14%
+    357    69   377888.7198   115   377448.0444   377961.8267    83793    0.14%
+    397    96   377841.6786    74   377448.0444   377951.6308    90831    0.13%
+*   422+   92                       377481.7719   377951.6308             0.12%
+    445   111   377868.3849   123   377481.7719   377948.7690    97922    0.12%
+    507   147   377881.6556   115   377481.7719   377932.7803   103339    0.12%
+    548   170   377553.0700    73   377481.7719   377913.3179   109096    0.11%
+    616   205   377816.4678   125   377481.7719   377901.9822   116203    0.11%
+Elapsed time = 9.93 sec. (17704.86 ticks, tree = 3.91 MB, solutions = 8)
+    651   222   377504.8226   136   377481.7719   377887.4034   122716    0.11%
+    694   247   377498.0562    99   377481.7719   377873.4567   129193    0.10%
+    726   259   377556.4363   117   377481.7719   377866.5421   136305    0.10%
+    753   272   377546.7474   111   377481.7719   377865.7703   142944    0.10%
+    773   284   377770.1239   162   377481.7719   377862.7551   148919    0.10%
+    805   295   377833.9966    89   377481.7719   377856.8738   155555    0.10%
+    846   321   377556.1458    67   377481.7719   377855.4202   161674    0.10%
+    895   370   377556.1458   102   377481.7719   377855.4202   169171    0.10%
+    979   454   377556.1458    61   377481.7719   377855.4202   176193    0.10%
+   1009   484   377556.1458    62   377481.7719   377855.4202   181566    0.10%
+Elapsed time = 15.69 sec. (27766.46 ticks, tree = 14.25 MB, solutions = 8)
+
+Performing restart 1
+
+Repeating presolve.
+Tried aggregator 2 times.
+MIP Presolve eliminated 345 rows and 385 columns.
+MIP Presolve modified 4984 coefficients.
+Aggregator did 2 substitutions.
+Reduced MIP has 3992 rows, 5461 columns, and 20047 nonzeros.
+Reduced MIP has 3249 binaries, 155 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.03 sec. (33.91 ticks)
+Tried aggregator 1 time.
+MIP Presolve eliminated 1 rows and 0 columns.
+MIP Presolve modified 37 coefficients.
+Reduced MIP has 3991 rows, 5461 columns, and 20041 nonzeros.
+Reduced MIP has 3249 binaries, 155 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.02 sec. (22.01 ticks)
+Represolve time = 0.13 sec. (136.38 ticks)
+   1018     0   377843.8351   127   377481.7719      Cuts: 78   187080    0.10%
+   1018     0   377826.4111   212   377481.7719      Cuts: 76   188212    0.09%
+   1018     0   377780.1724   178   377481.7719     Cuts: 126   190722    0.08%
+*  1018+    0                       377707.0557   377780.1724             0.02%
+   1018     0        cutoff         377707.0557   377780.1724   190722    0.02%
+   1018     0   377726.1798   210   377707.0557     Cuts: 118   192133    0.01%
+
+Clique cuts applied:  19
+Cover cuts applied:  3
+Implied bound cuts applied:  78
+Flow cuts applied:  102
+Mixed integer rounding cuts applied:  99
+Zero-half cuts applied:  21
+Lift and project cuts applied:  7
+Gomory fractional cuts applied:  10
+
+Root node processing (before b&c):
+  Real time             =    2.13 sec. (3500.55 ticks)
+Sequential b&c:
+  Real time             =   15.05 sec. (26562.77 ticks)
+                          ------------
+Total (root+branch&cut) =   17.19 sec. (30063.32 ticks)
+
+Demanda total do estado:  486471
+Demanda provavelmente atendida = 377707
+Demanda maxima possivel de atender = 384655
+Demanda atendida pelos mamografos fixos = 330401
+Demanda atendida pelas MMUs = 47306
+-------------------------------------------------------------
+Abaetetuba tem 2 mamografos alocados e atende as seguintes cidades: 
+Abaetetuba(8597)
+Moju(3366)
+Ponta de Pedras(1503)
+Taxa de utilizacao: 100%
+Distancia total ate a sede: 66
+Distancia media: 33
+-------------------------------------------------------------
+Altamira tem 1 mamografos alocados e atende as seguintes cidades: 
+Altamira(6675)
+Taxa de utilizacao: 99%
+Distancia total ate a sede: 0
+Distancia media: 0
+-------------------------------------------------------------
+Ananindeua tem 7 mamografos alocados e atende as seguintes cidades: 
+Ananindeua(39119)
+Marituba(7221)
+Taxa de utilizacao: 98%
+Distancia total ate a sede: 6
+Distancia media: 6
+-------------------------------------------------------------
+Barcarena tem 1 mamografos alocados e atende as seguintes cidades: 
+Barcarena(6423)
+Taxa de utilizacao: 95%
+Distancia total ate a sede: 0
+Distancia media: 0
+-------------------------------------------------------------
+Belém tem 19 mamografos alocados e atende as seguintes cidades: 
+Belém(122167)
+Benevides(3866)
+Santa Bárbara do Pará(1262)
+Taxa de utilizacao: 99%
+Distancia total ate a sede: 84
+Distancia media: 42
+-------------------------------------------------------------
+Bragança tem 1 mamografos alocados e atende as seguintes cidades: 
+Bragança(6697)
+Taxa de utilizacao: 99%
+Distancia total ate a sede: 0
+Distancia media: 0
+-------------------------------------------------------------
+Breves tem 1 mamografos alocados e atende as seguintes cidades: 
+Breves(4353)
+Portel(2020)
+Taxa de utilizacao: 94%
+Distancia total ate a sede: 13
+Distancia media: 13
+-------------------------------------------------------------
+Cametá tem 1 mamografos alocados e atende as seguintes cidades: 
+Cametá(6275)
+Taxa de utilizacao: 93%
+Distancia total ate a sede: 0
+Distancia media: 0
+-------------------------------------------------------------
+Capanema tem 1 mamografos alocados e atende as seguintes cidades: 
+Capanema(4697)
+Nova Timboteua(1009)
+Primavera(702)
+Santarém Novo(342)
+Taxa de utilizacao: 100%
+Distancia total ate a sede: 104
+Distancia media: 35
+-------------------------------------------------------------
+Castanhal tem 2 mamografos alocados e atende as seguintes cidades: 
+Castanhal(12523)
+Inhangapi(667)
+São João da Ponta(326)
+Taxa de utilizacao: 100%
+Distancia total ate a sede: 77
+Distancia media: 38
+-------------------------------------------------------------
+Itaituba tem 1 mamografos alocados e atende as seguintes cidades: 
+Itaituba(5595)
+Trairão(804)
+Taxa de utilizacao: 95%
+Distancia total ate a sede: 52
+Distancia media: 52
+-------------------------------------------------------------
+Marabá tem 3 mamografos alocados e atende as seguintes cidades: 
+Itupiranga(2407)
+Marabá(13739)
+São Domingos do Araguaia(1401)
+São João do Araguaia(701)
+Taxa de utilizacao: 90%
+Distancia total ate a sede: 149
+Distancia media: 50
+-------------------------------------------------------------
+Muaná tem 1 mamografos alocados e atende as seguintes cidades: 
+Igarapé-Miri(3077)
+Limoeiro do Ajuru(1170)
+Muaná(1697)
+Taxa de utilizacao: 88%
+Distancia total ate a sede: 69
+Distancia media: 34
+-------------------------------------------------------------
+Parauapebas tem 2 mamografos alocados e atende as seguintes cidades: 
+Curionópolis(1005)
+Parauapebas(8237)
+Taxa de utilizacao: 68%
+Distancia total ate a sede: 37
+Distancia media: 37
+-------------------------------------------------------------
+Redenção tem 1 mamografos alocados e atende as seguintes cidades: 
+Pau D'Arco(331)
+Redenção(5220)
+Taxa de utilizacao: 82%
+Distancia total ate a sede: 25
+Distancia media: 25
+-------------------------------------------------------------
+Santa Izabel do Pará tem 1 mamografos alocados e atende as seguintes cidades: 
+Colares(709)
+Santa Izabel do Pará(4071)
+Santo Antônio do Tauá(1868)
+Taxa de utilizacao: 98%
+Distancia total ate a sede: 76
+Distancia media: 38
+-------------------------------------------------------------
+Santa Maria do Pará tem 1 mamografos alocados e atende as seguintes cidades: 
+Bonito(735)
+Igarapé-Açu(2438)
+Peixe-Boi(510)
+Santa Maria do Pará(1637)
+São Domingos do Capim(1316)
+Taxa de utilizacao: 98%
+Distancia total ate a sede: 138
+Distancia media: 34
+-------------------------------------------------------------
+Santarém tem 3 mamografos alocados e atende as seguintes cidades: 
+Belterra(1033)
+Mojuí dos Campos(1006)
+Santarém(17682)
+Taxa de utilizacao: 97%
+Distancia total ate a sede: 86
+Distancia media: 43
+-------------------------------------------------------------
+São Miguel do Guamá tem 1 mamografos alocados e atende as seguintes cidades: 
+Irituia(1766)
+Mãe do Rio(1752)
+São Miguel do Guamá(3158)
+Taxa de utilizacao: 99%
+Distancia total ate a sede: 76
+Distancia media: 38
+-------------------------------------------------------------
+Tucuruí tem 1 mamografos alocados e atende as seguintes cidades: 
+Tucuruí(5985)
+Taxa de utilizacao: 89%
+Distancia total ate a sede: 0
+Distancia media: 0
+-------------------------------------------------------------
+Vigia tem 1 mamografos alocados e atende as seguintes cidades: 
+Curuçá(2367)
+São Caetano de Odivelas(1076)
+Vigia(3046)
+Taxa de utilizacao: 96%
+Distancia total ate a sede: 60
+Distancia media: 30
+
+
+A carreta da cidade Altamira faz a seguinte rota: 
+
+Alenquer(2749/2749)
+Monte Alegre(2674/3377)
+Prainha(1335/1335)
+Taxa de utilizacao da MMU: 100%
+Distancia da rota da MMU: 206
+-------------------------------------------
+A carreta da cidade Belém faz a seguinte rota: 
+
+Gurupá(1215/1215)
+Vitória do Xingu(725/725)
+Medicilândia(1482/1482)
+Placas(1209/1209)
+Rurópolis(2127/2194)
+Taxa de utilizacao da MMU: 100%
+Distancia da rota da MMU: 541
+-------------------------------------------
+A carreta da cidade Breves faz a seguinte rota: 
+
+Rondon do Pará(298/2979)
+Nova Ipixuna(88/873)
+Jacundá(294/2936)
+Goianésia do Pará(1924/1924)
+Tailândia(2706/3929)
+Mocajuba(1448/1448)
+Taxa de utilizacao da MMU: 100%
+Distancia da rota da MMU: 528
+-------------------------------------------
+A carreta da cidade Itaituba faz a seguinte rota: 
+
+Floresta do Araguaia(981/981)
+Conceição do Araguaia(3173/3173)
+Santa Maria das Barreiras(1125/1247)
+Santana do Araguaia(1479/2907)
+Taxa de utilizacao da MMU: 100%
+Distancia da rota da MMU: 387
+-------------------------------------------
+A carreta da cidade Paragominas faz a seguinte rota: 
+
+Paragominas(539/5387)
+Ulianópolis(2638/2638)
+Dom Eliseu(295/2950)
+Bom Jesus do Tocantins(890/890)
+Brejo Grande do Araguaia(362/421)
+Palestina do Pará(441/441)
+Piçarra(71/708)
+Xinguara(256/2557)
+Cumaru do Norte(449/449)
+Rio Maria(114/1136)
+Sapucaia(326/326)
+Água Azul do Norte(264/1143)
+Ourilândia do Norte(113/1121)
+Taxa de utilizacao da MMU: 100%
+Distancia da rota da MMU: 1375
+-------------------------------------------
+A carreta da cidade Parauapebas faz a seguinte rota: 
+
+Juruti(2063/2063)
+Oriximiná(1415/3526)
+Óbidos(2679/2679)
+Curuá(601/601)
+Taxa de utilizacao da MMU: 100%
+Distancia da rota da MMU: 233
+-------------------------------------------
+A carreta da cidade Santarém faz a seguinte rota: 
+
+Maracanã(1683/1683)
+Ourém(1036/1036)
+Tracuateua(1490/1490)
+São Francisco do Pará(1032/1032)
+Magalhães Barata(479/479)
+Marapanim(1038/1746)
+Taxa de utilizacao da MMU: 100%
+Distancia da rota da MMU: 450
+-------------------------------------------
+
+
+Distancia total das rotas: 3720

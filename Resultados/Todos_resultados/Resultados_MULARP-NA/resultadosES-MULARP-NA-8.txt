@@ -1,0 +1,324 @@
+
+=====================================================
+Executando modelo com L = 8
+=====================================================
+
+Version identifier: 20.1.0.0 | 2020-11-10 | 9bedb6d68
+CPXPARAM_TimeLimit                               10800
+Tried aggregator 2 times.
+MIP Presolve eliminated 947781 rows and 469869 columns.
+MIP Presolve modified 363463 coefficients.
+Aggregator did 7921 substitutions.
+Reduced MIP has 558523 rows, 374880 columns, and 2091848 nonzeros.
+Reduced MIP has 131012 binaries, 4090 generals, 0 SOSs, and 0 indicators.
+Presolve time = 7.08 sec. (3938.03 ticks)
+Found incumbent of value 204573.313177 after 10.90 sec. (6124.04 ticks)
+Probing time = 11.84 sec. (724.91 ticks)
+Tried aggregator 1 time.
+Detecting symmetries...
+MIP Presolve modified 108 coefficients.
+Reduced MIP has 558523 rows, 374880 columns, and 2091848 nonzeros.
+Reduced MIP has 131012 binaries, 4090 generals, 0 SOSs, and 0 indicators.
+Presolve time = 3.38 sec. (1390.59 ticks)
+Probing time = 6.41 sec. (596.61 ticks)
+Clique table members: 1359101.
+MIP emphasis: balance optimality and feasibility.
+MIP search method: dynamic search.
+Parallel mode: deterministic, using up to 32 threads.
+Root relaxation solution time = 17.29 sec. (11264.65 ticks)
+
+        Nodes                                         Cuts/
+   Node  Left     Objective  IInf  Best Integer    Best Bound    ItCnt     Gap
+
+*     0+    0                       204573.3132  6861700.0950              --- 
+*     0+    0                       207390.3120  6861700.0950              --- 
+*     0+    0                       207636.1939  6861700.0950              --- 
+*     0+    0                       207882.0758  6861700.0950              --- 
+*     0+    0                       208127.9576  6861700.0950              --- 
+*     0+    0                       208373.8395  6861700.0950              --- 
+*     0+    0                       208619.7213  6861700.0950              --- 
+*     0+    0                       208865.6032  6861700.0950              --- 
+*     0+    0                       209111.4850  6861700.0950              --- 
+*     0+    0                       209357.3669  6861700.0950              --- 
+      0     0   313013.0000   322   209357.3669   313013.0000    52948   49.51%
+*     0+    0                       307624.4866   313013.0000             1.75%
+      0     0   310216.2584   920   307624.4866     Cuts: 462   479927    0.84%
+*     0+    0                       308583.8616   310216.2584             0.53%
+      0     0   310208.2473  1232   308583.8616     Cuts: 486   674645    0.53%
+*     0+    0                       308584.0263   310208.2473             0.53%
+      0     0   310208.0881  1255   308584.0263     Cuts: 434   690751    0.53%
+*     0+    0                       308591.9485   310208.0881             0.52%
+      0     0   310207.8527  1805   308591.9485     Cuts: 683   703043    0.52%
+Heuristic still looking.
+*     0+    0                       309155.5733   310207.8527             0.34%
+*     0+    0                       309156.1449   310207.8527             0.34%
+*     0+    0                       309387.6251   310207.8527             0.27%
+Detecting symmetries...
+      0     2   310207.8527  1805   309387.6251   310207.8527   703043    0.27%
+Elapsed time = 9286.45 sec. (7058867.35 ticks, tree = 0.02 MB, solutions = 17)
+      1     1        cutoff         309387.6251   310207.8527   716376    0.27%
+      2     3   310146.9477  1778   309387.6251   310207.8527   744704    0.27%
+      3     1        cutoff         309387.6251   309863.9996   772116    0.15%
+      4     3   309747.6850  1444   309387.6251   309817.4152   794282    0.14%
+      5     1        cutoff         309387.6251   309746.4602   813086    0.12%
+      6     3   309582.7317  1422   309387.6251   309729.5382   826813    0.11%
+      7     3   309582.6886  1574   309387.6251   309582.7310   841364    0.06%
+Starting limited solution polishing.
+      8     4   309582.6021  1190   309387.6251   309582.7310   851679    0.06%
+*     9+    2                       309433.2456   309582.7310             0.05%
+*     9+    2                       309527.8320   309582.7310             0.02%
+*     9+    2                       309531.7675   309582.7310             0.02%
+
+Implied bound cuts applied:  9
+Flow cuts applied:  203
+Mixed integer rounding cuts applied:  351
+Zero-half cuts applied:  88
+Lift and project cuts applied:  1
+Gomory fractional cuts applied:  7
+
+Root node processing (before b&c):
+  Real time             = 8639.60 sec. (6833395.28 ticks)
+Parallel b&c, 32 threads:
+  Real time             = 2161.95 sec. (1343457.54 ticks)
+  Sync time (average)   = 2042.48 sec.
+  Wait time (average)   =    0.00 sec.
+                          ------------
+Total (root+branch&cut) = 10801.55 sec. (8176852.82 ticks)
+Demanda total do estado:  313013
+Capacidade de atendimento = 270320
+Demanda provavelmente atendida = 309531.767452
+Demanda maxima possivel de atender = 313013
+
+2 mamografo(s) adquirido(s) e localizado(s) no municipio Cachoeiro de Itapemirim como MMU(s)
+3 mamografo(s) adquirido(s) e localizado(s) no municipio Colatina como MMU(s)
+2 mamografo(s) adquirido(s) e localizado(s) no municipio Guarapari como mamografo(s) fixo(s)
+1 mamografo(s) adquirido(s) e localizado(s) no municipio São Mateus como MMU(s)
+-------------------------------------------------------------
+Aracruz tem 2 mamografos alocados e atende aos seguintes municipios: 
+Aracruz (7155/7155)
+Ibiraçu (986/986)
+João Neiva (1438/1438)
+Taxa de utilizacao: 70.871560%
+Distancia total ate a sede: 34.820599
+Distancia media: 17.410299
+-------------------------------------------------------------
+Cachoeiro de Itapemirim tem 3 mamografos alocados e atende aos seguintes municipios: 
+Atílio Vivácqua (884/884)
+Cachoeiro de Itapemirim (16810/16810)
+Muqui (89/1263)
+Rio Novo do Sul (925/925)
+Vargem Alta (1566/1566)
+Taxa de utilizacao: 100.000000%
+Distancia total ate a sede: 113.032097
+Distancia media: 28.258024
+-------------------------------------------------------------
+Cariacica tem 5 mamografos alocados e atende aos seguintes municipios: 
+Cariacica (28642/28642)
+Santa Leopoldina (954/954)
+Viana (3691/5485)
+Taxa de utilizacao: 98.511394%
+Distancia total ate a sede: 55.576099
+Distancia media: 27.788050
+-------------------------------------------------------------
+Colatina tem 2 mamografos alocados e atende aos seguintes municipios: 
+Colatina (10763/10763)
+Marilândia (1129/1129)
+São Roque do Canaã (1014/1014)
+Taxa de utilizacao: 95.486830%
+Distancia total ate a sede: 56.459602
+Distancia media: 28.229801
+-------------------------------------------------------------
+Guarapari tem 2 mamografos alocados e atende aos seguintes municipios: 
+Anchieta (2234/2234)
+Guarapari (10447/10447)
+Piúma (835/1822)
+Taxa de utilizacao: 100.000000%
+Distancia total ate a sede: 60.386101
+Distancia media: 30.193050
+-------------------------------------------------------------
+Linhares tem 2 mamografos alocados e atende aos seguintes municipios: 
+Linhares (11612/11612)
+Rio Bananal (225/1432)
+Sooretama (1679/1679)
+Taxa de utilizacao: 100.000000%
+Distancia total ate a sede: 70.002304
+Distancia media: 35.001152
+-------------------------------------------------------------
+São Mateus tem 2 mamografos alocados e atende aos seguintes municipios: 
+Conceição da Barra (2091/2091)
+Jaguaré (1666/1999)
+São Mateus (9759/9759)
+Taxa de utilizacao: 100.000000%
+Distancia total ate a sede: 70.230400
+Distancia media: 35.115200
+-------------------------------------------------------------
+Serra tem 6 mamografos alocados e atende aos seguintes municipios: 
+Fundão (1650/1650)
+Santa Teresa (1584/1996)
+Serra (37037/37037)
+Taxa de utilizacao: 99.316859%
+Distancia total ate a sede: 73.938301
+Distancia media: 36.969151
+-------------------------------------------------------------
+Vila Velha tem 7 mamografos alocados e atende aos seguintes municipios: 
+Vila Velha (41881/41881)
+Taxa de utilizacao: 88.532110%
+Distancia total ate a sede: 0.000000
+Distancia media: 0
+-------------------------------------------------------------
+Vitória tem 5 mamografos alocados e atende aos seguintes municipios: 
+Viana (1794/5485)
+Vitória (31996/31996)
+Taxa de utilizacao: 100.000000%
+Distancia total ate a sede: 22.275400
+Distancia media: 22.275400
+
+
+
+Distância da rota realizada pela MMU 1 da sede de MMUs Cachoeiro de Itapemirim: 319.913800
+Distância da rota realizada pela MMU 2 da sede de MMUs Cachoeiro de Itapemirim: 343.304700
+Distância da rota realizada pela MMU 3 da sede de MMUs Cachoeiro de Itapemirim: 273.174700
+Distância da rota realizada pela MMU 1 da sede de MMUs Colatina: 547.476100
+Distância da rota realizada pela MMU 2 da sede de MMUs Colatina: 462.100000
+Distância da rota realizada pela MMU 3 da sede de MMUs Colatina: 727.042600
+Distância da rota realizada pela MMU 4 da sede de MMUs Colatina: 660.892300
+Distância da rota realizada pela MMU 1 da sede de MMUs Guarapari: 217.034900
+Distância da rota realizada pela MMU 1 da sede de MMUs Linhares: 353.537400
+Distância da rota realizada pela MMU 1 da sede de MMUs São Mateus: 300.312800
+Distância da rota realizada pela MMU 2 da sede de MMUs São Mateus: 464.941200
+Distância da rota realizada pela MMU 1 da sede de MMUs Vitória: 381.707600
+Distância total: 5051.437988
+
+
+============================================================
+ROTAS DAS MMUs (exames realizados pela MMU / demanda do municipio)
+============================================================
+A MMU 1 do municipio Cachoeiro de Itapemirim faz a seguinte rota:
+  Cachoeiro de Itapemirim (base)
+  Castelo (1929/3140)
+  Muniz Freire (1295/1295)
+  Jerônimo Monteiro (1059/1059)
+  Ibitirama (608/608)
+  Divino de São Lourenço (322/322)
+  Guaçuí (1243/2493)
+  Alegre (252/2516)
+  Cachoeiro de Itapemirim (base)
+Distância: 319.91 km  |  Utilizacao: 99.26%
+------------------------------------------------------------
+A MMU 2 do municipio Cachoeiro de Itapemirim faz a seguinte rota:
+  Cachoeiro de Itapemirim (base)
+  Alegre (2264/2516)
+  Guaçuí (260/2493)
+  Dores do Rio Preto (487/487)
+  Irupi (933/933)
+  Iúna (2111/2111)
+  Conceição do Castelo (656/959)
+  Cachoeiro de Itapemirim (base)
+Distância: 343.30 km  |  Utilizacao: 99.30%
+------------------------------------------------------------
+A MMU 3 do municipio Cachoeiro de Itapemirim faz a seguinte rota:
+  Cachoeiro de Itapemirim (base)
+  Guaçuí (990/2493)
+  Bom Jesus do Norte (830/830)
+  São José do Calçado (900/900)
+  Apiacá (609/609)
+  Mimoso do Sul (2212/2212)
+  Muqui (1174/1263)
+  Cachoeiro de Itapemirim (base)
+Distância: 273.17 km  |  Utilizacao: 99.36%
+============================================================
+A MMU 1 do municipio Colatina faz a seguinte rota:
+  Colatina (base)
+  Baixo Guandu (350/2540)
+  Mantenópolis (1179/1179)
+  Barra de São Francisco (3422/3422)
+  Vila Pavão (190/659)
+  Alto Rio Novo (636/636)
+  Governador Lindenberg (920/920)
+  Colatina (base)
+Distância: 547.48 km  |  Utilizacao: 99.10%
+------------------------------------------------------------
+A MMU 2 do municipio Colatina faz a seguinte rota:
+  Colatina (base)
+  Baixo Guandu (1936/2540)
+  Itaguaçu (1272/1272)
+  Pancas (1665/1665)
+  Santa Maria de Jetibá (716/2814)
+  Itarana (902/902)
+  Santa Teresa (212/1996)
+  Colatina (base)
+Distância: 462.10 km  |  Utilizacao: 99.19%
+------------------------------------------------------------
+A MMU 3 do municipio Colatina faz a seguinte rota:
+  Colatina (base)
+  Santa Maria de Jetibá (2098/2814)
+  Conceição do Castelo (303/959)
+  Brejetuba (752/752)
+  Laranja da Terra (964/964)
+  Afonso Cláudio (1474/2407)
+  Baixo Guandu (254/2540)
+  Água Doce do Norte (836/836)
+  Colatina (base)
+Distância: 727.04 km  |  Utilizacao: 98.86%
+------------------------------------------------------------
+A MMU 4 do municipio Colatina faz a seguinte rota:
+  Colatina (base)
+  Itapemirim (2056/2594)
+  Castelo (1211/3140)
+  Alfredo Chaves (1261/1261)
+  Venda Nova do Imigrante (1965/1965)
+  Santa Teresa (200/1996)
+  Colatina (base)
+Distância: 660.89 km  |  Utilizacao: 99.04%
+============================================================
+A MMU 1 do municipio Guarapari faz a seguinte rota:
+  Guarapari (base)
+  Iconha (1183/1183)
+  Piúma (987/1822)
+  Itapemirim (538/2594)
+  Marataízes (3171/3171)
+  Presidente Kennedy (844/844)
+  Guarapari (base)
+Distância: 217.03 km  |  Utilizacao: 99.48%
+============================================================
+A MMU 1 do municipio Linhares faz a seguinte rota:
+  Linhares (base)
+  Rio Bananal (1207/1432)
+  Vila Valério (1024/1024)
+  São Gabriel da Palha (2885/2885)
+  São Domingos do Norte (650/650)
+  Águia Branca (611/712)
+  Jaguaré (333/1999)
+  Linhares (base)
+Distância: 353.54 km  |  Utilizacao: 99.29%
+============================================================
+A MMU 1 do municipio São Mateus faz a seguinte rota:
+  São Mateus (base)
+  Boa Esperança (1122/1122)
+  Montanha (1445/1445)
+  Mucurici (440/440)
+  Ponto Belo (623/623)
+  Pinheiros (1413/1827)
+  Pedro Canário (1670/1670)
+  São Mateus (base)
+Distância: 300.31 km  |  Utilizacao: 99.33%
+------------------------------------------------------------
+A MMU 2 do municipio São Mateus faz a seguinte rota:
+  São Mateus (base)
+  Nova Venécia (3936/3936)
+  Ecoporanga (1787/1787)
+  Vila Pavão (469/659)
+  Águia Branca (101/712)
+  Pinheiros (414/1827)
+  São Mateus (base)
+Distância: 464.94 km  |  Utilizacao: 99.25%
+============================================================
+A MMU 1 do municipio Vitória faz a seguinte rota:
+  Vitória (base)
+  Domingos Martins (2633/2633)
+  Marechal Floriano (1284/1284)
+  Ibatiba (1866/1866)
+  Afonso Cláudio (933/2407)
+  Vitória (base)
+Distância: 381.71 km  |  Utilizacao: 99.38%
+============================================================

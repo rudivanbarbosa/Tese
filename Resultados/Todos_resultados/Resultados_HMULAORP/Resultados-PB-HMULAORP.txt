@@ -1,0 +1,394 @@
+Alagoa Grande tem 1 mamografos fixos e atende os municipios:
+
+Alagoa Grande (2017/2017) 
+Araçagi (263/1215) 
+Areia (692/1572) 
+Ingá (1324/1324) 
+Juarez Távora (530/530) 
+Mulungu (681/681) 
+Pilões (393/393) 
+Riachão do Bacamarte (317/317) 
+Serra Redonda (541/541) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Bananeiras tem 2 mamografos fixos e atende os municipios:
+
+Araçagi (572/1215) 
+Arara (979/979) 
+Bananeiras (1465/1465) 
+Belém (955/1317) 
+Borborema (370/370) 
+Cacimba de Dentro (1161/1161) 
+Casserengue (491/491) 
+Damião (324/324) 
+Dona Inês (631/631) 
+Remígio (1397/1397) 
+Serraria (408/408) 
+Solânea (1950/1950) 
+Taxa de utilizacao 79.1876%
+
+-------------------------------------------------
+Bayeux tem 2 mamografos fixos e atende os municipios:
+
+Alhandra (1060/1212) 
+Bayeux (7135/7135) 
+Cabedelo (3967/5236) 
+Lucena (838/838) 
+Sobrado (516/516) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Caaporã tem 1 mamografos fixos e atende os municipios:
+
+Alhandra (152/1212) 
+Caaporã (1303/1303) 
+Pedras de Fogo (1388/1833) 
+Pitimbu (1092/1092) 
+Taxa de utilizacao 58.2273%
+
+-------------------------------------------------
+Cajazeiras tem 2 mamografos fixos e atende os municipios:
+
+São João do Rio do Peixe (1464/1464) 
+Bom Jesus (187/187) 
+Cachoeira dos Índios (671/671) 
+Cajazeiras (4564/4564) 
+Carrapateira (164/164) 
+Monte Horebe (297/297) 
+Nazarezinho (216/528) 
+Poço de José de Moura (337/337) 
+Santa Helena (483/483) 
+São José da Lagoa Tapada (595/595) 
+São José de Piranhas (1349/1349) 
+Triunfo (678/678) 
+Uiraúna (1202/1202) 
+Taxa de utilizacao 90.3152%
+
+-------------------------------------------------
+Campina Grande tem 5 mamografos fixos e atende os municipios:
+
+Campina Grande (32068/32068) 
+Lagoa Seca (1722/1899) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Catolé do Rocha tem 2 mamografos fixos e atende os municipios:
+
+Belém do Brejo do Cruz (546/546) 
+Bom Sucesso (411/411) 
+Brejo do Cruz (984/984) 
+Brejo dos Santos (507/507) 
+Catolé do Rocha (2374/2374) 
+Jericó (598/598) 
+Mato Grosso (218/218) 
+Riacho dos Cavalos (583/583) 
+Santa Cruz (552/552) 
+São Bento (2370/2370) 
+São José do Brejo do Cruz (121/121) 
+Taxa de utilizacao 68.541%
+
+-------------------------------------------------
+Esperança tem 2 mamografos fixos e atende os municipios:
+
+Alagoa Nova (1410/1410) 
+Algodão de Jandaíra (148/148) 
+Areia (880/1572) 
+Areial (529/529) 
+Esperança (2270/2270) 
+Lagoa Seca (177/1899) 
+Matinhas (293/293) 
+Montadas (376/376) 
+São Sebastião de Lagoa de Roça (823/823) 
+Taxa de utilizacao 51.095%
+
+-------------------------------------------------
+Guarabira tem 1 mamografos fixos e atende os municipios:
+
+Alagoinha (942/942) 
+Araçagi (158/1215) 
+Cuitegi (439/439) 
+Guarabira (4171/4171) 
+Pilõezinhos (345/345) 
+Pirpirituba (703/703) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Itabaiana tem 2 mamografos fixos e atende os municipios:
+
+Gurinhém (997/997) 
+Itabaiana (1897/1897) 
+Itatuba (709/709) 
+Juripiranga (672/672) 
+Mogeiro (898/898) 
+Pedras de Fogo (445/1833) 
+Pilar (93/790) 
+Salgado de São Félix (915/915) 
+São José dos Ramos (402/402) 
+São Miguel de Taipu (439/439) 
+Taxa de utilizacao 55.2456%
+
+-------------------------------------------------
+Itaporanga tem 2 mamografos fixos e atende os municipios:
+
+Aguiar (429/429) 
+Boa Ventura (371/371) 
+Bonito de Santa Fé (695/695) 
+Igaracy (448/448) 
+Conceição (1333/1333) 
+Curral Velho (156/156) 
+Diamante (452/452) 
+Ibiara (467/467) 
+Itaporanga (1648/1648) 
+Nova Olinda (421/421) 
+Pedra Branca (279/279) 
+Piancó (1270/1270) 
+Santana de Mangueira (350/350) 
+Santana dos Garrotes (574/574) 
+São José de Caiana (347/347) 
+Serra Grande (194/194) 
+Taxa de utilizacao 69.7988%
+
+-------------------------------------------------
+João Pessoa tem 10 mamografos fixos e atende os municipios:
+
+Cabedelo (2/5236) 
+João Pessoa (67578/67578) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Juazeirinho tem 1 mamografos fixos e atende os municipios:
+
+Areia de Baraúnas (142/142) 
+Assunção (241/241) 
+Cubati (479/479) 
+Gurjão (269/269) 
+Juazeirinho (1092/1092) 
+Junco do Seridó (468/468) 
+Olivedos (261/261) 
+Parari (131/131) 
+Salgadinho (223/223) 
+Santa Luzia (383/1202) 
+Santo André (196/196) 
+São João do Cariri (337/337) 
+São Vicente do Seridó (191/578) 
+Soledade (1023/1023) 
+Taperoá (1071/1071) 
+Tenório (181/181) 
+Taxa de utilizacao 98.9642%
+
+-------------------------------------------------
+Juru tem 1 mamografos fixos e atende os municipios:
+
+Água Branca (639/639) 
+Imaculada (680/680) 
+Juru (719/719) 
+Manaíra (693/693) 
+Olho d'Água (488/488) 
+Princesa Isabel (1539/1539) 
+São José de Princesa (249/249) 
+Tavares (995/995) 
+Taxa de utilizacao 88.8133%
+
+-------------------------------------------------
+Logradouro tem 1 mamografos fixos e atende os municipios:
+
+Araçagi (222/1215) 
+Araruna (1304/1304) 
+Belém (362/1317) 
+Caiçara (534/534) 
+Curral de Cima (316/316) 
+Duas Estradas (254/254) 
+Jacaraú (1006/1006) 
+Lagoa de Dentro (546/546) 
+Logradouro (278/278) 
+Pedro Régis (399/399) 
+Riachão (234/234) 
+Serra da Raiz (219/219) 
+Sertãozinho (356/356) 
+Tacima (728/728) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Mamanguape tem 2 mamografos fixos e atende os municipios:
+
+Baía da Traição (502/502) 
+Capim (396/396) 
+Cuité de Mamanguape (443/443) 
+Itapororoca (1181/1181) 
+Mamanguape (2886/2886) 
+Marcação (436/436) 
+Mataraca (460/460) 
+Rio Tinto (1707/1707) 
+Taxa de utilizacao 59.2705%
+
+-------------------------------------------------
+Patos tem 3 mamografos fixos e atende os municipios:
+
+Cacimba de Areia (273/273) 
+Cacimbas (364/364) 
+Catingueira (349/349) 
+Condado (570/570) 
+Desterro (582/582) 
+Mãe d'Água (289/289) 
+Malta (457/457) 
+Maturéia (434/434) 
+Passagem (169/169) 
+Patos (8013/8013) 
+Quixaba (107/107) 
+Santa Luzia (819/1202) 
+Santa Teresinha (359/359) 
+São José de Espinharas (302/302) 
+São José do Bonfim (233/233) 
+São Mamede (617/617) 
+Teixeira (959/959) 
+Várzea (215/215) 
+Taxa de utilizacao 74.5339%
+
+-------------------------------------------------
+Picuí tem 1 mamografos fixos e atende os municipios:
+
+Baraúna (355/355) 
+Barra de Santa Rosa (1060/1060) 
+Cuité (1495/1495) 
+Frei Martinho (244/244) 
+Nova Floresta (764/764) 
+Nova Palmeira (358/358) 
+Pedra Lavrada (539/539) 
+Picuí (1339/1339) 
+São Vicente do Seridó (387/578) 
+Sossêgo (217/217) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Pombal tem 1 mamografos fixos e atende os municipios:
+
+Cajazeirinhas (220/220) 
+Coremas (1161/1161) 
+Vista Serrana (255/255) 
+Lagoa (370/370) 
+Paulista (950/950) 
+Pombal (2670/2670) 
+São Bentinho (324/324) 
+São Domingos (241/241) 
+Taxa de utilizacao 91.6099%
+
+-------------------------------------------------
+Queimadas tem 2 mamografos fixos e atende os municipios:
+
+Alcantil (405/405) 
+Aroeiras (1367/1367) 
+Barra de Santana (605/605) 
+Boa Vista (488/488) 
+Boqueirão (1220/1220) 
+Cabaceiras (406/406) 
+Caturité (328/328) 
+Fagundes (770/770) 
+Gado Bravo (580/580) 
+Massaranduba (929/929) 
+Pocinhos (1178/1178) 
+Puxinanã (887/887) 
+Queimadas (3076/3076) 
+Riacho de Santo Antônio (129/129) 
+Taxa de utilizacao 91.5064%
+
+-------------------------------------------------
+Santa Rita tem 2 mamografos fixos e atende os municipios:
+
+Cabedelo (1267/5236) 
+Conde (1503/1503) 
+Cruz do Espírito Santo (1061/1061) 
+Santa Rita (9685/9685) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Sapé tem 1 mamografos fixos e atende os municipios:
+
+Caldas Brandão (420/420) 
+Mari (1565/1565) 
+Pilar (697/790) 
+Riachão do Poço (294/294) 
+Sapé (3782/3782) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Sousa tem 2 mamografos fixos e atende os municipios:
+
+Aparecida (631/631) 
+Lastro (184/184) 
+Marizópolis (492/492) 
+Nazarezinho (312/528) 
+Poço Dantas (249/249) 
+Joca Claudino (209/209) 
+São Francisco (284/284) 
+Sousa (5323/5323) 
+Vieirópolis (427/427) 
+Taxa de utilizacao 60.0104%
+
+-------------------------------------------------
+Sumé tem 2 mamografos fixos e atende os municipios:
+
+Amparo (145/145) 
+Camalaú (442/442) 
+Caraúbas (303/303) 
+Congo (341/341) 
+Coxixola (154/154) 
+Livramento (472/472) 
+Monteiro (2534/2534) 
+Ouro Velho (250/250) 
+Prata (298/298) 
+São José dos Cordeiros (264/264) 
+Serra Branca (1063/1063) 
+Sumé (1290/1290) 
+Taxa de utilizacao 55.9041%
+
+-------------------------------------------------
+
+Cobertura possivel 296188 exames
+
+
+
+Cobertura provavel de 278296.208107 exames
+
+Distância da rota realizada pela MMU 1 da sede de MMUs Cajazeiras: 69.900100
+Distância da rota realizada pela MMU 1 da sede de MMUs Campina Grande: 354.325400
+Distância da rota realizada pela MMU 1 da sede de MMUs Guarabira: 491.150000
+Distância da rota realizada pela MMU 1 da sede de MMUs João Pessoa: 0.000000
+Distância da rota realizada pela MMU 1 da sede de MMUs Patos: 0.000000
+Distância total: 915.375500
+
+
+============================================================
+ROTAS DAS MMUs (exames realizados pela MMU / demanda do municipio)
+============================================================
+A MMU 1 do municipio Cajazeiras faz a seguinte rota:
+  Cajazeiras (base)
+  Bernardino Batista (230/230)
+Distância: 69.90 km  |  Utilizacao: 3.41% (capacidade efetiva: 6749.34)
+============================================================
+A MMU 1 do municipio Campina Grande faz a seguinte rota:
+  Campina Grande (base)
+  Umbuzeiro (718/718)
+  Natuba (675/675)
+  Santa Cecília (420/420)
+  Barra de São Miguel (408/408)
+  São Domingos do Cariri (188/188)
+  São João do Tigre (296/296)
+  São Sebastião do Umbuzeiro (233/233)
+  Zabelê (156/156)
+Distância: 354.33 km  |  Utilizacao: 46.16% (capacidade efetiva: 6702.38)
+============================================================
+A MMU 1 do municipio Guarabira faz a seguinte rota:
+  Guarabira (base)
+  São José do Sabugi (295/295)
+  Emas (217/217)
+  Santa Inês (206/206)
+Distância: 491.15 km  |  Utilizacao: 10.70% (capacidade efetiva: 6713.26)
+============================================================
+A MMU 1 do municipio João Pessoa: rota vazia
+============================================================
+A MMU 1 do municipio Patos: rota vazia
+============================================================
+
+SOLUCAO VIAVEL: todas as restricoes foram satisfeitas.
+

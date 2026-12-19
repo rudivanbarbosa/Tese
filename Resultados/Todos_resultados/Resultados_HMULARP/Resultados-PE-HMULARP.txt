@@ -1,0 +1,429 @@
+Abreu e Lima tem 2 mamografos fixos e atende os municipios:
+
+Abreu e Lima (8395/8395) 
+Carpina (1088/6702) 
+Chã de Alegria (35/963) 
+Condado (361/1894) 
+Lagoa do Carro (1371/1371) 
+Tracunhaém (938/938) 
+Taxa de utilizacao 90.1746%
+
+-------------------------------------------------
+Afogados da Ingazeira tem 1 mamografos fixos e atende os municipios:
+
+Afogados da Ingazeira (2774/2774) 
+Carnaíba (1387/1387) 
+Iguaracy (908/908) 
+Tabira (1689/1946) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Araripina tem 1 mamografos fixos e atende os municipios:
+
+Araripina (5037/5037) 
+Ipubi (429/1614) 
+Trindade (1292/1648) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Arcoverde tem 1 mamografos fixos e atende os municipios:
+
+Arcoverde (5413/5413) 
+Pedra (1345/1479) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Barreiros tem 1 mamografos fixos e atende os municipios:
+
+Barreiros (2699/2699) 
+Rio Formoso (1175/1418) 
+São José da Coroa Grande (1458/1458) 
+Tamandaré (1426/1426) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Belo Jardim tem 1 mamografos fixos e atende os municipios:
+
+Belo Jardim (5434/5434) 
+Sanharó (1324/1677) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Bom Conselho tem 1 mamografos fixos e atende os municipios:
+
+Bom Conselho (3177/3177) 
+Brejão (578/578) 
+Iati (1169/1169) 
+Lagoa do Ouro (264/871) 
+Saloá (1098/1098) 
+Terezinha (472/472) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Bom Jardim tem 1 mamografos fixos e atende os municipios:
+
+Bom Jardim (3006/3006) 
+João Alfredo (1737/2364) 
+Orobó (1750/1750) 
+Salgadinho (265/780) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Buíque tem 1 mamografos fixos e atende os municipios:
+
+Buíque (3382/3382) 
+Itaíba (1617/1617) 
+Pedra (134/1479) 
+Tupanatinga (1527/1527) 
+Venturosa (98/1206) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Cabo de Santo Agostinho tem 3 mamografos fixos e atende os municipios:
+
+Cabo de Santo Agostinho (14785/14785) 
+Escada (2776/4697) 
+Ipojuca (2713/5396) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Cachoeirinha tem 1 mamografos fixos e atende os municipios:
+
+Altinho (1709/1709) 
+Cachoeirinha (1415/1415) 
+Calçado (385/684) 
+Ibirajuba (513/513) 
+Jupi (989/989) 
+São Caitano (1072/2388) 
+Tacaimbó (675/876) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Camaragibe tem 2 mamografos fixos e atende os municipios:
+
+Camaragibe (12908/12908) 
+Carpina (608/6702) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Camocim de São Félix tem 1 mamografos fixos e atende os municipios:
+
+Barra de Guabiraba (621/824) 
+Bonito (2570/2570) 
+Camocim de São Félix (1372/1372) 
+Sairé (717/717) 
+São Joaquim do Monte (1478/1478) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Caruaru tem 4 mamografos fixos e atende os municipios:
+
+Caruaru (25716/25716) 
+São Caitano (1316/2388) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Catende tem 1 mamografos fixos e atende os municipios:
+
+Agrestina (105/1745) 
+Água Preta (433/2095) 
+Catende (2786/2786) 
+Jaqueira (659/659) 
+Maraial (624/624) 
+Quipapá (1264/1537) 
+Xexéu (887/887) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Cupira tem 1 mamografos fixos e atende os municipios:
+
+Agrestina (1640/1745) 
+Belém de Maria (712/712) 
+Cupira (1688/1688) 
+Lagoa dos Gatos (1018/1018) 
+Panelas (1700/1700) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Garanhuns tem 2 mamografos fixos e atende os municipios:
+
+Caetés (1658/1658) 
+Garanhuns (10115/10115) 
+Paranatama (351/761) 
+São João (1392/1392) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Gravatá tem 1 mamografos fixos e atende os municipios:
+
+Chã Grande (377/1476) 
+Gravatá (6381/6381) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Igarassu tem 2 mamografos fixos e atende os municipios:
+
+Condado (1533/1894) 
+Goiana (2865/6030) 
+Igarassu (9118/9118) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Jaboatão dos Guararapes tem 9 mamografos fixos e atende os municipios:
+
+Ipojuca (2683/5396) 
+Jaboatão dos Guararapes (58139/58139) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Limoeiro tem 2 mamografos fixos e atende os municipios:
+
+Cumaru (33/742) 
+Feira Nova (1662/1662) 
+Glória do Goitá (2087/2087) 
+João Alfredo (627/2364) 
+Lagoa de Itaenga (1461/1461) 
+Limoeiro (4469/4469) 
+Machados (935/935) 
+Passira (2242/2242) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Nazaré da Mata tem 1 mamografos fixos e atende os municipios:
+
+Aliança (1440/2731) 
+Buenos Aires (928/928) 
+Nazaré da Mata (2768/2768) 
+Vicência (1622/2173) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Olinda tem 6 mamografos fixos e atende os municipios:
+
+Ilha de Itamaracá (1616/1616) 
+Itapissuma (209/1705) 
+Olinda (35008/35008) 
+Paudalho (3715/3842) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Ouricuri tem 1 mamografos fixos e atende os municipios:
+
+Bodocó (2279/2279) 
+Ouricuri (4123/4123) 
+Trindade (356/1648) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Palmares tem 1 mamografos fixos e atende os municipios:
+
+Água Preta (1662/2095) 
+Joaquim Nabuco (950/950) 
+Palmares (4146/4146) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Paulista tem 5 mamografos fixos e atende os municipios:
+
+Araçoiaba (1306/1306) 
+Goiana (3165/6030) 
+Paudalho (127/3842) 
+Paulista (29192/29192) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Pesqueira tem 1 mamografos fixos e atende os municipios:
+
+Alagoinha (1009/1009) 
+Pesqueira (4783/4783) 
+Poção (613/826) 
+Sanharó (353/1677) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Petrolina tem 4 mamografos fixos e atende os municipios:
+
+Lagoa Grande (1400/1400) 
+Petrolina (21179/21179) 
+Taxa de utilizacao 83.5269%
+
+-------------------------------------------------
+Recife tem 23 mamografos fixos e atende os municipios:
+
+Itapissuma (1496/1705) 
+Moreno (4773/4773) 
+Recife (149165/149165) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Riacho das Almas tem 1 mamografos fixos e atende os municipios:
+
+Bezerros (4787/4787) 
+Frei Miguelinho (548/1153) 
+Riacho das Almas (1423/1423) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Ribeirão tem 1 mamografos fixos e atende os municipios:
+
+Cortês (750/750) 
+Escada (59/4697) 
+Gameleira (1775/1775) 
+Primavera (899/899) 
+Ribeirão (3275/3275) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Salgueiro tem 1 mamografos fixos e atende os municipios:
+
+Parnamirim (995/1345) 
+Salgueiro (3948/3948) 
+Serrita (1171/1171) 
+Verdejante (644/644) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Santa Cruz do Capibaribe tem 1 mamografos fixos e atende os municipios:
+
+Santa Cruz do Capibaribe (5973/5973) 
+Toritama (785/2168) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+São Bento do Una tem 1 mamografos fixos e atende os municipios:
+
+Calçado (299/684) 
+Lajedo (2771/2771) 
+São Bento do Una (3688/3688) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+São Lourenço da Mata tem 2 mamografos fixos e atende os municipios:
+
+Carpina (5006/6702) 
+São Lourenço da Mata (8510/8510) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Serra Talhada tem 1 mamografos fixos e atende os municipios:
+
+Calumbi (424/424) 
+Santa Cruz da Baixa Verde (358/818) 
+Serra Talhada (5976/5976) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Surubim tem 1 mamografos fixos e atende os municipios:
+
+Casinhas (935/935) 
+Santa Maria do Cambucá (488/924) 
+Surubim (4783/4783) 
+Vertente do Lério (552/552) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Timbaúba tem 1 mamografos fixos e atende os municipios:
+
+Aliança (1291/2731) 
+Camutanga (585/585) 
+Ferreiros (876/876) 
+Timbaúba (4006/4006) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Vertentes tem 1 mamografos fixos e atende os municipios:
+
+Cumaru (649/742) 
+Frei Miguelinho (605/1153) 
+Salgadinho (515/780) 
+Santa Maria do Cambucá (436/924) 
+Taquaritinga do Norte (1844/1844) 
+Toritama (1383/2168) 
+Vertentes (1326/1326) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Vitória de Santo Antão tem 2 mamografos fixos e atende os municipios:
+
+Chã de Alegria (928/963) 
+Pombos (1899/1899) 
+Vitória de Santo Antão (10689/10689) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+
+Cobertura possivel 661957 exames
+
+
+
+Cobertura provavel de 644582.125034 exames
+
+Distância da rota realizada pela MMU 1 da sede de MMUs Caruaru: 446.548300
+Distância da rota realizada pela MMU 1 da sede de MMUs Garanhuns: 578.583900
+Distância da rota realizada pela MMU 1 da sede de MMUs Paulista: 436.159800
+Distância da rota realizada pela MMU 1 da sede de MMUs Petrolina: 714.113700
+Distância da rota realizada pela MMU 1 da sede de MMUs Recife: 307.898500
+Distância total: 2483.304200
+
+
+============================================================
+ROTAS DAS MMUs (exames realizados pela MMU / demanda do municipio)
+============================================================
+A MMU 1 do municipio Caruaru faz a seguinte rota:
+  Caruaru (base)
+  Brejo da Madre de Deus (2958/2958)
+  Jataúba (1092/1092)
+  Poção (213/826)
+  Venturosa (1108/1206)
+  Paranatama (410/761)
+  Jucati (666/666)
+  Tacaimbó (201/876)
+  Caruaru (base)
+Distância: 446.55 km  |  Utilizacao: 99.22% (capacidade efetiva: 6700.23)
+============================================================
+A MMU 1 do municipio Garanhuns faz a seguinte rota:
+  Garanhuns (base)
+  Capoeiras (1290/1290)
+  Canhotinho (1538/1538)
+  Rio Formoso (243/1418)
+  Barra de Guabiraba (203/824)
+  Quipapá (273/1537)
+  Correntes (1166/1166)
+  Lagoa do Ouro (607/871)
+  Palmeirina (484/484)
+  Angelim (713/713)
+  Garanhuns (base)
+Distância: 578.58 km  |  Utilizacao: 97.51% (capacidade efetiva: 6683.43)
+============================================================
+A MMU 1 do municipio Paulista faz a seguinte rota:
+  Paulista (base)
+  Vicência (551/2173)
+  Sirinhaém (2465/2465)
+  Amaraji (1406/1406)
+  Escada (1862/4697)
+  Paulista (base)
+Distância: 436.16 km  |  Utilizacao: 93.61% (capacidade efetiva: 6712.92)
+============================================================
+A MMU 1 do municipio Petrolina faz a seguinte rota:
+  Petrolina (base)
+  Orocó (862/862)
+  Parnamirim (350/1345)
+  Terra Nova (659/659)
+  Cabrobó (2021/2021)
+  Itacuruba (294/294)
+  Santa Maria da Boa Vista (2342/2342)
+  Petrolina (base)
+Distância: 714.11 km  |  Utilizacao: 97.63% (capacidade efetiva: 6686.39)
+============================================================
+A MMU 1 do municipio Recife faz a seguinte rota:
+  Recife (base)
+  Itambé (2444/2444)
+  São Vicente Férrer (1205/1205)
+  Macaparana (1798/1798)
+  Itaquitinga (1062/1062)
+  Recife (base)
+Distância: 307.90 km  |  Utilizacao: 96.84% (capacidade efetiva: 6721.47)
+============================================================
+
+SOLUCAO VIAVEL: todas as restricoes foram satisfeitas.
+

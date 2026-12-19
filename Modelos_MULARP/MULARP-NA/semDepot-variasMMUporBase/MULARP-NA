@@ -1,0 +1,1 @@
+./run instancias/ES.txt instancias/nomes-ES.txt --R 60 --distMax 180 --L 6  > resultados-MULARP-NA/resultadosES-MULARP-NA-semDepot-variasMMUporBase-6.txt

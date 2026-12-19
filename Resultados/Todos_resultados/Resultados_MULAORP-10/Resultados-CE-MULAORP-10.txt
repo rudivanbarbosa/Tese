@@ -1,0 +1,571 @@
+Version identifier: 20.1.0.0 | 2020-11-10 | 9bedb6d68
+CPXPARAM_Threads                                 1
+CPXPARAM_TimeLimit                               3600
+Found incumbent of value 422108.047699 after 0.04 sec. (19.23 ticks)
+Tried aggregator 2 times.
+MIP Presolve eliminated 149382 rows and 88299 columns.
+MIP Presolve modified 589 coefficients.
+Aggregator did 1423 substitutions.
+Reduced MIP has 13724 rows, 17790 columns, and 72212 nonzeros.
+Reduced MIP has 10113 binaries, 323 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.43 sec. (202.93 ticks)
+Probing fixed 165 vars, tightened 261 bounds.
+Probing changed sense of 13 constraints.
+Probing time = 0.65 sec. (233.27 ticks)
+Tried aggregator 1 time.
+Detecting symmetries...
+MIP Presolve eliminated 351 rows and 331 columns.
+MIP Presolve modified 362 coefficients.
+Reduced MIP has 13373 rows, 17459 columns, and 70698 nonzeros.
+Reduced MIP has 9915 binaries, 316 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.14 sec. (67.85 ticks)
+Probing time = 0.02 sec. (7.42 ticks)
+Clique table members: 47090.
+MIP emphasis: balance optimality and feasibility.
+MIP search method: dynamic search.
+Parallel mode: none, using 1 thread.
+Root relaxation solution time = 0.84 sec. (673.17 ticks)
+
+        Nodes                                         Cuts/
+   Node  Left     Objective  IInf  Best Integer    Best Bound    ItCnt     Gap
+
+*     0+    0                       422108.0477  2877734.6524           581.75%
+      0     0   545438.9491   212   422108.0477   545438.9491     3332   29.22%
+      0     0   540718.8249   179   422108.0477     Cuts: 216     6687   28.10%
+      0     0   535668.7933   342   422108.0477     Cuts: 192    11308   26.90%
+      0     0   534467.2362   365   422108.0477     Cuts: 135    15499   26.62%
+*     0+    0                       525634.5212   534467.2362             1.68%
+      0     0        cutoff         525634.5212   534467.2362    15499    1.68%
+      0     0   533478.1408   502   525634.5212     Cuts: 138    20114    1.49%
+      0     0   532914.3719   513   525634.5212     Cuts: 188    24480    1.38%
+      0     0   532354.6327   544   525634.5212     Cuts: 153    29119    1.28%
+      0     0   531878.6154   536   525634.5212     Cuts: 151    34543    1.19%
+      0     0   531694.3056   489   525634.5212     Cuts: 144    39447    1.15%
+      0     0   531500.4015   510   525634.5212     Cuts: 128    44981    1.12%
+      0     0   531282.7049   555   525634.5212     Cuts: 128    50059    1.07%
+      0     0   531129.9762   553   525634.5212     Cuts: 124    54330    1.05%
+      0     0   531035.9658   573   525634.5212     Cuts: 123    58802    1.03%
+      0     0   530982.9323   547   525634.5212     Cuts: 132    65562    1.02%
+      0     0   530924.8791   505   525634.5212     Cuts: 129    71761    1.01%
+      0     0   530895.8560   487   525634.5212     Cuts: 123    78507    1.00%
+*     0+    0                       526894.6103   530895.8560             0.76%
+      0     0        cutoff         526894.6103   530895.8560    78507    0.76%
+      0     0   530805.2281   547   526894.6103     Cuts: 131    83876    0.74%
+      0     0   530762.8220   540   526894.6103     Cuts: 125    90211    0.73%
+      0     0   530726.4271   389   526894.6103      Cuts: 33    95700    0.73%
+      0     0   530688.3333   417   526894.6103      Cuts: 55    99551    0.72%
+      0     2   530688.3333   287   526894.6103   530688.1393    99551    0.72%
+Elapsed time = 76.38 sec. (51376.22 ticks, tree = 0.01 MB, solutions = 3)
+      1     3   530683.5567   283   526894.6103   530687.7163   100919    0.72%
+      2     4   530621.6232   281   526894.6103   530683.4976   106011    0.72%
+      3     5   530679.9616   329   526894.6103   530683.3394   109497    0.72%
+      6     8   530653.5417   263   526894.6103   530674.5416   114358    0.72%
+      8    10   530662.3966   270   526894.6103   530674.5416   117452    0.72%
+      9    11   530655.5828   251   526894.6103   530674.5416   117457    0.72%
+     11    13   530379.9838   266   526894.6103   530674.5416   119382    0.72%
+     13    15   530163.0071   236   526894.6103   530674.5416   122095    0.72%
+     19    21   530143.0474   222   526894.6103   530674.5416   127014    0.72%
+     30    32   529772.0580   143   526894.6103   530674.5416   134944    0.72%
+Elapsed time = 89.74 sec. (60163.35 ticks, tree = 0.66 MB, solutions = 3)
+     79    79   527862.6531   122   526894.6103   530674.5416   145883    0.72%
+     80    80   528977.7567    91   526894.6103   530674.5416   145888    0.72%
+    128   114   527580.4854    80   526894.6103   530674.5416   157618    0.72%
+*   163+   95                       528262.2929   530674.5416             0.46%
+    163    97   530649.1496   312   528262.2929   530669.3293   168451    0.46%
+    179   113   530610.4189   266   528262.2929   530669.3293   179985    0.46%
+    201   135   530014.1358   168   528262.2929   530669.3293   193689    0.46%
+    236   170   529067.2306   117   528262.2929   530669.3293   208434    0.46%
+    255   185   530665.3097   354   528262.2929   530666.7181   231304    0.46%
+    257   187   530632.0951   366   528262.2929   530666.7181   233879    0.46%
+    272   202   530553.9368   286   528262.2929   530666.7181   242026    0.46%
+Elapsed time = 116.08 sec. (78187.16 ticks, tree = 4.18 MB, solutions = 4)
+    291   221   529918.9202   180   528262.2929   530666.7181   253894    0.46%
+    316   240   530647.6886   265   528262.2929   530662.7205   267472    0.45%
+    333   257   530526.0231   241   528262.2929   530662.7205   278313    0.45%
+    357   281   530314.7217   180   528262.2929   530662.7205   290933    0.45%
+    394   310   530494.5314   323   528262.2929   530662.3966   301153    0.45%
+    411   327   530387.3718   215   528262.2929   530662.3966   313906    0.45%
+    441   357   529920.2228   203   528262.2929   530662.3966   324280    0.45%
+    481   393   530628.1708   253   528262.2929   530662.3966   337574    0.45%
+
+Performing restart 1
+
+Repeating presolve.
+Tried aggregator 1 time.
+MIP Presolve eliminated 9 rows and 13 columns.
+MIP Presolve modified 15334 coefficients.
+Reduced MIP has 13364 rows, 17446 columns, and 65932 nonzeros.
+Reduced MIP has 9904 binaries, 314 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.31 sec. (140.11 ticks)
+Tried aggregator 1 time.
+MIP Presolve modified 52 coefficients.
+Reduced MIP has 13364 rows, 17446 columns, and 65932 nonzeros.
+Reduced MIP has 9904 binaries, 314 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.24 sec. (113.22 ticks)
+Represolve time = 1.29 sec. (482.03 ticks)
+    486     0   530641.4493   175   528262.2929      Cuts: 63   358940    0.45%
+    486     0   530545.8528   226   528262.2929      Cuts: 72   362753    0.43%
+    486     0   530491.7360   247   528262.2929      Cuts: 81   368188    0.42%
+    486     0   530443.7804   285   528262.2929     Cuts: 100   372630    0.41%
+    486     0   530389.3998   314   528262.2929     Cuts: 127   376823    0.40%
+    486     0   530364.1132   350   528262.2929     Cuts: 111   387881    0.40%
+    486     0   530338.5377   297   528262.2929     Cuts: 109   398236    0.39%
+    486     0   530307.2441   352   528262.2929     Cuts: 119   402801    0.39%
+    486     0   530280.8550   317   528262.2929     Cuts: 122   409214    0.38%
+*   486+    0                       528967.9706   530280.8550             0.25%
+*   486+    0                       529037.1067   530280.8550             0.24%
+*   486+    0                       529170.0885   530280.8550             0.21%
+*   486+    0                       529558.9645   530280.8550             0.14%
+    486     0        cutoff         529558.9645   530280.8550   409214    0.14%
+    486     0   530258.3756   333   529558.9645     Cuts: 117   419467    0.13%
+    486     0   530235.6987   372   529558.9645     Cuts: 110   424720    0.13%
+    486     0   530197.4423   381   529558.9645     Cuts: 112   430248    0.12%
+    486     0   530161.8143   370   529558.9645     Cuts: 117   438830    0.11%
+    486     0   530143.2567   335   529558.9645     Cuts: 112   444609    0.11%
+    486     0   530121.6427   304   529558.9645     Cuts: 106   452297    0.11%
+    486     0   530107.7221   363   529558.9645     Cuts: 104   463521    0.10%
+    486     0   530103.0219   225   529558.9645      Cuts: 27   465950    0.10%
+    486     0   530091.8649   272   529558.9645      Cuts: 82   469570    0.10%
+    486     0   530085.0628   261   529558.9645      Cuts: 57   477016    0.10%
+    486     0   530083.3937   247   529558.9645      Cuts: 49   484400    0.10%
+    486     2   530083.3937   220   529558.9645   530083.3294   484400    0.10%
+    488     4   530079.1324   203   529558.9645   530081.5697   487179    0.10%
+Elapsed time = 260.48 sec. (175507.89 ticks, tree = 0.02 MB, solutions = 8)
+    491     7   530044.3839   190   529558.9645   530081.5697   487315    0.10%
+    494    10   530004.9982   170   529558.9645   530081.5697   488138    0.10%
+    498    14   529889.7790    87   529558.9645   530081.5697   493304    0.10%
+    499    15   529862.7601   113   529558.9645   530081.5697   497250    0.10%
+    500    16   529794.9123   130   529558.9645   530081.5697   504324    0.10%
+    503    18   529809.8160   127   529558.9645   530081.5697   511561    0.10%
+    505    20   529788.7394    89   529558.9645   530081.5697   515433    0.10%
+    508    21   529552.1364    99   529558.9645   530081.5697   517861    0.10%
+    509    22   529805.6466    73   529558.9645   530081.5697   519620    0.10%
+    512    25   529801.1869    96   529558.9645   530081.5697   521638    0.10%
+Elapsed time = 282.95 sec. (191216.68 ticks, tree = 0.50 MB, solutions = 8)
+    514    26   529699.3385    75   529558.9645   530081.5697   524080    0.10%
+    520    27  -1.00000e+75    51   529558.9645   530081.5697   526072    0.10%
+    521    28   530079.0557   233   529558.9645   530078.9134   527077    0.10%
+    523    30   529992.3235   214   529558.9645   530058.2775   530209    0.09%
+    525    32   529965.5137   202   529558.9645   530058.2775   536292    0.09%
+    527    34   529960.2252   187   529558.9645   530058.2775   536766    0.09%
+    533    39   529912.9638   188   529558.9645   530058.2775   539955    0.09%
+    537    41   529628.5117   141   529558.9645   530058.2775   544460    0.09%
+    541    41   530056.2026   208   529558.9645   530050.6408   547717    0.09%
+    543    43   529999.0650   184   529558.9645   530050.6408   555816    0.09%
+Elapsed time = 307.15 sec. (208910.68 ticks, tree = 0.65 MB, solutions = 8)
+    546    46   529995.0568   181   529558.9645   530050.6408   556033    0.09%
+    552    52   529986.2566   140   529558.9645   530050.6408   558448    0.09%
+    556    56   529969.6235   120   529558.9645   530050.6408   559200    0.09%
+    573    67   530024.4994   222   529558.9645   530025.7567   561480    0.09%
+    575    69   529985.5288   234   529558.9645   530025.7567   563320    0.09%
+    582    75   529803.0943   178   529558.9645   530025.7567   563856    0.09%
+    584    75   529966.5781   192   529558.9645   530024.8063   566666    0.09%
+    590    81   529921.6035   128   529558.9645   530024.8063   567009    0.09%
+    605    92   529697.4118   101   529558.9645   530024.8063   567540    0.09%
+    624   105   529964.0930   231   529558.9645   530023.3938   577910    0.09%
+Elapsed time = 361.35 sec. (248505.50 ticks, tree = 4.36 MB, solutions = 8)
+    629   109   529935.4163   212   529558.9645   530023.3938   577946    0.09%
+    632   111   529930.5727   176   529558.9645   530023.3938   579227    0.09%
+    636   113   529738.4322   180   529558.9645   530023.3938   580574    0.09%
+    641   115   530017.0170   214   529558.9645   530022.1557   581139    0.09%
+    651   123   529929.1941   152   529558.9645   530022.1557   584612    0.09%
+    652   124   529923.1830   127   529558.9645   530022.1557   587912    0.09%
+    659   131   529897.4326   131   529558.9645   530022.1557   588469    0.09%
+    666   138   529880.3496   147   529558.9645   530022.1557   589480    0.09%
+    676   148   529867.5473   119   529558.9645   530022.1557   590376    0.09%
+    682   154   529852.2218   122   529558.9645   530022.1557   593557    0.09%
+Elapsed time = 390.13 sec. (269993.24 ticks, tree = 10.09 MB, solutions = 8)
+*   686+   90                       529871.7862   530022.1557             0.03%
+    686    89   529871.7862     0   529871.7862   530022.1557   595883    0.03%
+    687    89   530005.1688   196   529871.7862   530016.8729   597522    0.03%
+    703    97   530009.6376   214   529871.7862   530015.3490   598517    0.03%
+    735   123   530007.3280   179   529871.7862   530012.7350   604209    0.03%
+    745   132   529988.7876   154   529871.7862   530012.7350   607441    0.03%
+    748   135   529985.0664    91   529871.7862   530012.7350   611270    0.03%
+    765   147   530005.3897   161   529871.7862   530009.6274   612647    0.03%
+    769   151   529937.8978   179   529871.7862   530009.6274   616907    0.03%
+    777   156   529915.7548    94   529871.7862   530009.6274   619249    0.03%
+    784   159   530003.2593   184   529871.7862   530009.5535   621101    0.03%
+Elapsed time = 435.91 sec. (303311.50 ticks, tree = 13.71 MB, solutions = 9)
+*   786+  136                       529889.7862   530009.5535             0.02%
+    793   144   529986.0915   139   529889.7862   530009.5535   623220    0.02%
+    799   150   529975.4401    55   529889.7862   530009.5535   625515    0.02%
+    804   155   529969.5537    43   529889.7862   530009.5535   627731    0.02%
+    809   156   529969.6989   185   529889.7862   530009.3501   631381    0.02%
+    815   161   529938.2225   128   529889.7862   530009.3501   632688    0.02%
+    820   161   529989.5248   180   529889.7862   530005.8416   635685    0.02%
+    828   163   529990.4224   155   529889.7862   530003.8331   636575    0.02%
+    846   178   529916.0506    80   529889.7862   530003.8331   638399    0.02%
+    875   194   529920.8062    55   529889.7862   530003.7456   640211    0.02%
+    881   192   529998.8423   167   529889.7862   530002.5991   640369    0.02%
+Elapsed time = 462.41 sec. (322251.76 ticks, tree = 16.43 MB, solutions = 10)
+    895   202   529916.2141    70   529889.7862   530002.5991   643834    0.02%
+    906   209   529990.8866    99   529889.7862   530002.0981   646879    0.02%
+    926   223   530000.7555    86   529889.7862   530001.7200   649681    0.02%
+    938   232   529947.7258    94   529889.7862   530001.7200   651880    0.02%
+    947   235   529948.2252   101   529889.7862   530001.1980   654841    0.02%
+    951   239   529914.3214   109   529889.7862   530001.1980   657494    0.02%
+    953   241   529900.6892   117   529889.7862   530001.1980   660724    0.02%
+    956   239   529954.1445   173   529889.7862   530001.1181   662485    0.02%
+    963   242   529893.8046   124   529889.7862   530001.1181   664690    0.02%
+    982   248   529987.0894   113   529889.7862   530000.4420   675051    0.02%
+Elapsed time = 499.22 sec. (348762.97 ticks, tree = 21.45 MB, solutions = 10)
+   1002   255   529991.7609    87   529889.7862   529999.2524   682143    0.02%
+   1012   262   529974.7888    93   529889.7862   529999.2524   693359    0.02%
+   1019   265   529958.2442    73   529889.7862   529999.2524   702683    0.02%
+   1024   269   529957.0732    47   529889.7862   529999.2524   710713    0.02%
+   1030   275   529957.0732    53   529889.7862   529999.2524   717846    0.02%
+   1043   288   529957.0732    59   529889.7862   529999.2524   727101    0.02%
+   1051   296   529957.0732    76   529889.7862   529999.2524   738123    0.02%
+   1061   306   529957.0732    44   529889.7862   529999.2524   746728    0.02%
+   1073   318   529957.0732    51   529889.7862   529999.2524   757275    0.02%
+   1093   338   529957.0732    37   529889.7862   529999.2524   764104    0.02%
+Elapsed time = 565.73 sec. (395697.47 ticks, tree = 28.45 MB, solutions = 10)
+   1110   355   529957.0732    33   529889.7862   529999.2524   774568    0.02%
+   1122   367   529957.0732    23   529889.7862   529999.2524   787606    0.02%
+   1128   373   529957.0732    44   529889.7862   529999.2524   798462    0.02%
+   1138   383   529957.0732    28   529889.7862   529999.2524   817995    0.02%
+   1144   389   529957.0732    21   529889.7862   529999.2524   831849    0.02%
+   1147   392   529957.0732    16   529889.7862   529999.2524   843393    0.02%
+   1152   397   529957.0732    21   529889.7862   529999.2524   858561    0.02%
+   1156   401   529957.0732    18   529889.7862   529999.2524   873259    0.02%
+   1163   408   529957.0732    26   529889.7862   529999.2524   887841    0.02%
+   1170   415   529957.0732    26   529889.7862   529999.2524   897095    0.02%
+Elapsed time = 625.89 sec. (438256.26 ticks, tree = 33.38 MB, solutions = 10)
+   1179   424   529957.0732    33   529889.7862   529999.2524   910586    0.02%
+   1196   441   529957.0732    21   529889.7862   529999.2524   933894    0.02%
+   1200   445   529957.0732    16   529889.7862   529999.2524   947115    0.02%
+   1206   451   529957.0732    11   529889.7862   529999.2524   968511    0.02%
+   1210   455   529957.0732    19   529889.7862   529999.2524   983953    0.02%
+   1214   459   529957.0732     8   529889.7862   529999.2524  1008464    0.02%
+   1220   465   529957.0732     2   529889.7862   529999.2524  1028504    0.02%
+*  1221   110      integral     0   529957.0732   529999.2524  1031786    0.01%
+
+Clique cuts applied:  32
+Cover cuts applied:  7
+Implied bound cuts applied:  500
+Flow cuts applied:  270
+Mixed integer rounding cuts applied:  364
+Zero-half cuts applied:  51
+Gomory fractional cuts applied:  23
+
+Root node processing (before b&c):
+  Real time             =   75.99 sec. (51216.29 ticks)
+Sequential b&c:
+  Real time             =  594.09 sec. (419895.33 ticks)
+                          ------------
+Total (root+branch&cut) =  670.08 sec. (471111.62 ticks)
+
+Demanda total do estado:  647693
+Demanda provavelmente atendida = 529957
+Demanda maxima possivel de atender = 544115
+Demanda atendida pelos mamografos fixos = 482651
+Demanda atendida pelas MMUs = 47306
+-------------------------------------------------------------
+Acaraú tem 1 mamografos alocados e atende as seguintes cidades: 
+Acaraú(3685)
+Cruz(1625)
+Marco(1394)
+Taxa de utilizacao: 99%
+Distancia total ate a sede: 47
+Distancia media: 24
+-------------------------------------------------------------
+Aquiraz tem 1 mamografos alocados e atende as seguintes cidades: 
+Aquiraz(5119)
+Pindoretama(1402)
+Taxa de utilizacao: 96%
+Distancia total ate a sede: 21
+Distancia media: 21
+-------------------------------------------------------------
+Aracati tem 1 mamografos alocados e atende as seguintes cidades: 
+Aracati(5226)
+Icapuí(1377)
+Taxa de utilizacao: 98%
+Distancia total ate a sede: 55
+Distancia media: 55
+-------------------------------------------------------------
+Baturité tem 1 mamografos alocados e atende as seguintes cidades: 
+Aracoiaba(1825)
+Aratuba(720)
+Baturité(2362)
+Guaramiranga(318)
+Mulungu(713)
+Pacoti(785)
+Taxa de utilizacao: 99%
+Distancia total ate a sede: 119
+Distancia media: 24
+-------------------------------------------------------------
+Brejo Santo tem 1 mamografos alocados e atende as seguintes cidades: 
+Abaiara(763)
+Brejo Santo(3280)
+Porteiras(1027)
+Taxa de utilizacao: 75%
+Distancia total ate a sede: 54
+Distancia media: 27
+-------------------------------------------------------------
+Camocim tem 1 mamografos alocados e atende as seguintes cidades: 
+Barroquinha(960)
+Camocim(4121)
+Chaval(841)
+Martinópole(688)
+Taxa de utilizacao: 98%
+Distancia total ate a sede: 137
+Distancia media: 46
+-------------------------------------------------------------
+Canindé tem 1 mamografos alocados e atende as seguintes cidades: 
+Canindé(5128)
+Caridade(1398)
+Taxa de utilizacao: 97%
+Distancia total ate a sede: 23
+Distancia media: 23
+-------------------------------------------------------------
+Cascavel tem 1 mamografos alocados e atende as seguintes cidades: 
+Cascavel(5164)
+Taxa de utilizacao: 76%
+Distancia total ate a sede: 0
+Distancia media: 0
+-------------------------------------------------------------
+Caucaia tem 5 mamografos alocados e atende as seguintes cidades: 
+Caucaia(25492)
+Pacatuba(5296)
+São Gonçalo do Amarante(3002)
+Taxa de utilizacao: 100%
+Distancia total ate a sede: 79
+Distancia media: 39
+-------------------------------------------------------------
+Crateús tem 1 mamografos alocados e atende as seguintes cidades: 
+Crateús(5814)
+Ipaporanga(888)
+Taxa de utilizacao: 99%
+Distancia total ate a sede: 35
+Distancia media: 35
+-------------------------------------------------------------
+Fortaleza tem 32 mamografos alocados e atende as seguintes cidades: 
+Fortaleza(213692)
+Itaitinga(2190)
+Taxa de utilizacao: 100%
+Distancia total ate a sede: 33
+Distancia media: 33
+-------------------------------------------------------------
+Icó tem 1 mamografos alocados e atende as seguintes cidades: 
+Icó(5022)
+Ipaumirim(900)
+Umari(601)
+Taxa de utilizacao: 97%
+Distancia total ate a sede: 101
+Distancia media: 51
+-------------------------------------------------------------
+Iguatu tem 2 mamografos alocados e atende as seguintes cidades: 
+Acopiara(3991)
+Iguatu(7785)
+Taxa de utilizacao: 87%
+Distancia total ate a sede: 40
+Distancia media: 40
+-------------------------------------------------------------
+Ipueiras tem 1 mamografos alocados e atende as seguintes cidades: 
+Ipueiras(2805)
+Nova Russas(2475)
+Taxa de utilizacao: 78%
+Distancia total ate a sede: 31
+Distancia media: 31
+-------------------------------------------------------------
+Itapajé tem 1 mamografos alocados e atende as seguintes cidades: 
+Apuiarés(988)
+Irauçuba(1427)
+Itapajé(3156)
+Tejuçuoca(1051)
+Taxa de utilizacao: 98%
+Distancia total ate a sede: 122
+Distancia media: 41
+-------------------------------------------------------------
+Itapipoca tem 2 mamografos alocados e atende as seguintes cidades: 
+Itapipoca(7496)
+Taxa de utilizacao: 55%
+Distancia total ate a sede: 0
+Distancia media: 0
+-------------------------------------------------------------
+Juazeiro do Norte tem 5 mamografos alocados e atende as seguintes cidades: 
+Caririaçu(1894)
+Crato(9445)
+Juazeiro do Norte(18121)
+Taxa de utilizacao: 87%
+Distancia total ate a sede: 44
+Distancia media: 22
+-------------------------------------------------------------
+Lavras da Mangabeira tem 1 mamografos alocados e atende as seguintes cidades: 
+Aurora(1761)
+Baixio(455)
+Cedro(1907)
+Granjeiro(358)
+Lavras da Mangabeira(2274)
+Taxa de utilizacao: 100%
+Distancia total ate a sede: 143
+Distancia media: 36
+-------------------------------------------------------------
+Limoeiro do Norte tem 1 mamografos alocados e atende as seguintes cidades: 
+Limoeiro do Norte(4652)
+Quixeré(1392)
+São João do Jaguaribe(698)
+Taxa de utilizacao: 100%
+Distancia total ate a sede: 50
+Distancia media: 25
+-------------------------------------------------------------
+Maracanaú tem 4 mamografos alocados e atende as seguintes cidades: 
+Guaiúba(1570)
+Maracanaú(16106)
+Maranguape(8524)
+Palmácia(824)
+Taxa de utilizacao: 100%
+Distancia total ate a sede: 89
+Distancia media: 30
+-------------------------------------------------------------
+Mauriti tem 1 mamografos alocados e atende as seguintes cidades: 
+Barro(1664)
+Mauriti(3055)
+Milagres(1980)
+Taxa de utilizacao: 99%
+Distancia total ate a sede: 65
+Distancia media: 33
+-------------------------------------------------------------
+Pacajus tem 1 mamografos alocados e atende as seguintes cidades: 
+Chorozinho(1297)
+Pacajus(4409)
+Taxa de utilizacao: 84%
+Distancia total ate a sede: 15
+Distancia media: 15
+-------------------------------------------------------------
+Quixadá tem 1 mamografos alocados e atende as seguintes cidades: 
+Choró(835)
+Quixadá(5819)
+Taxa de utilizacao: 98%
+Distancia total ate a sede: 27
+Distancia media: 27
+-------------------------------------------------------------
+Russas tem 1 mamografos alocados e atende as seguintes cidades: 
+Itaiçaba(633)
+Palhano(692)
+Russas(5399)
+Taxa de utilizacao: 99%
+Distancia total ate a sede: 85
+Distancia media: 43
+-------------------------------------------------------------
+Sobral tem 2 mamografos alocados e atende as seguintes cidades: 
+Sobral(13363)
+Taxa de utilizacao: 99%
+Distancia total ate a sede: 0
+Distancia media: 0
+-------------------------------------------------------------
+Tianguá tem 1 mamografos alocados e atende as seguintes cidades: 
+Tianguá(4497)
+Ubajara(2136)
+Taxa de utilizacao: 98%
+Distancia total ate a sede: 17
+Distancia media: 17
+-------------------------------------------------------------
+Varjota tem 1 mamografos alocados e atende as seguintes cidades: 
+Cariré(1314)
+Reriutaba(1304)
+Varjota(1238)
+Taxa de utilizacao: 57%
+Distancia total ate a sede: 43
+Distancia media: 22
+
+
+A carreta da cidade Aracati faz a seguinte rota: 
+
+Quiterianópolis(1573/1573)
+Ararendá(79/783)
+Catunda(145/746)
+Independência(976/1999)
+Milhã(1059/1059)
+Ibaretama(836/836)
+Ocara(899/1815)
+Banabuiú(1191/1191)
+Taxa de utilizacao da MMU: 100%
+Distancia da rota da MMU: 851
+-------------------------------------------
+A carreta da cidade Crateús faz a seguinte rota: 
+
+Potiretama(44/435)
+Ereré(523/523)
+Jaguaretama(784/1373)
+Solonópole(146/1460)
+Madalena(123/1229)
+Itatira(119/1183)
+Tamboril(189/1885)
+Pacujá(50/491)
+Monsenhor Tabosa(122/1213)
+Boa Viagem(426/3857)
+Novo Oriente(220/2197)
+Arneiroz(126/544)
+Aiuaba(117/1161)
+Altaneira(53/527)
+Missão Velha(223/2228)
+Várzea Alegre(3070/3070)
+Jaguaribe(423/2725)
+Taxa de utilizacao da MMU: 100%
+Distancia da rota da MMU: 1790
+-------------------------------------------
+A carreta da cidade Fortaleza faz a seguinte rota: 
+
+Tabuleiro do Norte(255/2546)
+Alto Santo(138/1152)
+Morada Nova(4808/4808)
+Capistrano(1148/1148)
+Horizonte(362/3616)
+General Sampaio(47/465)
+Taxa de utilizacao da MMU: 100%
+Distancia da rota da MMU: 507
+-------------------------------------------
+A carreta da cidade Iguatu faz a seguinte rota: 
+
+Tauá(1100/4381)
+Piquet Carneiro(125/1242)
+Quixeramobim(5457/5457)
+Paramoti(76/756)
+Taxa de utilizacao da MMU: 100%
+Distancia da rota da MMU: 383
+-------------------------------------------
+A carreta da cidade Juazeiro do Norte faz a seguinte rota: 
+
+Carnaubal(123/1223)
+Mucambo(115/1141)
+Moraújo(154/510)
+Bela Cruz(204/2038)
+Viçosa do Ceará(345/3444)
+Ibiapina(173/1730)
+Frecheirinha(90/896)
+Santa Quitéria(304/3033)
+Pentecoste(2527/2527)
+Eusébio(333/3322)
+Jaguaruana(2390/2390)
+Taxa de utilizacao da MMU: 100%
+Distancia da rota da MMU: 1133
+-------------------------------------------
+A carreta da cidade Quixadá faz a seguinte rota: 
+
+Parambu(2391/2391)
+Catarina(158/1575)
+Mombaça(307/3062)
+Senador Pompeu(1926/1926)
+Orós(179/1786)
+Pereiro(1025/1165)
+Jaguaribara(772/772)
+Taxa de utilizacao da MMU: 100%
+Distancia da rota da MMU: 579
+-------------------------------------------
+A carreta da cidade Sobral faz a seguinte rota: 
+
+Paracuru(238/2379)
+Itarema(2066/2066)
+Morrinhos(1229/1229)
+Uruoca(805/805)
+Coreaú(1474/1474)
+Senador Sá(432/432)
+Alcântaras(514/751)
+Taxa de utilizacao da MMU: 100%
+Distancia da rota da MMU: 444
+-------------------------------------------
+
+
+Distancia total das rotas: 5686

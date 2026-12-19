@@ -1,0 +1,446 @@
+
+=====================================================
+Executando modelo com L = 16
+=====================================================
+
+Version identifier: 20.1.0.0 | 2020-11-10 | 9bedb6d68
+CPXPARAM_TimeLimit                               10800
+Tried aggregator 2 times.
+MIP Presolve eliminated 1784901 rows and 882285 columns.
+MIP Presolve modified 686370 coefficients.
+Aggregator did 14577 substitutions.
+Reduced MIP has 1054523 rows, 707680 columns, and 3949352 nonzeros.
+Reduced MIP has 247412 binaries, 7354 generals, 0 SOSs, and 0 indicators.
+Presolve time = 13.88 sec. (7422.44 ticks)
+Probing time = 21.32 sec. (1168.28 ticks)
+Tried aggregator 1 time.
+Detecting symmetries...
+MIP Presolve modified 334 coefficients.
+Reduced MIP has 1054523 rows, 707680 columns, and 3949352 nonzeros.
+Reduced MIP has 247412 binaries, 7354 generals, 0 SOSs, and 0 indicators.
+Presolve time = 7.00 sec. (2647.86 ticks)
+Probing time = 9.63 sec. (890.16 ticks)
+Clique table members: 2565765.
+MIP emphasis: balance optimality and feasibility.
+MIP search method: dynamic search.
+Parallel mode: deterministic, using up to 32 threads.
+Root relaxation solution time = 38.88 sec. (20407.63 ticks)
+
+        Nodes                                         Cuts/
+   Node  Left     Objective  IInf  Best Integer    Best Bound    ItCnt     Gap
+
+*     0+    0                       232610.7114   1.19934e+07              --- 
+*     0+    0                       232778.6207   1.19934e+07              --- 
+*     0+    0                       232946.5300   1.19934e+07              --- 
+*     0+    0                       233114.4393   1.19934e+07              --- 
+*     0+    0                       233282.3486   1.19934e+07              --- 
+*     0+    0                       233450.2579   1.19934e+07              --- 
+*     0+    0                       233618.1672   1.19934e+07              --- 
+*     0+    0                       233786.0765   1.19934e+07              --- 
+*     0+    0                       233953.9858   1.19934e+07              --- 
+      0     0   313013.0000   408   233953.9858   313013.0000    98402   33.79%
+      0     0   313013.0000   869   233953.9858     Cuts: 392   175461   33.79%
+      0     0   313013.0000  1067   233953.9858     Cuts: 690   269115   33.79%
+Heuristic still looking.
+*     0+    0                       294935.0820   313013.0000             6.13%
+*     0+    0                       295372.7761   313013.0000             5.97%
+Detecting symmetries...
+      0     2   313013.0000  1067   295372.7761   313013.0000   269115    5.97%
+Elapsed time = 1060.35 sec. (638763.01 ticks, tree = 0.02 MB, solutions = 11)
+      1     3   313013.0000  1049   295372.7761   313013.0000   269390    5.97%
+      2     4   313013.0000   807   295372.7761   313013.0000   323141    5.97%
+*     3+    1                       302435.8924   313013.0000             3.50%
+      3     3   313013.0000   749   302435.8924   313013.0000   348106    3.50%
+      4     5   313013.0000   599   302435.8924   313013.0000   404316    3.50%
+*     5+    2                       304174.0664   313013.0000             2.91%
+      5     6   313013.0000   742   304174.0664   313013.0000   469605    2.91%
+      6     8   313013.0000   732   304174.0664   313013.0000   554939    2.91%
+      7     4   313013.0000   504   304174.0664   313013.0000   337078    2.91%
+      8     9   313013.0000   796   304174.0664   313013.0000   569141    2.91%
+      9    11   313013.0000   794   304174.0664   313013.0000   655890    2.91%
+     10    12   313013.0000   792   304174.0664   313013.0000   655953    2.91%
+Elapsed time = 1928.35 sec. (961074.41 ticks, tree = 0.31 MB, solutions = 13)
+     12    10   313013.0000   470   304174.0664   313013.0000   759048    2.91%
+     13    14   313013.0000   801   304174.0664   313013.0000   657048    2.91%
+     14    16   313013.0000   791   304174.0664   313013.0000   797327    2.91%
+     15    17   313013.0000   860   304174.0664   313013.0000   799559    2.91%
+     16    18   313013.0000   848   304174.0664   313013.0000   800795    2.91%
+     17    19   313013.0000   852   304174.0664   313013.0000   803332    2.91%
+     20    22   313013.0000   507   304174.0664   313013.0000   808278    2.91%
+     22    24   313013.0000   502   304174.0664   313013.0000   809076    2.91%
+     23    25   313013.0000   505   304174.0664   313013.0000   812560    2.91%
+     25    27   313013.0000   480   304174.0664   313013.0000   822854    2.91%
+Elapsed time = 2168.70 sec. (999145.10 ticks, tree = 0.31 MB, solutions = 13)
+     26    21   313013.0000   795   304174.0664   313013.0000   845105    2.91%
+     28    30   313013.0000   451   304174.0664   313013.0000   896682    2.91%
+     30    32   313013.0000   788   304174.0664   313013.0000   910717    2.91%
+*    32+    8                       306548.2298   313013.0000             2.11%
+*    32+    9                       306921.9283   313013.0000             1.98%
+     32    34   313013.0000   436   306921.9283   313013.0000   921397    1.98%
+     34    36   313013.0000   757   306921.9283   313013.0000   928339    1.98%
+     35    35   313013.0000   472   306921.9283   313013.0000   931965    1.98%
+     37    37   313013.0000   462   306921.9283   313013.0000   932311    1.98%
+     39    37   313013.0000   742   306921.9283   313013.0000   939141    1.98%
+     41    38   313013.0000   724   306921.9283   313013.0000   946485    1.98%
+     42    39   313013.0000   723   306921.9283   313013.0000   946486    1.98%
+Elapsed time = 2497.24 sec. (1028596.12 ticks, tree = 1.62 MB, solutions = 14)
+     43    39   313013.0000   447   306921.9283   313013.0000   960794    1.98%
+     44    40   313013.0000   453   306921.9283   313013.0000   961199    1.98%
+     45    40   313013.0000   712   306921.9283   313013.0000   948563    1.98%
+     47    42   313013.0000   714   306921.9283   313013.0000   950802    1.98%
+     48    43   313013.0000   705   306921.9283   313013.0000   951602    1.98%
+     50    44   313013.0000   735   306921.9283   313013.0000   953275    1.98%
+     52    39   313013.0000   386   306921.9283   313013.0000  1098840    1.98%
+     56    47   313013.0000   717   306921.9283   313013.0000   957476    1.98%
+     61    48   313013.0000   687   306921.9283   313013.0000   960741    1.98%
+*    63+    7                       313013.0000   313013.0000             0.00%
+     63    44   313013.0000   373   313013.0000   313013.0000  1106911    0.00%
+Elapsed time = 2654.70 sec. (1044622.92 ticks, tree = 2.63 MB, solutions = 15)
+     64    45   313013.0000   369   313013.0000   313013.0000  1107277    0.00%
+     65    46   313013.0000   370   313013.0000   313013.0000  1107598    0.00%
+     67    47   313013.0000   372   313013.0000   313013.0000  1108151    0.00%
+     71    48   313013.0000   370   313013.0000   313013.0000  1108827    0.00%
+     73    25   313013.0000   480   313013.0000   313013.0000   810386    0.00%
+     75    51   313013.0000   368   313013.0000   313013.0000  1118020    0.00%
+     76    52   313013.0000   363   313013.0000   313013.0000  1120690    0.00%
+     78    12   313013.0000   735   313013.0000   313013.0000   658119    0.00%
+     80    24   313013.0000   504   313013.0000   313013.0000   810301    0.00%
+     81    38   313013.0000   615   313013.0000   313013.0000  1123879    0.00%
+Elapsed time = 2739.62 sec. (1065218.05 ticks, tree = 0.63 MB, solutions = 29)
+     83    40   313013.0000   608   313013.0000   313013.0000  1124250    0.00%
+     84    41   313013.0000   624   313013.0000   313013.0000  1125788    0.00%
+     85    42   313013.0000   561   313013.0000   313013.0000  1131945    0.00%
+     87    28   313013.0000   471   313013.0000   313013.0000   827012    0.00%
+     88    17   313013.0000   819   313013.0000   313013.0000   807235    0.00%
+     90    27   313013.0000   475   313013.0000   313013.0000   813271    0.00%
+     91     5   313013.0000   616   313013.0000   313013.0000   378783    0.00%
+     92    19   313013.0000   844   313013.0000   313013.0000   803765    0.00%
+     93    13   313013.0000   795   313013.0000   313013.0000   657135    0.00%
+     94    20   313013.0000   852   313013.0000   313013.0000   803489    0.00%
+Elapsed time = 2818.16 sec. (1093738.64 ticks, tree = 0.02 MB, solutions = 39)
+     95    21   313013.0000   846   313013.0000   313013.0000   806941    0.00%
+     97     8   313013.0000   745   313013.0000   313013.0000   555344    0.00%
+     98    18   313013.0000   803   313013.0000   313013.0000   803190    0.00%
+     99    16   313013.0000   794   313013.0000   313013.0000   794004    0.00%
+    100    14   313013.0000   790   313013.0000   313013.0000   661588    0.00%
+    102    15   313013.0000   535   313013.0000   313013.0000   854635    0.00%
+    103     7   313013.0000   753   313013.0000   313013.0000   550744    0.00%
+    104     6   313013.0000  1042   313013.0000   313013.0000   485657    0.00%
+    105    29   313013.0000   799   313013.0000   313013.0000   872502    0.00%
+    106    32   313013.0000   801   313013.0000   313013.0000   909946    0.00%
+Elapsed time = 3156.02 sec. (1314247.59 ticks, tree = 0.02 MB, solutions = 60)
+    107    31   313013.0000   430   313013.0000   313013.0000   930458    0.00%
+    108    30   313013.0000   428   313013.0000   313013.0000   916023    0.00%
+
+Clique cuts applied:  26
+Cover cuts applied:  30
+Implied bound cuts applied:  168
+Flow cuts applied:  98
+Mixed integer rounding cuts applied:  85
+Zero-half cuts applied:  56
+Lift and project cuts applied:  1
+Gomory fractional cuts applied:  12
+
+Root node processing (before b&c):
+  Real time             = 1020.67 sec. (616627.16 ticks)
+Parallel b&c, 32 threads:
+  Real time             = 2147.28 sec. (794744.18 ticks)
+  Sync time (average)   = 1062.84 sec.
+  Wait time (average)   =    0.00 sec.
+                          ------------
+Total (root+branch&cut) = 3167.95 sec. (1411371.34 ticks)
+Demanda total do estado:  313013
+Capacidade de atendimento = 270320
+Demanda provavelmente atendida = 313013.000000
+Demanda maxima possivel de atender = 313013
+
+2 mamografo(s) adquirido(s) e localizado(s) no municipio Aracruz como mamografo(s) fixo(s)
+1 mamografo(s) adquirido(s) e localizado(s) no municipio Cachoeiro de Itapemirim como MMU(s)
+2 mamografo(s) adquirido(s) e localizado(s) no municipio Guarapari como MMU(s)
+6 mamografo(s) adquirido(s) e localizado(s) no municipio Linhares como MMU(s)
+2 mamografo(s) adquirido(s) e localizado(s) no municipio São Mateus como MMU(s)
+3 mamografo(s) adquirido(s) e localizado(s) no municipio Vitória como MMU(s)
+-------------------------------------------------------------
+Aracruz tem 2 mamografos alocados e atende aos seguintes municipios: 
+Aracruz (7155/7155)
+Taxa de utilizacao: 52.937260%
+Distancia total ate a sede: 0.000000
+Distancia media: 0
+-------------------------------------------------------------
+Cachoeiro de Itapemirim tem 3 mamografos alocados e atende aos seguintes municipios: 
+Cachoeiro de Itapemirim (16810/16810)
+Taxa de utilizacao: 82.914077%
+Distancia total ate a sede: 0.000000
+Distancia media: 0
+-------------------------------------------------------------
+Cariacica tem 5 mamografos alocados e atende aos seguintes municipios: 
+Cariacica (28642/28642)
+Taxa de utilizacao: 84.764723%
+Distancia total ate a sede: 0.000000
+Distancia media: 0
+-------------------------------------------------------------
+Colatina tem 2 mamografos alocados e atende aos seguintes municipios: 
+Colatina (10763/10763)
+Taxa de utilizacao: 79.631548%
+Distancia total ate a sede: 0.000000
+Distancia media: 0
+-------------------------------------------------------------
+Guarapari tem 2 mamografos alocados e atende aos seguintes municipios: 
+Guarapari (10447/10447)
+Taxa de utilizacao: 77.293578%
+Distancia total ate a sede: 0.000000
+Distancia media: 0
+-------------------------------------------------------------
+Linhares tem 2 mamografos alocados e atende aos seguintes municipios: 
+Linhares (11612/11612)
+Taxa de utilizacao: 85.912992%
+Distancia total ate a sede: 0.000000
+Distancia media: 0
+-------------------------------------------------------------
+São Mateus tem 2 mamografos alocados e atende aos seguintes municipios: 
+São Mateus (9759/9759)
+Taxa de utilizacao: 72.203315%
+Distancia total ate a sede: 0.000000
+Distancia media: 0
+-------------------------------------------------------------
+Serra tem 6 mamografos alocados e atende aos seguintes municipios: 
+Serra (37037/37037)
+Taxa de utilizacao: 91.341127%
+Distancia total ate a sede: 0.000000
+Distancia media: 0
+-------------------------------------------------------------
+Vila Velha tem 7 mamografos alocados e atende aos seguintes municipios: 
+Vila Velha (41881/41881)
+Taxa de utilizacao: 88.532110%
+Distancia total ate a sede: 0.000000
+Distancia media: 0
+-------------------------------------------------------------
+Vitória tem 5 mamografos alocados e atende aos seguintes municipios: 
+Vitória (31996/31996)
+Taxa de utilizacao: 94.690737%
+Distancia total ate a sede: 0.000000
+Distancia media: 0
+
+
+
+Distância da rota realizada pela MMU 1 da sede de MMUs Cachoeiro de Itapemirim: 1362.137300
+Distância da rota realizada pela MMU 2 da sede de MMUs Cachoeiro de Itapemirim: 1076.548000
+Distância da rota realizada pela MMU 1 da sede de MMUs Colatina: 1166.459800
+Distância da rota realizada pela MMU 1 da sede de MMUs Guarapari: 648.952900
+Distância da rota realizada pela MMU 2 da sede de MMUs Guarapari: 637.141400
+Distância da rota realizada pela MMU 3 da sede de MMUs Guarapari: 1020.316300
+Distância da rota realizada pela MMU 1 da sede de MMUs Linhares: 625.780000
+Distância da rota realizada pela MMU 2 da sede de MMUs Linhares: 986.099500
+Distância da rota realizada pela MMU 3 da sede de MMUs Linhares: 986.119700
+Distância da rota realizada pela MMU 4 da sede de MMUs Linhares: 538.418200
+Distância da rota realizada pela MMU 5 da sede de MMUs Linhares: 936.879900
+Distância da rota realizada pela MMU 6 da sede de MMUs Linhares: 963.165000
+Distância da rota realizada pela MMU 7 da sede de MMUs Linhares: 955.045000
+Distância da rota realizada pela MMU 1 da sede de MMUs São Mateus: 552.777000
+Distância da rota realizada pela MMU 2 da sede de MMUs São Mateus: 1310.427400
+Distância da rota realizada pela MMU 3 da sede de MMUs São Mateus: 1126.246000
+Distância da rota realizada pela MMU 1 da sede de MMUs Vitória: 531.050500
+Distância da rota realizada pela MMU 2 da sede de MMUs Vitória: 663.488500
+Distância da rota realizada pela MMU 3 da sede de MMUs Vitória: 1013.935200
+Distância da rota realizada pela MMU 4 da sede de MMUs Vitória: 606.871300
+Distância total: 17707.859375
+
+
+============================================================
+ROTAS DAS MMUs (exames realizados pela MMU / demanda do municipio)
+============================================================
+A MMU 1 do municipio Cachoeiro de Itapemirim faz a seguinte rota:
+  Cachoeiro de Itapemirim (base)
+  Ecoporanga (1787/1787)
+  Jaguaré (1999/1999)
+  Santa Leopoldina (96/954)
+  Atílio Vivácqua (884/884)
+  Conceição do Castelo (96/959)
+  Baixo Guandu (1781/2540)
+  Cachoeiro de Itapemirim (base)
+Distância: 1362.14 km  |  Utilizacao: 98.30%
+------------------------------------------------------------
+A MMU 2 do municipio Cachoeiro de Itapemirim faz a seguinte rota:
+  Cachoeiro de Itapemirim (base)
+  Boa Esperança (1122/1122)
+  Vila Valério (1024/1024)
+  São Roque do Canaã (1014/1014)
+  Itarana (902/902)
+  Rio Novo do Sul (925/925)
+  Jerônimo Monteiro (847/1059)
+  Bom Jesus do Norte (83/830)
+  Cachoeiro de Itapemirim (base)
+Distância: 1076.55 km  |  Utilizacao: 87.56%
+============================================================
+A MMU 1 do municipio Colatina faz a seguinte rota:
+  Colatina (base)
+  Castelo (314/3140)
+  Guaçuí (2243/2493)
+  Marataízes (3171/3171)
+  Santa Leopoldina (96/954)
+  Rio Bananal (144/1432)
+  Pinheiros (183/1827)
+  Mucurici (396/440)
+  Colatina (base)
+Distância: 1166.46 km  |  Utilizacao: 96.88%
+============================================================
+A MMU 1 do municipio Guarapari faz a seguinte rota:
+  Guarapari (base)
+  Conceição do Castelo (767/959)
+  Afonso Cláudio (2166/2407)
+  Marechal Floriano (1284/1284)
+  Irupi (933/933)
+  Guarapari (base)
+Distância: 648.95 km  |  Utilizacao: 76.21%
+------------------------------------------------------------
+A MMU 2 do municipio Guarapari faz a seguinte rota:
+  Guarapari (base)
+  Itaguaçu (1272/1272)
+  Fundão (1485/1650)
+  Governador Lindenberg (920/920)
+  Guarapari (base)
+Distância: 637.14 km  |  Utilizacao: 54.41%
+------------------------------------------------------------
+A MMU 3 do municipio Guarapari faz a seguinte rota:
+  Guarapari (base)
+  Barra de São Francisco (3422/3422)
+  São Gabriel da Palha (289/2885)
+  Água Doce do Norte (836/836)
+  Ponto Belo (560/623)
+  Guarapari (base)
+Distância: 1020.32 km  |  Utilizacao: 75.57%
+============================================================
+A MMU 1 do municipio Linhares faz a seguinte rota:
+  Linhares (base)
+  Jerônimo Monteiro (106/1059)
+  Viana (5485/5485)
+  Linhares (base)
+Distância: 625.78 km  |  Utilizacao: 82.73%
+------------------------------------------------------------
+A MMU 2 do municipio Linhares faz a seguinte rota:
+  Linhares (base)
+  Pinheiros (1644/1827)
+  Ponto Belo (63/623)
+  Águia Branca (640/712)
+  João Neiva (1438/1438)
+  Santa Leopoldina (96/954)
+  Ibatiba (1866/1866)
+  Linhares (base)
+Distância: 986.10 km  |  Utilizacao: 85.04%
+------------------------------------------------------------
+A MMU 3 do municipio Linhares faz a seguinte rota:
+  Linhares (base)
+  Rio Bananal (1288/1432)
+  Santa Teresa (1996/1996)
+  Brejetuba (752/752)
+  Alfredo Chaves (1261/1261)
+  Domingos Martins (759/2633)
+  Alegre (252/2516)
+  Linhares (base)
+Distância: 986.12 km  |  Utilizacao: 93.34%
+------------------------------------------------------------
+A MMU 4 do municipio Linhares faz a seguinte rota:
+  Linhares (base)
+  Conceição da Barra (2091/2091)
+  São Gabriel da Palha (2596/2885)
+  Mantenópolis (1179/1179)
+  Linhares (base)
+Distância: 538.42 km  |  Utilizacao: 86.80%
+------------------------------------------------------------
+A MMU 5 do municipio Linhares faz a seguinte rota:
+  Linhares (base)
+  Anchieta (2234/2234)
+  Castelo (2826/3140)
+  Venda Nova do Imigrante (197/1965)
+  Apiacá (609/609)
+  Guaçuí (250/2493)
+  Linhares (base)
+Distância: 936.88 km  |  Utilizacao: 90.50%
+------------------------------------------------------------
+A MMU 6 do municipio Linhares faz a seguinte rota:
+  Linhares (base)
+  São José do Calçado (900/900)
+  Iconha (1064/1183)
+  Piúma (1639/1822)
+  Muqui (1263/1263)
+  Linhares (base)
+Distância: 963.16 km  |  Utilizacao: 72.00%
+------------------------------------------------------------
+A MMU 7 do municipio Linhares faz a seguinte rota:
+  Linhares (base)
+  Itapemirim (2594/2594)
+  Fundão (165/1650)
+  Águia Branca (72/712)
+  Vila Pavão (659/659)
+  Mucurici (44/440)
+  Montanha (1445/1445)
+  Linhares (base)
+Distância: 955.05 km  |  Utilizacao: 73.68%
+============================================================
+A MMU 1 do municipio São Mateus faz a seguinte rota:
+  São Mateus (base)
+  Marilândia (1129/1129)
+  Santa Leopoldina (96/954)
+  São Domingos do Norte (650/650)
+  São Mateus (base)
+Distância: 552.78 km  |  Utilizacao: 27.74%
+------------------------------------------------------------
+A MMU 2 do municipio São Mateus faz a seguinte rota:
+  São Mateus (base)
+  Dores do Rio Preto (438/487)
+  Bom Jesus do Norte (747/830)
+  Venda Nova do Imigrante (1768/1965)
+  Afonso Cláudio (241/2407)
+  Alto Rio Novo (636/636)
+  Santa Maria de Jetibá (2814/2814)
+  São Mateus (base)
+Distância: 1310.43 km  |  Utilizacao: 98.31%
+------------------------------------------------------------
+A MMU 3 do municipio São Mateus faz a seguinte rota:
+  São Mateus (base)
+  Divino de São Lourenço (322/322)
+  Piúma (183/1822)
+  Santa Leopoldina (570/954)
+  Ibiraçu (986/986)
+  Laranja da Terra (97/964)
+  São Mateus (base)
+Distância: 1126.25 km  |  Utilizacao: 31.93%
+============================================================
+A MMU 1 do municipio Vitória faz a seguinte rota:
+  Vitória (base)
+  Domingos Martins (1874/2633)
+  Conceição do Castelo (96/959)
+  Alegre (2264/2516)
+  Jerônimo Monteiro (106/1059)
+  Iúna (2111/2111)
+  Vitória (base)
+Distância: 531.05 km  |  Utilizacao: 95.46%
+------------------------------------------------------------
+A MMU 2 do municipio Vitória faz a seguinte rota:
+  Vitória (base)
+  Dores do Rio Preto (49/487)
+  Muniz Freire (1295/1295)
+  Mimoso do Sul (2212/2212)
+  Vargem Alta (1566/1566)
+  Iconha (119/1183)
+  Vitória (base)
+Distância: 663.49 km  |  Utilizacao: 77.55%
+------------------------------------------------------------
+A MMU 3 do municipio Vitória faz a seguinte rota:
+  Vitória (base)
+  Presidente Kennedy (844/844)
+  Ibitirama (608/608)
+  Laranja da Terra (867/964)
+  Baixo Guandu (759/2540)
+  Sooretama (1679/1679)
+  Pancas (1665/1665)
+  Vitória (base)
+Distância: 1013.94 km  |  Utilizacao: 95.03%
+------------------------------------------------------------
+A MMU 4 do municipio Vitória faz a seguinte rota:
+  Vitória (base)
+  Pedro Canário (1670/1670)
+  Nova Venécia (3936/3936)
+  Vitória (base)
+Distância: 606.87 km  |  Utilizacao: 82.95%
+============================================================

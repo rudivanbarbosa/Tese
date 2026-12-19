@@ -1,0 +1,1074 @@
+Version identifier: 20.1.0.0 | 2020-11-10 | 9bedb6d68
+CPXPARAM_Threads                                 1
+CPXPARAM_TimeLimit                               3600
+Tried aggregator 3 times.
+MIP Presolve eliminated 5062298 rows and 2503404 columns.
+MIP Presolve modified 21186 coefficients.
+Aggregator did 8903 substitutions.
+Reduced MIP has 691726 rows, 460513 columns, and 2594223 nonzeros.
+Reduced MIP has 156209 binaries, 5328 generals, 0 SOSs, and 0 indicators.
+Presolve time = 14.33 sec. (7246.18 ticks)
+Found incumbent of value 495199.293152 after 20.35 sec. (10542.81 ticks)
+Probing fixed 0 vars, tightened 120 bounds.
+Probing time = 1.79 sec. (790.07 ticks)
+Tried aggregator 1 time.
+Detecting symmetries...
+MIP Presolve eliminated 73 rows and 64 columns.
+MIP Presolve modified 477 coefficients.
+Reduced MIP has 691653 rows, 460449 columns, and 2594073 nonzeros.
+Reduced MIP has 156145 binaries, 5328 generals, 0 SOSs, and 0 indicators.
+Presolve time = 5.27 sec. (2442.99 ticks)
+Probing fixed 0 vars, tightened 649 bounds.
+Probing time = 2.41 sec. (1275.64 ticks)
+Clique table members: 121169.
+MIP emphasis: balance optimality and feasibility.
+MIP search method: dynamic search.
+Parallel mode: none, using 1 thread.
+Root relaxation solution time = 1100.75 sec. (678625.25 ticks)
+
+        Nodes                                         Cuts/
+   Node  Left     Objective  IInf  Best Integer    Best Bound    ItCnt     Gap
+
+*     0+    0                       495199.2932  8174566.6545              --- 
+      0     0  1058565.7843   742   495199.2932  1058565.7843   137429  113.77%
+      0     0  1031652.5650   844   495199.2932     Cuts: 881   239164  108.33%
+      0     0  1030731.9940   976   495199.2932     Cuts: 324   259068  108.14%
+      0     0  1030656.0210  1091   495199.2932     Cuts: 227   292661  108.13%
+*     0+    0                      1018567.8593  1030656.0210             1.19%
+      0     0        cutoff        1018567.8593  1030656.0210   292661    1.19%
+      0     0  1030645.7277  1057  1018567.8593     Cuts: 190   306637    1.19%
+
+Clique cuts applied:  23
+Implied bound cuts applied:  440
+Flow cuts applied:  211
+Mixed integer rounding cuts applied:  462
+Zero-half cuts applied:  97
+Gomory fractional cuts applied:  118
+
+Root node processing (before b&c):
+  Real time             = 3600.35 sec. (2750979.79 ticks)
+Sequential b&c:
+  Real time             =    0.00 sec. (0.00 ticks)
+                          ------------
+Total (root+branch&cut) = 3600.35 sec. (2750979.79 ticks)
+Demanda total do estado:  1075917
+Capacidade de atendimento = 1175892
+Demanda provavelmente atendida = 1018567.859276
+Demanda maxima possivel de atender = 1061532
+
+-------------------------------------------------------------
+Alagoinhas tem 2.000000 mamografos alocados e atende as seguintes municipios: 
+Alagoinhas(11996.000000/11996.000000)
+Araçás(247.000000/694.000000)
+Aramari(771.000000/771.000000)
+Inhambupe(2.000000/2441.000000)
+Itanagra(354.000000/354.000000)
+Pedrão(144.000000/524.000000)
+Taxa de utilizacao: 99.985203%
+Distancia total ate a sede: 169.745102
+Distancia media: 33.949020
+-------------------------------------------------------------
+Alcobaça tem 1.000000 mamografos alocados e atende as seguintes municipios: 
+Alcobaça(1373.000000/1373.000000)
+Caravelas(1401.000000/1401.000000)
+Prado(1895.000000/1895.000000)
+Taxa de utilizacao: 69.088488%
+Distancia total ate a sede: 59.131599
+Distancia media: 29.565800
+-------------------------------------------------------------
+Amargosa tem 1.000000 mamografos alocados e atende as seguintes municipios: 
+Amargosa(2760.000000/2760.000000)
+Elísio Medrado(663.000000/663.000000)
+Milagres(772.000000/772.000000)
+São Miguel das Matas(804.000000/804.000000)
+Taxa de utilizacao: 73.971589%
+Distancia total ate a sede: 92.843399
+Distancia media: 30.947800
+-------------------------------------------------------------
+Anagé tem 1.000000 mamografos alocados e atende as seguintes municipios: 
+Anagé(1723.000000/1723.000000)
+Aracatu(817.000000/973.000000)
+Caraíbas(651.000000/651.000000)
+Maetinga(188.000000/188.000000)
+Taxa de utilizacao: 50.000000%
+Distancia total ate a sede: 129.186203
+Distancia media: 43.062069
+-------------------------------------------------------------
+Araci tem 1.000000 mamografos alocados e atende as seguintes municipios: 
+Araci(3380.000000/3380.000000)
+Barrocas(920.000000/923.000000)
+Teofilândia(1432.000000/1432.000000)
+Tucano(1023.000000/3549.000000)
+Taxa de utilizacao: 99.955608%
+Distancia total ate a sede: 101.789398
+Distancia media: 33.929798
+-------------------------------------------------------------
+Barra da Estiva tem 1.000000 mamografos alocados e atende as seguintes municipios: 
+Barra da Estiva(1173.000000/1173.000000)
+Contendas do Sincorá(287.000000/319.000000)
+Ibicoara(813.000000/813.000000)
+Ituaçu(1376.000000/1376.000000)
+Jussiape(545.000000/545.000000)
+Tanhaçu(1557.000000/1557.000000)
+Taxa de utilizacao: 85.099142%
+Distancia total ate a sede: 215.953690
+Distancia media: 43.190739
+-------------------------------------------------------------
+Barreiras tem 2.000000 mamografos alocados e atende as seguintes municipios: 
+Angical(922.000000/922.000000)
+Barreiras(9517.000000/9517.000000)
+Catolândia(246.000000/246.000000)
+Riachão das Neves(1240.000000/1436.000000)
+São Desidério(1591.000000/1591.000000)
+Taxa de utilizacao: 100.000000%
+Distancia total ate a sede: 165.644592
+Distancia media: 41.411148
+-------------------------------------------------------------
+Bom Jesus da Lapa tem 1.000000 mamografos alocados e atende as seguintes municipios: 
+Bom Jesus da Lapa(4265.000000/4265.000000)
+Sítio do Mato(733.000000/733.000000)
+Taxa de utilizacao: 73.956792%
+Distancia total ate a sede: 48.129601
+Distancia media: 48.129601
+-------------------------------------------------------------
+Bonito tem 1.000000 mamografos alocados e atende as seguintes municipios: 
+Bonito(939.000000/939.000000)
+Mulungu do Morro(651.000000/651.000000)
+Souto Soares(1025.000000/1025.000000)
+Utinga(1227.000000/1227.000000)
+Wagner(587.000000/587.000000)
+Taxa de utilizacao: 65.537141%
+Distancia total ate a sede: 186.556595
+Distancia media: 46.639149
+-------------------------------------------------------------
+Brumado tem 1.000000 mamografos alocados e atende as seguintes municipios: 
+Aracatu(156.000000/973.000000)
+Brumado(5209.000000/5209.000000)
+Malhada de Pedras(584.000000/584.000000)
+Taxa de utilizacao: 88.029003%
+Distancia total ate a sede: 75.577995
+Distancia media: 37.788998
+-------------------------------------------------------------
+Caculé tem 1.000000 mamografos alocados e atende as seguintes municipios: 
+Caculé(1727.000000/1727.000000)
+Guajeru(504.000000/504.000000)
+Ibiassucê(680.000000/680.000000)
+Rio do Antônio(1135.000000/1135.000000)
+Taxa de utilizacao: 59.869784%
+Distancia total ate a sede: 87.878998
+Distancia media: 29.292999
+-------------------------------------------------------------
+Caetité tem 1.000000 mamografos alocados e atende as seguintes municipios: 
+Caetité(3604.000000/3604.000000)
+Lagoa Real(993.000000/993.000000)
+Taxa de utilizacao: 68.023084%
+Distancia total ate a sede: 59.665199
+Distancia media: 59.665199
+-------------------------------------------------------------
+Camacan tem 1.000000 mamografos alocados e atende as seguintes municipios: 
+Arataca(577.000000/577.000000)
+Camacan(2082.000000/2082.000000)
+Itaju do Colônia(446.000000/446.000000)
+Jussari(434.000000/434.000000)
+Mascote(911.000000/911.000000)
+Pau Brasil(604.000000/604.000000)
+Santa Luzia(833.000000/833.000000)
+São José da Vitória(404.000000/404.000000)
+Taxa de utilizacao: 93.089672%
+Distancia total ate a sede: 253.705109
+Distancia media: 36.243587
+-------------------------------------------------------------
+Camaçari tem 3.000000 mamografos alocados e atende as seguintes municipios: 
+Camaçari(20122.000000/20122.000000)
+Simões Filho(3.000000/8773.000000)
+Taxa de utilizacao: 99.265069%
+Distancia total ate a sede: 24.065800
+Distancia media: 24.065800
+-------------------------------------------------------------
+Camamu tem 1.000000 mamografos alocados e atende as seguintes municipios: 
+Camamu(1945.000000/1945.000000)
+Igrapiúna(679.000000/679.000000)
+Itacaré(1392.000000/1392.000000)
+Ituberá(1665.000000/1829.000000)
+Maraú(1077.000000/1077.000000)
+Taxa de utilizacao: 100.000000%
+Distancia total ate a sede: 155.527695
+Distancia media: 38.881924
+-------------------------------------------------------------
+Campo Formoso tem 1.000000 mamografos alocados e atende as seguintes municipios: 
+Antônio Gonçalves(789.000000/789.000000)
+Campo Formoso(4576.000000/4576.000000)
+Jaguarari(1360.000000/2297.000000)
+Pindobaçu(33.000000/1289.000000)
+Taxa de utilizacao: 100.000000%
+Distancia total ate a sede: 96.670799
+Distancia media: 32.223598
+-------------------------------------------------------------
+Canavieiras tem 1.000000 mamografos alocados e atende as seguintes municipios: 
+Canavieiras(2178.000000/2178.000000)
+Una(1222.000000/1222.000000)
+Taxa de utilizacao: 50.310743%
+Distancia total ate a sede: 56.936298
+Distancia media: 56.936298
+-------------------------------------------------------------
+Candeias tem 1.000000 mamografos alocados e atende as seguintes municipios: 
+Candeias(6433.000000/6433.000000)
+Madre de Deus(325.000000/1635.000000)
+Taxa de utilizacao: 100.000000%
+Distancia total ate a sede: 13.049600
+Distancia media: 13.049600
+-------------------------------------------------------------
+Candiba tem 1.000000 mamografos alocados e atende as seguintes municipios: 
+Candiba(1082.000000/1082.000000)
+Palmas de Monte Alto(1559.000000/1559.000000)
+Pindaí(1176.000000/1176.000000)
+Sebastião Laranjeiras(801.000000/801.000000)
+Taxa de utilizacao: 68.333827%
+Distancia total ate a sede: 97.252296
+Distancia media: 32.417431
+-------------------------------------------------------------
+Cansanção tem 1.000000 mamografos alocados e atende as seguintes municipios: 
+Cansanção(2205.000000/2205.000000)
+Itiúba(163.000000/2224.000000)
+Monte Santo(3.000000/3127.000000)
+Nordestina(822.000000/822.000000)
+Queimadas(1757.000000/1757.000000)
+Quijingue(1808.000000/1808.000000)
+Taxa de utilizacao: 100.000000%
+Distancia total ate a sede: 190.670990
+Distancia media: 38.134197
+-------------------------------------------------------------
+Capim Grosso tem 1.000000 mamografos alocados e atende as seguintes municipios: 
+Capim Grosso(2027.000000/2027.000000)
+Gavião(373.000000/373.000000)
+Quixabeira(668.000000/668.000000)
+São José do Jacuípe(754.000000/754.000000)
+Taxa de utilizacao: 56.555194%
+Distancia total ate a sede: 64.927101
+Distancia media: 21.642366
+-------------------------------------------------------------
+Carinhanha tem 1.000000 mamografos alocados e atende as seguintes municipios: 
+Carinhanha(1703.000000/1703.000000)
+Feira da Mata(410.000000/410.000000)
+Iuiu(693.000000/693.000000)
+Malhada(967.000000/967.000000)
+Taxa de utilizacao: 55.830127%
+Distancia total ate a sede: 111.942101
+Distancia media: 37.314034
+-------------------------------------------------------------
+Casa Nova tem 1.000000 mamografos alocados e atende as seguintes municipios: 
+Casa Nova(4224.000000/4224.000000)
+Taxa de utilizacao: 62.503699%
+Distancia total ate a sede: 0.000000
+Distancia media: 0
+-------------------------------------------------------------
+Castro Alves tem 1.000000 mamografos alocados e atende as seguintes municipios: 
+Cabaceiras do Paraguaçu(820.000000/1096.000000)
+Castro Alves(1878.000000/1878.000000)
+Itatim(917.000000/917.000000)
+Rafael Jambeiro(1669.000000/1669.000000)
+Santa Terezinha(748.000000/748.000000)
+São Felipe(13.000000/1540.000000)
+Taxa de utilizacao: 89.449541%
+Distancia total ate a sede: 194.847702
+Distancia media: 38.969540
+-------------------------------------------------------------
+Catu tem 1.000000 mamografos alocados e atende as seguintes municipios: 
+Catu(4203.000000/4203.000000)
+Pojuca(2555.000000/2722.000000)
+Taxa de utilizacao: 100.000000%
+Distancia total ate a sede: 14.521200
+Distancia media: 14.521200
+-------------------------------------------------------------
+Cícero Dantas tem 1.000000 mamografos alocados e atende as seguintes municipios: 
+Antas(1131.000000/1391.000000)
+Banzaê(810.000000/810.000000)
+Cícero Dantas(2610.000000/2610.000000)
+Fátima(1273.000000/1273.000000)
+Heliópolis(934.000000/934.000000)
+Taxa de utilizacao: 100.000000%
+Distancia total ate a sede: 106.326401
+Distancia media: 26.581600
+-------------------------------------------------------------
+Conceição do Coité tem 1.000000 mamografos alocados e atende as seguintes municipios: 
+Barrocas(3.000000/923.000000)
+Candeal(577.000000/577.000000)
+Conceição do Coité(4472.000000/4472.000000)
+Taxa de utilizacao: 74.755845%
+Distancia total ate a sede: 70.488602
+Distancia media: 35.244301
+-------------------------------------------------------------
+Conceição do Jacuípe tem 1.000000 mamografos alocados e atende as seguintes municipios: 
+Amélia Rodrigues(1886.000000/1886.000000)
+Conceição do Jacuípe(2537.000000/2537.000000)
+Coração de Maria(1656.000000/1656.000000)
+Pedrão(3.000000/524.000000)
+Teodoro Sampaio(574.000000/574.000000)
+Taxa de utilizacao: 98.490678%
+Distancia total ate a sede: 83.657700
+Distancia media: 20.914425
+-------------------------------------------------------------
+Cruz das Almas tem 1.000000 mamografos alocados e atende as seguintes municipios: 
+Cabaceiras do Paraguaçu(276.000000/1096.000000)
+Cruz das Almas(5177.000000/5177.000000)
+Sapeaçu(1305.000000/1305.000000)
+Taxa de utilizacao: 100.000000%
+Distancia total ate a sede: 40.039700
+Distancia media: 20.019850
+-------------------------------------------------------------
+Entre Rios tem 1.000000 mamografos alocados e atende as seguintes municipios: 
+Araçás(447.000000/694.000000)
+Cardeal da Silva(523.000000/523.000000)
+Entre Rios(2606.000000/2606.000000)
+Inhambupe(2439.000000/2441.000000)
+Taxa de utilizacao: 89.005623%
+Distancia total ate a sede: 112.339401
+Distancia media: 37.446468
+-------------------------------------------------------------
+Esplanada tem 1.000000 mamografos alocados e atende as seguintes municipios: 
+Acajutiba(1016.000000/1016.000000)
+Aporá(1200.000000/1200.000000)
+Conde(1451.000000/1451.000000)
+Crisópolis(13.000000/1403.000000)
+Esplanada(2146.000000/2146.000000)
+Taxa de utilizacao: 86.208938%
+Distancia total ate a sede: 139.708405
+Distancia media: 34.927101
+-------------------------------------------------------------
+Euclides da Cunha tem 1.000000 mamografos alocados e atende as seguintes municipios: 
+Euclides da Cunha(4112.000000/4112.000000)
+Monte Santo(2646.000000/3127.000000)
+Taxa de utilizacao: 100.000000%
+Distancia total ate a sede: 37.615002
+Distancia media: 37.615002
+-------------------------------------------------------------
+Eunápolis tem 2.000000 mamografos alocados e atende as seguintes municipios: 
+Eunápolis(7403.000000/7403.000000)
+Guaratinga(1440.000000/1440.000000)
+Itabela(1709.000000/1709.000000)
+Itagimirim(529.000000/529.000000)
+Itapebi(714.000000/714.000000)
+Taxa de utilizacao: 87.266943%
+Distancia total ate a sede: 181.391602
+Distancia media: 45.347900
+-------------------------------------------------------------
+Feira de Santana tem 7.000000 mamografos alocados e atende as seguintes municipios: 
+Anguera(3.000000/844.000000)
+Feira de Santana(46659.000000/46659.000000)
+Santa Bárbara(3.000000/1452.000000)
+Taxa de utilizacao: 98.644992%
+Distancia total ate a sede: 76.562195
+Distancia media: 38.281097
+-------------------------------------------------------------
+Filadélfia tem 1.000000 mamografos alocados e atende as seguintes municipios: 
+Caldeirão Grande(867.000000/868.000000)
+Filadélfia(1089.000000/1089.000000)
+Itiúba(2061.000000/2224.000000)
+Pindobaçu(1256.000000/1289.000000)
+Ponto Novo(952.000000/952.000000)
+Saúde(533.000000/895.000000)
+Taxa de utilizacao: 100.000000%
+Distancia total ate a sede: 182.246201
+Distancia media: 36.449242
+-------------------------------------------------------------
+Gandu tem 1.000000 mamografos alocados e atende as seguintes municipios: 
+Apuarema(501.000000/501.000000)
+Gandu(2182.000000/2182.000000)
+Itamari(529.000000/529.000000)
+Nova Ibiá(401.000000/401.000000)
+Piraí do Norte(547.000000/547.000000)
+Presidente Tancredo Neves(701.000000/1546.000000)
+Teolândia(785.000000/785.000000)
+Wenceslau Guimarães(1112.000000/1112.000000)
+Taxa de utilizacao: 100.000000%
+Distancia total ate a sede: 187.458984
+Distancia media: 26.779856
+-------------------------------------------------------------
+Guanambi tem 1.000000 mamografos alocados e atende as seguintes municipios: 
+Guanambi(6594.000000/6594.000000)
+Matina(3.000000/745.000000)
+Taxa de utilizacao: 97.617638%
+Distancia total ate a sede: 41.196602
+Distancia media: 41.196602
+-------------------------------------------------------------
+Ibicaraí tem 1.000000 mamografos alocados e atende as seguintes municipios: 
+Almadina(434.000000/434.000000)
+Barro Preto(399.000000/399.000000)
+Buerarema(13.000000/1437.000000)
+Coaraci(1396.000000/1396.000000)
+Firmino Alves(370.000000/370.000000)
+Floresta Azul(744.000000/744.000000)
+Ibicaraí(1690.000000/1690.000000)
+Itapé(581.000000/581.000000)
+Santa Cruz da Vitória(412.000000/412.000000)
+Taxa de utilizacao: 89.360758%
+Distancia total ate a sede: 266.474091
+Distancia media: 33.309261
+-------------------------------------------------------------
+Ibititá tem 1.000000 mamografos alocados e atende as seguintes municipios: 
+Barra do Mendes(1011.000000/1011.000000)
+Barro Alto(965.000000/965.000000)
+Canarana(1774.000000/1774.000000)
+Ibipeba(1284.000000/1284.000000)
+Ibititá(1272.000000/1272.000000)
+Uibaí(452.000000/1094.000000)
+Taxa de utilizacao: 100.000000%
+Distancia total ate a sede: 164.878098
+Distancia media: 32.975620
+-------------------------------------------------------------
+Ilhéus tem 2.000000 mamografos alocados e atende as seguintes municipios: 
+Ilhéus(13122.000000/13122.000000)
+Uruçuca(394.000000/1342.000000)
+Taxa de utilizacao: 100.000000%
+Distancia total ate a sede: 41.065399
+Distancia media: 41.065399
+-------------------------------------------------------------
+Ipiaú tem 1.000000 mamografos alocados e atende as seguintes municipios: 
+Aiquara(95.000000/313.000000)
+Ibirataia(1157.000000/1157.000000)
+Ipiaú(3346.000000/3346.000000)
+Itagi(866.000000/907.000000)
+Itagibá(998.000000/998.000000)
+Jitaúna(296.000000/788.000000)
+Taxa de utilizacao: 100.000000%
+Distancia total ate a sede: 143.379608
+Distancia media: 28.675922
+-------------------------------------------------------------
+Ipirá tem 1.000000 mamografos alocados e atende as seguintes municipios: 
+Ipirá(4231.000000/4231.000000)
+Pintadas(753.000000/753.000000)
+Taxa de utilizacao: 73.749630%
+Distancia total ate a sede: 46.803600
+Distancia media: 46.803600
+-------------------------------------------------------------
+Irará tem 1.000000 mamografos alocados e atende as seguintes municipios: 
+Água Fria(1112.000000/1112.000000)
+Irará(2043.000000/2043.000000)
+Lamarão(575.000000/575.000000)
+Ouriçangas(535.000000/535.000000)
+Pedrão(377.000000/524.000000)
+Santa Bárbara(1449.000000/1452.000000)
+Santanópolis(667.000000/667.000000)
+Taxa de utilizacao: 100.000000%
+Distancia total ate a sede: 168.635986
+Distancia media: 28.105997
+-------------------------------------------------------------
+Irecê tem 1.000000 mamografos alocados e atende as seguintes municipios: 
+Irecê(5148.000000/5148.000000)
+Lapão(1610.000000/1805.000000)
+Taxa de utilizacao: 100.000000%
+Distancia total ate a sede: 11.574300
+Distancia media: 11.574300
+-------------------------------------------------------------
+Itaberaba tem 1.000000 mamografos alocados e atende as seguintes municipios: 
+Boa Vista do Tupim(182.000000/1246.000000)
+Iaçu(1729.000000/1729.000000)
+Itaberaba(4439.000000/4439.000000)
+Taxa de utilizacao: 93.962711%
+Distancia total ate a sede: 81.523300
+Distancia media: 40.761650
+-------------------------------------------------------------
+Itabuna tem 3.000000 mamografos alocados e atende as seguintes municipios: 
+Buerarema(942.000000/1437.000000)
+Itabuna(17767.000000/17767.000000)
+Itajuípe(1565.000000/1565.000000)
+Taxa de utilizacao: 100.000000%
+Distancia total ate a sede: 41.197399
+Distancia media: 20.598700
+-------------------------------------------------------------
+Itaeté tem 1.000000 mamografos alocados e atende as seguintes municipios: 
+Andaraí(795.000000/795.000000)
+Ibiquera(286.000000/286.000000)
+Iramaia(541.000000/541.000000)
+Itaeté(969.000000/969.000000)
+Marcionílio Souza(346.000000/679.000000)
+Nova Redenção(588.000000/588.000000)
+Taxa de utilizacao: 52.160402%
+Distancia total ate a sede: 248.975510
+Distancia media: 49.795101
+-------------------------------------------------------------
+Itaguaçu da Bahia tem 1.000000 mamografos alocados e atende as seguintes municipios: 
+Central(1261.000000/1264.000000)
+Itaguaçu da Bahia(808.000000/808.000000)
+Xique-Xique(2880.000000/2880.000000)
+Taxa de utilizacao: 73.231725%
+Distancia total ate a sede: 84.091202
+Distancia media: 42.045601
+-------------------------------------------------------------
+Itamaraju tem 1.000000 mamografos alocados e atende as seguintes municipios: 
+Itamaraju(4561.000000/4561.000000)
+Taxa de utilizacao: 67.490382%
+Distancia total ate a sede: 0.000000
+Distancia media: 0
+-------------------------------------------------------------
+Itapetinga tem 1.000000 mamografos alocados e atende as seguintes municipios: 
+Itambé(1522.000000/1522.000000)
+Itapetinga(4946.000000/4946.000000)
+Itororó(290.000000/1411.000000)
+Taxa de utilizacao: 100.000000%
+Distancia total ate a sede: 78.251503
+Distancia media: 39.125751
+-------------------------------------------------------------
+Jacaraci tem 1.000000 mamografos alocados e atende as seguintes municipios: 
+Jacaraci(1203.000000/1203.000000)
+Licínio de Almeida(941.000000/941.000000)
+Mortugaba(973.000000/973.000000)
+Urandi(1196.000000/1196.000000)
+Taxa de utilizacao: 63.820657%
+Distancia total ate a sede: 83.724701
+Distancia media: 27.908234
+-------------------------------------------------------------
+Jacobina tem 1.000000 mamografos alocados e atende as seguintes municipios: 
+Caém(585.000000/585.000000)
+Jacobina(5820.000000/5820.000000)
+Mirangaba(353.000000/1206.000000)
+Taxa de utilizacao: 100.000000%
+Distancia total ate a sede: 62.796200
+Distancia media: 31.398100
+-------------------------------------------------------------
+Jaguaquara tem 1.000000 mamografos alocados e atende as seguintes municipios: 
+Cravolândia(364.000000/364.000000)
+Irajuba(474.000000/474.000000)
+Itaquara(637.000000/637.000000)
+Itiruçu(690.000000/960.000000)
+Jaguaquara(3803.000000/3803.000000)
+Santa Inês(790.000000/790.000000)
+Taxa de utilizacao: 100.000000%
+Distancia total ate a sede: 154.051102
+Distancia media: 30.810221
+-------------------------------------------------------------
+Jequié tem 2.000000 mamografos alocados e atende as seguintes municipios: 
+Jequié(11898.000000/11898.000000)
+Jitaúna(492.000000/788.000000)
+Lafaiete Coutinho(292.000000/292.000000)
+Manoel Vitorino(834.000000/881.000000)
+Taxa de utilizacao: 100.000000%
+Distancia total ate a sede: 108.615799
+Distancia media: 36.205265
+-------------------------------------------------------------
+Jeremoabo tem 1.000000 mamografos alocados e atende as seguintes municipios: 
+Antas(260.000000/1391.000000)
+Jeremoabo(2734.000000/2734.000000)
+Novo Triunfo(935.000000/935.000000)
+Pedro Alexandre(896.000000/896.000000)
+Santa Brígida(824.000000/824.000000)
+Sítio do Quinto(698.000000/698.000000)
+Taxa de utilizacao: 93.918319%
+Distancia total ate a sede: 237.706100
+Distancia media: 47.541222
+-------------------------------------------------------------
+Juazeiro tem 3.000000 mamografos alocados e atende as seguintes municipios: 
+Juazeiro(14140.000000/14140.000000)
+Taxa de utilizacao: 69.744500%
+Distancia total ate a sede: 0.000000
+Distancia media: 0
+-------------------------------------------------------------
+Lauro de Freitas tem 3.000000 mamografos alocados e atende as seguintes municipios: 
+Lauro de Freitas(15315.000000/15315.000000)
+Simões Filho(4959.000000/8773.000000)
+Taxa de utilizacao: 100.000000%
+Distancia total ate a sede: 21.011400
+Distancia media: 21.011400
+-------------------------------------------------------------
+Livramento de Nossa Senhora tem 1.000000 mamografos alocados e atende as seguintes municipios: 
+Dom Basílio(835.000000/835.000000)
+Livramento de Nossa Senhora(3270.000000/3270.000000)
+Rio de Contas(1163.000000/1163.000000)
+Taxa de utilizacao: 77.952057%
+Distancia total ate a sede: 32.492001
+Distancia media: 16.246000
+-------------------------------------------------------------
+Luís Eduardo Magalhães tem 1.000000 mamografos alocados e atende as seguintes municipios: 
+Luís Eduardo Magalhães(3468.000000/3468.000000)
+Taxa de utilizacao: 51.316958%
+Distancia total ate a sede: 0.000000
+Distancia media: 0
+-------------------------------------------------------------
+Macajuba tem 1.000000 mamografos alocados e atende as seguintes municipios: 
+Baixa Grande(1446.000000/1446.000000)
+Macajuba(822.000000/822.000000)
+Ruy Barbosa(2192.000000/2192.000000)
+Taxa de utilizacao: 65.995857%
+Distancia total ate a sede: 61.149597
+Distancia media: 30.574799
+-------------------------------------------------------------
+Macaúbas tem 1.000000 mamografos alocados e atende as seguintes municipios: 
+Boquira(1522.000000/1522.000000)
+Ibipitanga(1062.000000/1062.000000)
+Macaúbas(3421.000000/3421.000000)
+Taxa de utilizacao: 88.857650%
+Distancia total ate a sede: 67.766502
+Distancia media: 33.883251
+-------------------------------------------------------------
+Maiquinique tem 1.000000 mamografos alocados e atende as seguintes municipios: 
+Itarantim(1329.000000/1329.000000)
+Macarani(1201.000000/1201.000000)
+Maiquinique(645.000000/645.000000)
+Potiraguá(478.000000/478.000000)
+Taxa de utilizacao: 54.054454%
+Distancia total ate a sede: 123.998695
+Distancia media: 41.332897
+-------------------------------------------------------------
+Maracás tem 1.000000 mamografos alocados e atende as seguintes municipios: 
+Itiruçu(270.000000/960.000000)
+Lajedo do Tabocal(594.000000/594.000000)
+Maracás(1591.000000/1591.000000)
+Marcionílio Souza(333.000000/679.000000)
+Planaltino(591.000000/591.000000)
+Taxa de utilizacao: 50.000000%
+Distancia total ate a sede: 155.102905
+Distancia media: 38.775726
+-------------------------------------------------------------
+Mata de São João tem 2.000000 mamografos alocados e atende as seguintes municipios: 
+Dias d'Ávila(5217.000000/5217.000000)
+Mata de São João(2903.000000/2903.000000)
+Pojuca(3.000000/2722.000000)
+Taxa de utilizacao: 60.099142%
+Distancia total ate a sede: 31.303600
+Distancia media: 15.651800
+-------------------------------------------------------------
+Medeiros Neto tem 1.000000 mamografos alocados e atende as seguintes municipios: 
+Ibirapuã(536.000000/536.000000)
+Itanhém(1504.000000/1504.000000)
+Lajedão(280.000000/280.000000)
+Medeiros Neto(1641.000000/1641.000000)
+Vereda(455.000000/455.000000)
+Taxa de utilizacao: 65.344777%
+Distancia total ate a sede: 146.753204
+Distancia media: 36.688301
+-------------------------------------------------------------
+Morro do Chapéu tem 1.000000 mamografos alocados e atende as seguintes municipios: 
+América Dourada(1026.000000/1026.000000)
+Cafarnaum(1138.000000/1138.000000)
+Morro do Chapéu(2299.000000/2299.000000)
+Várzea Nova(927.000000/927.000000)
+Taxa de utilizacao: 79.757325%
+Distancia total ate a sede: 124.425995
+Distancia media: 41.475330
+-------------------------------------------------------------
+Muritiba tem 1.000000 mamografos alocados e atende as seguintes municipios: 
+Governador Mangabeira(1164.000000/1504.000000)
+Maragogipe(2284.000000/2929.000000)
+Muritiba(2210.000000/2210.000000)
+São Félix(1100.000000/1100.000000)
+Taxa de utilizacao: 100.000000%
+Distancia total ate a sede: 33.524601
+Distancia media: 11.174867
+-------------------------------------------------------------
+Mutuípe tem 1.000000 mamografos alocados e atende as seguintes municipios: 
+Brejões(993.000000/993.000000)
+Jiquiriçá(955.000000/955.000000)
+Laje(1569.000000/1569.000000)
+Mutuípe(1623.000000/1623.000000)
+Ubaíra(1353.000000/1353.000000)
+Taxa de utilizacao: 96.078722%
+Distancia total ate a sede: 112.784698
+Distancia media: 28.196175
+-------------------------------------------------------------
+Nova Canaã tem 1.000000 mamografos alocados e atende as seguintes municipios: 
+Caatiba(367.000000/367.000000)
+Ibicuí(1113.000000/1113.000000)
+Iguaí(1779.000000/1779.000000)
+Itororó(1121.000000/1411.000000)
+Nova Canaã(1244.000000/1244.000000)
+Taxa de utilizacao: 83.219888%
+Distancia total ate a sede: 126.885201
+Distancia media: 31.721300
+-------------------------------------------------------------
+Nova Soure tem 1.000000 mamografos alocados e atende as seguintes municipios: 
+Cipó(1094.000000/1094.000000)
+Crisópolis(873.000000/1403.000000)
+Nova Soure(1833.000000/1833.000000)
+Olindina(1858.000000/1858.000000)
+Ribeira do Amparo(400.000000/935.000000)
+Sátiro Dias(700.000000/1046.000000)
+Taxa de utilizacao: 100.000000%
+Distancia total ate a sede: 164.274887
+Distancia media: 32.854977
+-------------------------------------------------------------
+Nova Viçosa tem 1.000000 mamografos alocados e atende as seguintes municipios: 
+Mucuri(2547.000000/2547.000000)
+Nova Viçosa(2786.000000/2786.000000)
+Taxa de utilizacao: 78.913880%
+Distancia total ate a sede: 31.143299
+Distancia media: 31.143299
+-------------------------------------------------------------
+Paramirim tem 1.000000 mamografos alocados e atende as seguintes municipios: 
+Érico Cardoso(752.000000/752.000000)
+Botuporã(776.000000/776.000000)
+Caturama(691.000000/691.000000)
+Paramirim(1571.000000/1571.000000)
+Rio do Pires(899.000000/899.000000)
+Tanque Novo(1208.000000/1208.000000)
+Taxa de utilizacao: 87.259544%
+Distancia total ate a sede: 161.423309
+Distancia media: 32.284660
+-------------------------------------------------------------
+Paripiranga tem 1.000000 mamografos alocados e atende as seguintes municipios: 
+Adustina(1153.000000/1153.000000)
+Coronel João Sá(969.000000/969.000000)
+Paripiranga(2005.000000/2005.000000)
+Taxa de utilizacao: 61.068363%
+Distancia total ate a sede: 97.513199
+Distancia media: 48.756599
+-------------------------------------------------------------
+Paulo Afonso tem 2.000000 mamografos alocados e atende as seguintes municipios: 
+Glória(1027.000000/1027.000000)
+Paulo Afonso(8709.000000/8709.000000)
+Santa Brígida(0.000000/824.000000)
+Taxa de utilizacao: 72.033146%
+Distancia total ate a sede: 71.278801
+Distancia media: 35.639400
+-------------------------------------------------------------
+Piripá tem 1.000000 mamografos alocados e atende as seguintes municipios: 
+Belo Campo(1257.000000/1257.000000)
+Condeúba(1315.000000/1315.000000)
+Cordeiros(668.000000/668.000000)
+Piripá(872.000000/872.000000)
+Presidente Jânio Quadros(896.000000/896.000000)
+Tremedal(1233.000000/1233.000000)
+Taxa de utilizacao: 92.349808%
+Distancia total ate a sede: 193.067093
+Distancia media: 38.613419
+-------------------------------------------------------------
+Piritiba tem 1.000000 mamografos alocados e atende as seguintes municipios: 
+Miguel Calmon(1742.000000/1742.000000)
+Mundo Novo(1617.000000/1617.000000)
+Piritiba(1682.000000/1682.000000)
+Tapiramutá(931.000000/931.000000)
+Taxa de utilizacao: 88.369340%
+Distancia total ate a sede: 102.712700
+Distancia media: 34.237568
+-------------------------------------------------------------
+Poções tem 1.000000 mamografos alocados e atende as seguintes municipios: 
+Boa Nova(885.000000/885.000000)
+Bom Jesus da Serra(628.000000/628.000000)
+Manoel Vitorino(47.000000/881.000000)
+Planalto(1851.000000/1851.000000)
+Poções(3347.000000/3347.000000)
+Taxa de utilizacao: 100.000000%
+Distancia total ate a sede: 142.402695
+Distancia media: 35.600674
+-------------------------------------------------------------
+Porto Seguro tem 2.000000 mamografos alocados e atende as seguintes municipios: 
+Porto Seguro(8988.000000/8988.000000)
+Santa Cruz Cabrália(1767.000000/1767.000000)
+Taxa de utilizacao: 79.572359%
+Distancia total ate a sede: 23.702999
+Distancia media: 23.702999
+-------------------------------------------------------------
+Riachão do Jacuípe tem 1.000000 mamografos alocados e atende as seguintes municipios: 
+Ichu(525.000000/525.000000)
+Nova Fátima(661.000000/661.000000)
+Pé de Serra(1049.000000/1049.000000)
+Riachão do Jacuípe(2696.000000/2696.000000)
+Serra Preta(391.000000/1066.000000)
+Tanquinho(599.000000/599.000000)
+Taxa de utilizacao: 87.614679%
+Distancia total ate a sede: 177.934586
+Distancia media: 35.586918
+-------------------------------------------------------------
+Riacho de Santana tem 1.000000 mamografos alocados e atende as seguintes municipios: 
+Igaporã(1091.000000/1091.000000)
+Matina(742.000000/745.000000)
+Riacho de Santana(2418.000000/2418.000000)
+Taxa de utilizacao: 62.903226%
+Distancia total ate a sede: 87.927803
+Distancia media: 43.963902
+-------------------------------------------------------------
+Ribeira do Pombal tem 1.000000 mamografos alocados e atende as seguintes municipios: 
+Ribeira do Amparo(535.000000/935.000000)
+Ribeira do Pombal(3697.000000/3697.000000)
+Tucano(2526.000000/3549.000000)
+Taxa de utilizacao: 100.000000%
+Distancia total ate a sede: 75.833099
+Distancia media: 37.916550
+-------------------------------------------------------------
+Rio Real tem 1.000000 mamografos alocados e atende as seguintes municipios: 
+Itapicuru(1983.000000/1983.000000)
+Jandaíra(605.000000/605.000000)
+Rio Real(2622.000000/2622.000000)
+Taxa de utilizacao: 77.093815%
+Distancia total ate a sede: 63.543900
+Distancia media: 31.771950
+-------------------------------------------------------------
+Salvador tem 38.000000 mamografos alocados e atende as seguintes municipios: 
+Salvador(252301.000000/252301.000000)
+Simões Filho(3811.000000/8773.000000)
+Taxa de utilizacao: 99.730534%
+Distancia total ate a sede: 28.151300
+Distancia media: 28.151300
+-------------------------------------------------------------
+Santa Maria da Vitória tem 1.000000 mamografos alocados e atende as seguintes municipios: 
+Canápolis(649.000000/649.000000)
+Correntina(1780.000000/2144.000000)
+Jaborandi(588.000000/588.000000)
+Santa Maria da Vitória(2777.000000/2777.000000)
+São Félix do Coribe(964.000000/964.000000)
+Taxa de utilizacao: 100.000000%
+Distancia total ate a sede: 149.892502
+Distancia media: 37.473125
+-------------------------------------------------------------
+Santo Amaro tem 1.000000 mamografos alocados e atende as seguintes municipios: 
+Santo Amaro(4834.000000/4834.000000)
+São Francisco do Conde(1661.000000/2617.000000)
+Saubara(263.000000/1025.000000)
+Taxa de utilizacao: 100.000000%
+Distancia total ate a sede: 45.773701
+Distancia media: 22.886850
+-------------------------------------------------------------
+Santo Antônio de Jesus tem 2.000000 mamografos alocados e atende as seguintes municipios: 
+Conceição do Almeida(1412.000000/1412.000000)
+Dom Macedo Costa(314.000000/314.000000)
+Muniz Ferreira(555.000000/555.000000)
+Nazaré(2083.000000/2083.000000)
+Santo Antônio de Jesus(7801.000000/7801.000000)
+São Felipe(737.000000/1540.000000)
+Varzedo(614.000000/614.000000)
+Taxa de utilizacao: 100.000000%
+Distancia total ate a sede: 156.118195
+Distancia media: 26.019699
+-------------------------------------------------------------
+Santo Estêvão tem 1.000000 mamografos alocados e atende as seguintes municipios: 
+Anguera(841.000000/844.000000)
+Antônio Cardoso(751.000000/751.000000)
+Ipecaetá(1020.000000/1020.000000)
+Santo Estêvão(3471.000000/3471.000000)
+Serra Preta(675.000000/1066.000000)
+Taxa de utilizacao: 100.000000%
+Distancia total ate a sede: 118.371994
+Distancia media: 29.592999
+-------------------------------------------------------------
+São Gabriel tem 1.000000 mamografos alocados e atende as seguintes municipios: 
+Central(3.000000/1264.000000)
+João Dourado(1541.000000/1541.000000)
+Jussara(1003.000000/1003.000000)
+Lapão(195.000000/1805.000000)
+Presidente Dutra(1121.000000/1121.000000)
+São Gabriel(1242.000000/1242.000000)
+Uibaí(642.000000/1094.000000)
+Taxa de utilizacao: 85.039953%
+Distancia total ate a sede: 171.461304
+Distancia media: 28.576883
+-------------------------------------------------------------
+São Gonçalo dos Campos tem 1.000000 mamografos alocados e atende as seguintes municipios: 
+Cachoeira(2305.000000/2305.000000)
+Conceição da Feira(1544.000000/1544.000000)
+Governador Mangabeira(340.000000/1504.000000)
+São Gonçalo dos Campos(2569.000000/2569.000000)
+Taxa de utilizacao: 100.000000%
+Distancia total ate a sede: 65.114799
+Distancia media: 21.704933
+-------------------------------------------------------------
+São Sebastião do Passé tem 1.000000 mamografos alocados e atende as seguintes municipios: 
+Madre de Deus(1310.000000/1635.000000)
+Pojuca(164.000000/2722.000000)
+São Francisco do Conde(956.000000/2617.000000)
+São Sebastião do Passé(3327.000000/3327.000000)
+Saubara(3.000000/1025.000000)
+Terra Nova(998.000000/998.000000)
+Taxa de utilizacao: 100.000000%
+Distancia total ate a sede: 198.673904
+Distancia media: 39.734779
+-------------------------------------------------------------
+Seabra tem 1.000000 mamografos alocados e atende as seguintes municipios: 
+Boninal(1022.000000/1022.000000)
+Iraquara(1567.000000/1567.000000)
+Palmeiras(601.000000/601.000000)
+Seabra(2891.000000/2891.000000)
+Taxa de utilizacao: 89.982243%
+Distancia total ate a sede: 128.141190
+Distancia media: 42.713730
+-------------------------------------------------------------
+Senhor do Bonfim tem 1.000000 mamografos alocados e atende as seguintes municipios: 
+Jaguarari(937.000000/2297.000000)
+Senhor do Bonfim(5821.000000/5821.000000)
+Taxa de utilizacao: 100.000000%
+Distancia total ate a sede: 25.728001
+Distancia media: 25.728001
+-------------------------------------------------------------
+Serra Dourada tem 1.000000 mamografos alocados e atende as seguintes municipios: 
+Brejolândia(756.000000/756.000000)
+Santana(1937.000000/1937.000000)
+Serra Dourada(1168.000000/1168.000000)
+Tabocas do Brejo Velho(786.000000/786.000000)
+Taxa de utilizacao: 68.762948%
+Distancia total ate a sede: 84.725800
+Distancia media: 28.241934
+-------------------------------------------------------------
+Serrinha tem 1.000000 mamografos alocados e atende as seguintes municipios: 
+Biritinga(998.000000/998.000000)
+Sátiro Dias(346.000000/1046.000000)
+Serrinha(5414.000000/5414.000000)
+Taxa de utilizacao: 100.000000%
+Distancia total ate a sede: 77.718597
+Distancia media: 38.859299
+-------------------------------------------------------------
+Teixeira de Freitas tem 2.000000 mamografos alocados e atende as seguintes municipios: 
+Teixeira de Freitas(11024.000000/11024.000000)
+Taxa de utilizacao: 81.562592%
+Distancia total ate a sede: 0.000000
+Distancia media: 0
+-------------------------------------------------------------
+Ubatã tem 1.000000 mamografos alocados e atende as seguintes municipios: 
+Aiquara(218.000000/313.000000)
+Aurelino Leal(705.000000/705.000000)
+Barra do Rocha(345.000000/345.000000)
+Gongogi(441.000000/441.000000)
+Ibirapitanga(1290.000000/1290.000000)
+Itapitanga(697.000000/697.000000)
+Ubaitaba(1356.000000/1356.000000)
+Ubatã(1706.000000/1706.000000)
+Taxa de utilizacao: 100.000000%
+Distancia total ate a sede: 204.895996
+Distancia media: 29.270857
+-------------------------------------------------------------
+Valença tem 2.000000 mamografos alocados e atende as seguintes municipios: 
+Aratuípe(549.000000/549.000000)
+Cairu(945.000000/945.000000)
+Ituberá(164.000000/1829.000000)
+Jaguaripe(1183.000000/1183.000000)
+Nilo Peçanha(871.000000/871.000000)
+Presidente Tancredo Neves(845.000000/1546.000000)
+Taperoá(1255.000000/1255.000000)
+Valença(6763.000000/6763.000000)
+Taxa de utilizacao: 93.037881%
+Distancia total ate a sede: 292.927582
+Distancia media: 41.846798
+-------------------------------------------------------------
+Valente tem 1.000000 mamografos alocados e atende as seguintes municipios: 
+Retirolândia(966.000000/966.000000)
+Santaluz(2562.000000/2562.000000)
+São Domingos(720.000000/720.000000)
+Valente(2120.000000/2120.000000)
+Taxa de utilizacao: 94.229062%
+Distancia total ate a sede: 41.834301
+Distancia media: 13.944767
+-------------------------------------------------------------
+Várzea da Roça tem 1.000000 mamografos alocados e atende as seguintes municipios: 
+Capela do Alto Alegre(960.000000/960.000000)
+Mairi(1358.000000/1358.000000)
+Serrolândia(978.000000/978.000000)
+Várzea da Roça(1024.000000/1024.000000)
+Várzea do Poço(653.000000/653.000000)
+Taxa de utilizacao: 73.586860%
+Distancia total ate a sede: 123.165092
+Distancia media: 30.791273
+-------------------------------------------------------------
+Vera Cruz tem 1.000000 mamografos alocados e atende as seguintes municipios: 
+Itaparica(1768.000000/1768.000000)
+Salinas da Margarida(1157.000000/1157.000000)
+Vera Cruz(3506.000000/3506.000000)
+Taxa de utilizacao: 95.161290%
+Distancia total ate a sede: 65.941498
+Distancia media: 32.970749
+-------------------------------------------------------------
+Vitória da Conquista tem 4.000000 mamografos alocados e atende as seguintes municipios: 
+Barra do Choça(1951.000000/1951.000000)
+Vitória da Conquista(24818.000000/24818.000000)
+Taxa de utilizacao: 99.027079%
+Distancia total ate a sede: 30.791599
+Distancia media: 30.791599
+
+
+
+Distancia da rota realizada pela MMU do deposito Barreiras: 738.137817
+Distancia da rota realizada pela MMU do deposito Ilhéus: 1101.193237
+Distancia da rota realizada pela MMU do deposito Itabuna: 1258.158081
+Distancia da rota realizada pela MMU do deposito Juazeiro: 565.897095
+Distancia da rota realizada pela MMU do deposito Porto Seguro: 1233.590332
+Distancia da rota realizada pela MMU do deposito Salvador: 742.288513
+Distancia da rota realizada pela MMU do deposito Teixeira de Freitas: 972.931396
+Distancia da rota realizada pela MMU do deposito Vitória da Conquista: 1048.473389
+Distancia total: 7660.669922
+
+
+A carreta da municipio Barreiras faz a seguinte rota: 
+
+Cristópolis(914.000000/914.000000)
+Cotegipe(887.000000/887.000000)
+Wanderley(820.000000/820.000000)
+Muquém do São Francisco(539.000000/539.000000)
+Ibotirama(1678.000000/1679.000000)
+Morpará(615.000000/615.000000)
+Barra(826.000000/2733.000000)
+Buritirama(204.000000/1141.000000)
+Campo Alegre de Lourdes(189.000000/1890.000000)
+taxa de utilizacao da MMU: 98.727432%
+-------------------------------------------
+A carreta da municipio Ilhéus faz a seguinte rota: 
+
+Nova Itarana(489.000000/489.000000)
+Boa Vista do Tupim(1064.000000/1246.000000)
+Lajedinho(246.000000/246.000000)
+Lençóis(660.000000/660.000000)
+Ibitiara(1207.000000/1207.000000)
+Brotas de Macaúbas(704.000000/783.000000)
+Gentio do Ouro(649.000000/723.000000)
+Barra(1633.000000/2733.000000)
+taxa de utilizacao da MMU: 98.431488%
+-------------------------------------------
+A carreta da municipio Itabuna faz a seguinte rota: 
+
+Canudos(101.000000/1008.000000)
+Macururé(48.000000/474.000000)
+Chorrochó(69.000000/682.000000)
+Rodelas(536.000000/536.000000)
+Abaré(116.000000/1160.000000)
+Curaçá(191.000000/1910.000000)
+Sobradinho(1544.000000/1544.000000)
+Sento Sé(2192.000000/2192.000000)
+taxa de utilizacao da MMU: 70.982536%
+-------------------------------------------
+A carreta da municipio Juazeiro faz a seguinte rota: 
+
+Remanso(2774.000000/2774.000000)
+Pilão Arcado(2047.000000/2047.000000)
+Campo Alegre de Lourdes(1701.000000/1890.000000)
+Buritirama(182.000000/1141.000000)
+taxa de utilizacao da MMU: 99.200943%
+-------------------------------------------
+A carreta da municipio Porto Seguro faz a seguinte rota: 
+
+Oliveira dos Brejinhos(536.000000/1495.000000)
+Paratinga(1948.000000/1949.000000)
+Serra do Ramalho(1831.000000/1831.000000)
+Coribe(1060.000000/1061.000000)
+Cocos(1280.000000/1280.000000)
+taxa de utilizacao da MMU: 98.475876%
+-------------------------------------------
+A carreta da municipio Salvador faz a seguinte rota: 
+
+Uauá(1789.000000/1789.000000)
+Canudos(907.000000/1008.000000)
+Macururé(426.000000/474.000000)
+Chorrochó(613.000000/682.000000)
+Abaré(1044.000000/1160.000000)
+Curaçá(1719.000000/1910.000000)
+taxa de utilizacao da MMU: 96.152702%
+-------------------------------------------
+A carreta da municipio Teixeira de Freitas faz a seguinte rota: 
+
+Ribeirão do Largo(291.000000/292.000000)
+Encruzilhada(947.000000/948.000000)
+Cândido Sales(1782.000000/1813.000000)
+Caetanos(987.000000/990.000000)
+Mirante(569.000000/570.000000)
+Contendas do Sincorá(32.000000/319.000000)
+Abaíra(783.000000/784.000000)
+Piatã(1270.000000/1271.000000)
+taxa de utilizacao da MMU: 98.564667%
+-------------------------------------------
+A carreta da municipio Vitória da Conquista faz a seguinte rota: 
+
+Oliveira dos Brejinhos(959.000000/1495.000000)
+Brotas de Macaúbas(79.000000/783.000000)
+Ipupiara(728.000000/728.000000)
+Gentio do Ouro(74.000000/723.000000)
+Barra(274.000000/2733.000000)
+Buritirama(755.000000/1141.000000)
+Mansidão(764.000000/764.000000)
+Santa Rita de Cássia(1791.000000/1791.000000)
+Formosa do Rio Preto(1228.000000/1228.000000)
+taxa de utilizacao da MMU: 98.431488%
+-------------------------------------------

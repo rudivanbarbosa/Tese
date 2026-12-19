@@ -1,0 +1,1850 @@
+Version identifier: 20.1.0.0 | 2020-11-10 | 9bedb6d68
+CPXPARAM_TimeLimit                               10800
+Presolve has eliminated 16933846 rows and 8753123 columns...
+Presolve has improved bounds 40668 times...
+Aggregator has done 13947 substitutions...
+Tried aggregator 3 times.
+MIP Presolve eliminated 17052175 rows and 8832181 columns.
+MIP Presolve modified 780311 coefficients.
+Aggregator did 13947 substitutions.
+Reduced MIP has 1567808 rows, 1049216 columns, and 5898820 nonzeros.
+Reduced MIP has 356884 binaries, 8542 generals, 0 SOSs, and 0 indicators.
+Presolve time = 58.15 sec. (33973.64 ticks)
+Found incumbent of value 865610.595070 after 75.10 sec. (42026.71 ticks)
+Probing fixed 0 vars, tightened 113 bounds.
+Probing time = 21.51 sec. (1608.71 ticks)
+Tried aggregator 1 time.
+Detecting symmetries...
+MIP Presolve eliminated 86 rows and 85 columns.
+MIP Presolve modified 658 coefficients.
+Reduced MIP has 1567722 rows, 1049131 columns, and 5898646 nonzeros.
+Reduced MIP has 356799 binaries, 8542 generals, 0 SOSs, and 0 indicators.
+Presolve time = 15.62 sec. (5680.39 ticks)
+Probing fixed 0 vars, tightened 2353 bounds.
+Probing time = 44.54 sec. (3952.76 ticks)
+Clique table members: 877463.
+MIP emphasis: balance optimality and feasibility.
+MIP search method: dynamic search.
+Parallel mode: deterministic, using up to 32 threads.
+Root relaxation solution time = 7115.65 sec. (2061605.72 ticks)
+
+        Nodes                                         Cuts/
+   Node  Left     Objective  IInf  Best Integer    Best Bound    ItCnt     Gap
+
+*     0+    0                       865610.5951   1.06281e+07              --- 
+*     0+    0                      1292092.2955   1.06281e+07           722.55%
+*     0+    0                      1292093.3170   1.06281e+07           722.55%
+*     0+    0                      1292094.3385   1.06281e+07           722.55%
+*     0+    0                      1292095.3600   1.06281e+07           722.55%
+*     0+    0                      1292096.3815   1.06281e+07           722.55%
+*     0+    0                      1292097.4030   1.06281e+07           722.55%
+*     0+    0                      1292098.4245   1.06281e+07           722.55%
+*     0+    0                      1292099.4460   1.06281e+07           722.55%
+*     0+    0                      1292100.4675   1.06281e+07           722.55%
+      0     0  1675279.0162   931  1292100.4675  1675279.0162       78   29.66%
+*     0+    0                      1547872.5839  1675279.0162             8.23%
+*     0+    0                      1548529.8116  1675279.0162             8.19%
+      0     0  1648816.6280  1014  1548529.8116     Cuts: 906    14877    6.48%
+      0     0  1645846.4800  1279  1548529.8116     Cuts: 382    37942    6.28%
+      0     0  1645656.4973  1256  1548529.8116     Cuts: 240    50496    6.27%
+*     0+    0                      1624940.2557  1645656.4973             1.27%
+*     0+    0                      1629618.3904  1645656.4973             0.98%
+*     0+    0                      1634686.7884  1645656.4973             0.67%
+*     0+    0                      1634928.9439  1645656.4973             0.66%
+*     0+    0                      1635035.4840  1645656.4973             0.65%
+*     0+    0                      1635219.0040  1645656.4973             0.64%
+*     0+    0                      1635952.7946  1645656.4973             0.59%
+      0     0        cutoff        1635952.7946  1645656.4973    50496    0.59%
+      0     0  1645573.8146  1390  1635952.7946     Cuts: 203    67175    0.59%
+
+Clique cuts applied:  116
+Implied bound cuts applied:  122
+Flow cuts applied:  304
+Mixed integer rounding cuts applied:  585
+Zero-half cuts applied:  114
+Lift and project cuts applied:  1
+Gomory fractional cuts applied:  72
+
+Root node processing (before b&c):
+  Real time             = 10803.32 sec. (4468269.16 ticks)
+Parallel b&c, 32 threads:
+  Real time             =    0.00 sec. (0.00 ticks)
+  Sync time (average)   =    0.00 sec.
+  Wait time (average)   =    0.00 sec.
+                          ------------
+Total (root+branch&cut) = 10803.32 sec. (4468269.16 ticks)
+Demanda total do estado:  1715115
+Capacidade de atendimento = 1953062
+Demanda provavelmente atendida = 1635952.794553
+Demanda maxima possivel de atender = 1702515
+
+-------------------------------------------------------------
+Abaeté tem 1.000000 mamografos alocados e atende aos seguintes municipios: 
+Abaeté (2137.000000/2137.000000)
+Biquinhas (251.000000/251.000000)
+Cedro do Abaeté (100.000000/100.000000)
+Dores do Indaiá (1298.000000/1298.000000)
+Paineiras (447.000000/447.000000)
+Quartel Geral (284.000000/284.000000)
+Taxa de utilizacao: 66.839302%
+Distancia total ate a sede: 194.874496
+Distancia media: 38.974899
+-------------------------------------------------------------
+Águas Formosas tem 1.000000 mamografos alocados e atende aos seguintes municipios: 
+Águas Formosas (1320.000000/1320.000000)
+Bertópolis (281.000000/281.000000)
+Crisólita (405.000000/405.000000)
+Fronteira dos Vales (126.000000/330.000000)
+Machacalis (472.000000/472.000000)
+Pavão (592.000000/592.000000)
+Santa Helena de Minas (382.000000/382.000000)
+Umburatiba (184.000000/184.000000)
+Taxa de utilizacao: 55.667357%
+Distancia total ate a sede: 273.371582
+Distancia media: 39.053082
+-------------------------------------------------------------
+Águas Vermelhas tem 1.000000 mamografos alocados e atende aos seguintes municipios: 
+Águas Vermelhas (941.000000/941.000000)
+Cachoeira de Pajeú (682.000000/682.000000)
+Berizal (334.000000/334.000000)
+Divisa Alegre (424.000000/424.000000)
+Divisópolis (706.000000/706.000000)
+Pedra Azul (292.000000/1726.000000)
+Taxa de utilizacao: 50.000000%
+Distancia total ate a sede: 199.216400
+Distancia media: 39.843281
+-------------------------------------------------------------
+Aimorés tem 1.000000 mamografos alocados e atende aos seguintes municipios: 
+Aimorés (2125.000000/2125.000000)
+Itueta (514.000000/514.000000)
+Resplendor (1423.000000/1423.000000)
+Taxa de utilizacao: 60.106540%
+Distancia total ate a sede: 52.636299
+Distancia media: 26.318150
+-------------------------------------------------------------
+Além Paraíba tem 1.000000 mamografos alocados e atende aos seguintes municipios: 
+Além Paraíba (3125.000000/3125.000000)
+Estrela Dalva (206.000000/206.000000)
+Pirapetinga (914.000000/914.000000)
+Santo Antônio do Aventureiro (317.000000/317.000000)
+Volta Grande (428.000000/428.000000)
+Taxa de utilizacao: 73.838414%
+Distancia total ate a sede: 144.378204
+Distancia media: 36.094551
+-------------------------------------------------------------
+Alfenas tem 2.000000 mamografos alocados e atende aos seguintes municipios: 
+Alfenas (6890.000000/6890.000000)
+Areado (1233.000000/1233.000000)
+Campo do Meio (37.000000/1033.000000)
+Campos Gerais (2312.000000/2312.000000)
+Divisa Nova (432.000000/432.000000)
+Fama (245.000000/245.000000)
+Paraguaçu (1759.000000/1759.000000)
+Serrania (608.000000/608.000000)
+Taxa de utilizacao: 100.000000%
+Distancia total ate a sede: 229.516083
+Distancia media: 32.788013
+-------------------------------------------------------------
+Almenara tem 1.000000 mamografos alocados e atende aos seguintes municipios: 
+Almenara (3039.000000/3039.000000)
+Bandeira (397.000000/397.000000)
+Jequitinhonha (1743.000000/1743.000000)
+Taxa de utilizacao: 76.635099%
+Distancia total ate a sede: 106.227699
+Distancia media: 53.113850
+-------------------------------------------------------------
+Andradas tem 1.000000 mamografos alocados e atende aos seguintes municipios: 
+Andradas (3580.000000/3580.000000)
+Ibitiúra de Minas (293.000000/293.000000)
+Ipuiúna (445.000000/863.000000)
+Santa Rita de Caldas (805.000000/805.000000)
+Taxa de utilizacao: 75.806452%
+Distancia total ate a sede: 106.372597
+Distancia media: 35.457531
+-------------------------------------------------------------
+Araçuaí tem 1.000000 mamografos alocados e atende aos seguintes municipios: 
+Araçuaí (2572.000000/2572.000000)
+Coronel Murta (640.000000/640.000000)
+Francisco Badaró (723.000000/723.000000)
+Itinga (931.000000/931.000000)
+Jenipapo de Minas (443.000000/443.000000)
+Virgem da Lapa (1058.000000/1058.000000)
+Taxa de utilizacao: 94.214265%
+Distancia total ate a sede: 218.034698
+Distancia media: 43.606941
+-------------------------------------------------------------
+Araguari tem 2.000000 mamografos alocados e atende aos seguintes municipios: 
+Araguari (10249.000000/10249.000000)
+Cascalho Rico (260.000000/260.000000)
+Taxa de utilizacao: 77.752294%
+Distancia total ate a sede: 49.255501
+Distancia media: 49.255501
+-------------------------------------------------------------
+Araporã tem 1.000000 mamografos alocados e atende aos seguintes municipios: 
+Araporã (454.000000/454.000000)
+Cachoeira Dourada (220.000000/220.000000)
+Centralina (531.000000/846.000000)
+Tupaciguara (2174.000000/2174.000000)
+Taxa de utilizacao: 50.000000%
+Distancia total ate a sede: 135.253799
+Distancia media: 45.084599
+-------------------------------------------------------------
+Araxá tem 2.000000 mamografos alocados e atende aos seguintes municipios: 
+Araxá (8661.000000/8661.000000)
+Perdizes (1075.000000/1075.000000)
+Tapira (364.000000/364.000000)
+Taxa de utilizacao: 74.726250%
+Distancia total ate a sede: 111.838898
+Distancia media: 55.919449
+-------------------------------------------------------------
+Arcos tem 1.000000 mamografos alocados e atende aos seguintes municipios: 
+Arcos (3538.000000/3538.000000)
+Iguatama (262.000000/765.000000)
+Japaraíba (317.000000/317.000000)
+Pains (709.000000/709.000000)
+Taxa de utilizacao: 71.411660%
+Distancia total ate a sede: 75.058403
+Distancia media: 25.019468
+-------------------------------------------------------------
+Baependi tem 1.000000 mamografos alocados e atende aos seguintes municipios: 
+Aiuruoca (546.000000/546.000000)
+Baependi (1624.000000/1624.000000)
+Caxambu (2040.000000/2040.000000)
+Conceição do Rio Verde (366.000000/1030.000000)
+Cruzília (1310.000000/1310.000000)
+Minduri (350.000000/350.000000)
+São Tomé das Letras (522.000000/522.000000)
+Taxa de utilizacao: 100.000000%
+Distancia total ate a sede: 193.602112
+Distancia media: 32.267017
+-------------------------------------------------------------
+Bambuí tem 1.000000 mamografos alocados e atende aos seguintes municipios: 
+Bambuí (2180.000000/2180.000000)
+Córrego Danta (272.000000/272.000000)
+Iguatama (503.000000/765.000000)
+Medeiros (267.000000/267.000000)
+Tapiraí (157.000000/157.000000)
+Taxa de utilizacao: 50.000000%
+Distancia total ate a sede: 130.664200
+Distancia media: 32.666050
+-------------------------------------------------------------
+Barão de Cocais tem 1.000000 mamografos alocados e atende aos seguintes municipios: 
+Barão de Cocais (2502.000000/2502.000000)
+Bom Jesus do Amparo (485.000000/485.000000)
+Catas Altas (441.000000/441.000000)
+Santa Bárbara (2453.000000/2453.000000)
+São Gonçalo do Rio Abaixo (770.000000/770.000000)
+Taxa de utilizacao: 98.416691%
+Distancia total ate a sede: 95.292900
+Distancia media: 23.823225
+-------------------------------------------------------------
+Barbacena tem 2.000000 mamografos alocados e atende aos seguintes municipios: 
+Antônio Carlos (801.000000/986.000000)
+Barbacena (12715.000000/12715.000000)
+Taxa de utilizacao: 100.000000%
+Distancia total ate a sede: 14.481800
+Distancia media: 14.481800
+-------------------------------------------------------------
+Belo Horizonte tem 34.000000 mamografos alocados e atende aos seguintes municipios: 
+Belo Horizonte (228401.000000/228401.000000)
+Nova Lima (318.000000/8115.000000)
+Taxa de utilizacao: 99.541720%
+Distancia total ate a sede: 22.184200
+Distancia media: 22.184200
+-------------------------------------------------------------
+Belo Oriente tem 1.000000 mamografos alocados e atende aos seguintes municipios: 
+Açucena (713.000000/713.000000)
+Belo Oriente (1917.000000/1917.000000)
+Joanésia (416.000000/416.000000)
+Mesquita (457.000000/457.000000)
+Naque (478.000000/478.000000)
+Periquito (485.000000/485.000000)
+Taxa de utilizacao: 66.084640%
+Distancia total ate a sede: 169.783997
+Distancia media: 33.956799
+-------------------------------------------------------------
+Betim tem 5.000000 mamografos alocados e atende aos seguintes municipios: 
+Betim (32803.000000/32803.000000)
+Juatuba (538.000000/2001.000000)
+Mário Campos (119.000000/1160.000000)
+Sarzedo (330.000000/2283.000000)
+Taxa de utilizacao: 100.000000%
+Distancia total ate a sede: 47.502098
+Distancia media: 15.834033
+-------------------------------------------------------------
+Bicas tem 1.000000 mamografos alocados e atende aos seguintes municipios: 
+Argirita (240.000000/240.000000)
+Bicas (1332.000000/1332.000000)
+Chácara (324.000000/324.000000)
+Chiador (229.000000/229.000000)
+Goianá (392.000000/392.000000)
+Guarará (341.000000/341.000000)
+Mar de Espanha (1078.000000/1078.000000)
+Maripá de Minas (254.000000/254.000000)
+Matias Barbosa (657.000000/1306.000000)
+Pequeri (292.000000/292.000000)
+Santana do Deserto (357.000000/357.000000)
+Senador Cortes (141.000000/141.000000)
+Taxa de utilizacao: 83.412252%
+Distancia total ate a sede: 308.889099
+Distancia media: 28.080828
+-------------------------------------------------------------
+Boa Esperança tem 1.000000 mamografos alocados e atende aos seguintes municipios: 
+Boa Esperança (3333.000000/3333.000000)
+Campo do Meio (996.000000/1033.000000)
+Coqueiral (763.000000/763.000000)
+Cristais (718.000000/923.000000)
+Ilicínea (948.000000/948.000000)
+Taxa de utilizacao: 100.000000%
+Distancia total ate a sede: 137.524597
+Distancia media: 34.381149
+-------------------------------------------------------------
+Bocaiúva tem 1.000000 mamografos alocados e atende aos seguintes municipios: 
+Bocaiúva (3606.000000/3606.000000)
+Engenheiro Navarro (523.000000/523.000000)
+Guaraciama (375.000000/375.000000)
+Olhos-d'Água (357.000000/357.000000)
+Taxa de utilizacao: 71.929565%
+Distancia total ate a sede: 97.572800
+Distancia media: 32.524265
+-------------------------------------------------------------
+Bom Despacho tem 1.000000 mamografos alocados e atende aos seguintes municipios: 
+Araújos (648.000000/648.000000)
+Bom Despacho (4261.000000/4261.000000)
+Luz (13.000000/1592.000000)
+Moema (594.000000/594.000000)
+Taxa de utilizacao: 81.621782%
+Distancia total ate a sede: 109.556503
+Distancia media: 36.518833
+-------------------------------------------------------------
+Bom Jardim de Minas tem 1.000000 mamografos alocados e atende aos seguintes municipios: 
+Andrelândia (1118.000000/1118.000000)
+Arantina (266.000000/266.000000)
+Bocaina de Minas (435.000000/435.000000)
+Bom Jardim de Minas (616.000000/616.000000)
+Carvalhos (419.000000/419.000000)
+Liberdade (474.000000/474.000000)
+Lima Duarte (1504.000000/1504.000000)
+Olaria (162.000000/162.000000)
+Passa Vinte (174.000000/174.000000)
+Santa Rita de Jacutinga (418.000000/418.000000)
+São Vicente de Minas (669.000000/669.000000)
+Seritinga (159.000000/159.000000)
+Serranos (149.000000/149.000000)
+Taxa de utilizacao: 97.114531%
+Distancia total ate a sede: 502.386688
+Distancia media: 41.865559
+-------------------------------------------------------------
+Brumadinho tem 1.000000 mamografos alocados e atende aos seguintes municipios: 
+Bonfim (695.000000/695.000000)
+Brumadinho (3340.000000/3340.000000)
+Crucilândia (311.000000/409.000000)
+Mário Campos (1041.000000/1160.000000)
+Moeda (421.000000/421.000000)
+Piedade dos Gerais (431.000000/431.000000)
+Rio Manso (519.000000/519.000000)
+Taxa de utilizacao: 100.000000%
+Distancia total ate a sede: 208.521301
+Distancia media: 34.753551
+-------------------------------------------------------------
+Caetanópolis tem 1.000000 mamografos alocados e atende aos seguintes municipios: 
+Araçaí (215.000000/215.000000)
+Caetanópolis (1016.000000/1016.000000)
+Cordisburgo (755.000000/755.000000)
+Inhaúma (537.000000/537.000000)
+Maravilhas (589.000000/589.000000)
+Paraopeba (1962.000000/1962.000000)
+Taxa de utilizacao: 75.081385%
+Distancia total ate a sede: 142.093307
+Distancia media: 28.418661
+-------------------------------------------------------------
+Caeté tem 1.000000 mamografos alocados e atende aos seguintes municipios: 
+Caeté (3841.000000/3841.000000)
+Nova União (483.000000/483.000000)
+Taxa de utilizacao: 63.983427%
+Distancia total ate a sede: 28.692200
+Distancia media: 28.692200
+-------------------------------------------------------------
+Cambuí tem 1.000000 mamografos alocados e atende aos seguintes municipios: 
+Bom Repouso (851.000000/851.000000)
+Camanducaia (1221.000000/1674.000000)
+Cambuí (2609.000000/2609.000000)
+Córrego do Bom Jesus (356.000000/356.000000)
+Estiva (973.000000/973.000000)
+Senador Amaral (364.000000/364.000000)
+Tocos do Moji (384.000000/384.000000)
+Taxa de utilizacao: 100.000000%
+Distancia total ate a sede: 136.376099
+Distancia media: 22.729349
+-------------------------------------------------------------
+Campo Belo tem 1.000000 mamografos alocados e atende aos seguintes municipios: 
+Aguanil (393.000000/393.000000)
+Campo Belo (4865.000000/4865.000000)
+Candeias (1312.000000/1312.000000)
+Cristais (188.000000/923.000000)
+Taxa de utilizacao: 100.000000%
+Distancia total ate a sede: 77.722900
+Distancia media: 25.907633
+-------------------------------------------------------------
+Campos Altos tem 1.000000 mamografos alocados e atende aos seguintes municipios: 
+Campos Altos (1057.000000/1057.000000)
+Ibiá (1969.000000/1969.000000)
+Pratinha (318.000000/318.000000)
+Santa Rosa da Serra (267.000000/267.000000)
+Taxa de utilizacao: 53.432968%
+Distancia total ate a sede: 130.121002
+Distancia media: 43.373669
+-------------------------------------------------------------
+Canápolis tem 1.000000 mamografos alocados e atende aos seguintes municipios: 
+Canápolis (889.000000/889.000000)
+Capinópolis (467.000000/1278.000000)
+Centralina (315.000000/846.000000)
+Monte Alegre de Minas (1708.000000/1708.000000)
+Taxa de utilizacao: 50.000000%
+Distancia total ate a sede: 125.268303
+Distancia media: 41.756100
+-------------------------------------------------------------
+Carandaí tem 1.000000 mamografos alocados e atende aos seguintes municipios: 
+Alfredo Vasconcelos (545.000000/545.000000)
+Capela Nova (446.000000/446.000000)
+Caranaíba (283.000000/283.000000)
+Carandaí (2233.000000/2233.000000)
+Casa Grande (180.000000/180.000000)
+Cristiano Otoni (391.000000/391.000000)
+Dores de Campos (878.000000/878.000000)
+Lagoa Dourada (851.000000/949.000000)
+Ressaquinha (406.000000/406.000000)
+Santana dos Montes (306.000000/306.000000)
+Taxa de utilizacao: 96.463451%
+Distancia total ate a sede: 267.820618
+Distancia media: 29.757847
+-------------------------------------------------------------
+Carangola tem 1.000000 mamografos alocados e atende aos seguintes municipios: 
+Antônio Prado de Minas (1.000000/151.000000)
+Caiana (369.000000/369.000000)
+Carangola (2876.000000/2876.000000)
+Espera Feliz (1971.000000/1971.000000)
+Faria Lemos (272.000000/272.000000)
+Pedra Dourada (175.000000/175.000000)
+São Francisco do Glória (400.000000/400.000000)
+Tombos (652.000000/652.000000)
+Vieiras (3.000000/310.000000)
+Taxa de utilizacao: 99.422906%
+Distancia total ate a sede: 252.436188
+Distancia media: 31.554523
+-------------------------------------------------------------
+Caratinga tem 2.000000 mamografos alocados e atende aos seguintes municipios: 
+Bom Jesus do Galho (1237.000000/1237.000000)
+Caratinga (7288.000000/7288.000000)
+Córrego Novo (213.000000/213.000000)
+Piedade de Caratinga (608.000000/608.000000)
+Santa Bárbara do Leste (635.000000/635.000000)
+Santa Rita de Minas (535.000000/535.000000)
+Vermelho Novo (367.000000/367.000000)
+Taxa de utilizacao: 80.519384%
+Distancia total ate a sede: 162.474792
+Distancia media: 27.079132
+-------------------------------------------------------------
+Carmésia tem 1.000000 mamografos alocados e atende aos seguintes municipios: 
+Carmésia (202.000000/202.000000)
+Conceição do Mato Dentro (1209.000000/1209.000000)
+Dom Joaquim (342.000000/342.000000)
+Dores de Guanhães (397.000000/397.000000)
+Ferros (813.000000/813.000000)
+Morro do Pilar (248.000000/248.000000)
+Santo Antônio do Rio Abaixo (153.000000/153.000000)
+Senhora do Porto (236.000000/236.000000)
+Taxa de utilizacao: 53.270198%
+Distancia total ate a sede: 278.165710
+Distancia media: 39.737957
+-------------------------------------------------------------
+Carmo do Paranaíba tem 1.000000 mamografos alocados e atende aos seguintes municipios: 
+Arapuá (264.000000/264.000000)
+Carmo do Paranaíba (2640.000000/2640.000000)
+Lagoa Formosa (475.000000/1542.000000)
+Taxa de utilizacao: 50.000000%
+Distancia total ate a sede: 67.470497
+Distancia media: 33.735249
+-------------------------------------------------------------
+Carmo do Rio Claro tem 1.000000 mamografos alocados e atende aos seguintes municipios: 
+Alpinópolis (1579.000000/1579.000000)
+Alterosa (1174.000000/1174.000000)
+Carmo do Rio Claro (1757.000000/1757.000000)
+Conceição da Aparecida (774.000000/774.000000)
+Taxa de utilizacao: 78.188813%
+Distancia total ate a sede: 92.573898
+Distancia media: 30.857965
+-------------------------------------------------------------
+Carmópolis de Minas tem 1.000000 mamografos alocados e atende aos seguintes municipios: 
+Carmópolis de Minas (1518.000000/1518.000000)
+Cláudio (2088.000000/2088.000000)
+Crucilândia (98.000000/409.000000)
+Desterro de Entre Rios (644.000000/644.000000)
+Itaguara (1091.000000/1091.000000)
+Passa Tempo (739.000000/739.000000)
+Piracema (580.000000/580.000000)
+Taxa de utilizacao: 100.000000%
+Distancia total ate a sede: 195.421097
+Distancia media: 32.570183
+-------------------------------------------------------------
+Cássia tem 1.000000 mamografos alocados e atende aos seguintes municipios: 
+Capetinga (497.000000/497.000000)
+Cássia (1489.000000/1489.000000)
+Claraval (328.000000/328.000000)
+Delfinópolis (553.000000/553.000000)
+Ibiraci (898.000000/898.000000)
+Pratápolis (801.000000/801.000000)
+Taxa de utilizacao: 67.564368%
+Distancia total ate a sede: 170.954605
+Distancia media: 34.190922
+-------------------------------------------------------------
+Cataguases tem 1.000000 mamografos alocados e atende aos seguintes municipios: 
+Cataguases (6730.000000/6730.000000)
+Santana de Cataguases (28.000000/363.000000)
+Taxa de utilizacao: 100.000000%
+Distancia total ate a sede: 23.427000
+Distancia media: 23.427000
+-------------------------------------------------------------
+Cipotânea tem 1.000000 mamografos alocados e atende aos seguintes municipios: 
+Alto Rio Doce (942.000000/942.000000)
+Brás Pires (388.000000/388.000000)
+Catas Altas da Noruega (256.000000/256.000000)
+Cipotânea (526.000000/526.000000)
+Desterro do Melo (262.000000/262.000000)
+Dores do Turvo (363.000000/363.000000)
+Lamim (270.000000/270.000000)
+Presidente Bernardes (421.000000/421.000000)
+Rio Espera (473.000000/473.000000)
+Senador Firmino (700.000000/700.000000)
+Senhora de Oliveira (452.000000/452.000000)
+Senhora dos Remédios (880.000000/880.000000)
+Taxa de utilizacao: 87.792246%
+Distancia total ate a sede: 357.286804
+Distancia media: 32.480618
+-------------------------------------------------------------
+Congonhas tem 1.000000 mamografos alocados e atende aos seguintes municipios: 
+Congonhas (4400.000000/4400.000000)
+Entre Rios de Minas (967.000000/1304.000000)
+Jeceaba (428.000000/428.000000)
+Ouro Branco (622.000000/3081.000000)
+São Brás do Suaçuí (341.000000/341.000000)
+Taxa de utilizacao: 100.000000%
+Distancia total ate a sede: 114.679497
+Distancia media: 28.669874
+-------------------------------------------------------------
+Conselheiro Lafaiete tem 2.000000 mamografos alocados e atende aos seguintes municipios: 
+Conselheiro Lafaiete (11076.000000/11076.000000)
+Itaverava (437.000000/437.000000)
+Ouro Branco (1813.000000/3081.000000)
+Queluzito (190.000000/190.000000)
+Taxa de utilizacao: 100.000000%
+Distancia total ate a sede: 66.196503
+Distancia media: 22.065500
+-------------------------------------------------------------
+Conselheiro Pena tem 1.000000 mamografos alocados e atende aos seguintes municipios: 
+Conselheiro Pena (1925.000000/1925.000000)
+Galiléia (583.000000/583.000000)
+Goiabeira (185.000000/269.000000)
+Santa Rita do Itueto (432.000000/432.000000)
+São Geraldo do Baixio (312.000000/312.000000)
+Tumiritinga (475.000000/475.000000)
+Taxa de utilizacao: 57.886949%
+Distancia total ate a sede: 201.291702
+Distancia media: 40.258339
+-------------------------------------------------------------
+Contagem tem 9.000000 mamografos alocados e atende aos seguintes municipios: 
+Contagem (54305.000000/54305.000000)
+Sarzedo (1514.000000/2283.000000)
+Taxa de utilizacao: 91.774358%
+Distancia total ate a sede: 26.684900
+Distancia media: 26.684900
+-------------------------------------------------------------
+Coração de Jesus tem 1.000000 mamografos alocados e atende aos seguintes municipios: 
+Brasília de Minas (607.000000/2290.000000)
+Coração de Jesus (1883.000000/1883.000000)
+Lagoa dos Patos (250.000000/250.000000)
+São João da Lagoa (344.000000/344.000000)
+São João do Pacuí (295.000000/295.000000)
+Taxa de utilizacao: 50.000000%
+Distancia total ate a sede: 166.646301
+Distancia media: 41.661575
+-------------------------------------------------------------
+Curvelo tem 2.000000 mamografos alocados e atende aos seguintes municipios: 
+Corinto (1973.000000/1973.000000)
+Curvelo (6526.000000/6526.000000)
+Felixlândia (1239.000000/1239.000000)
+Inimutaba (613.000000/613.000000)
+Morro da Garça (199.000000/199.000000)
+Presidente Juscelino (280.000000/280.000000)
+Taxa de utilizacao: 80.127257%
+Distancia total ate a sede: 193.742706
+Distancia media: 38.748543
+-------------------------------------------------------------
+Diamantina tem 1.000000 mamografos alocados e atende aos seguintes municipios: 
+Couto de Magalhães de Minas (343.000000/343.000000)
+Datas (456.000000/456.000000)
+Diamantina (3566.000000/3566.000000)
+São Gonçalo do Rio Preto (246.000000/246.000000)
+Gouveia (1010.000000/1010.000000)
+Taxa de utilizacao: 83.175496%
+Distancia total ate a sede: 158.816391
+Distancia media: 39.704098
+-------------------------------------------------------------
+Divino tem 1.000000 mamografos alocados e atende aos seguintes municipios: 
+Divino (1523.000000/1523.000000)
+Fervedouro (729.000000/729.000000)
+Luisburgo (390.000000/436.000000)
+Orizânia (533.000000/533.000000)
+Pedra Bonita (416.000000/416.000000)
+São João do Manhuaçu (760.000000/760.000000)
+Taxa de utilizacao: 64.382954%
+Distancia total ate a sede: 154.500290
+Distancia media: 30.900059
+-------------------------------------------------------------
+Divinópolis tem 4.000000 mamografos alocados e atende aos seguintes municipios: 
+Carmo do Cajuru (1819.000000/1819.000000)
+Divinópolis (21058.000000/21058.000000)
+Pedra do Indaiá (335.000000/335.000000)
+São Gonçalo do Pará (952.000000/952.000000)
+São Sebastião do Oeste (456.000000/456.000000)
+Taxa de utilizacao: 91.077242%
+Distancia total ate a sede: 111.976799
+Distancia media: 27.994200
+-------------------------------------------------------------
+Dom Silvério tem 1.000000 mamografos alocados e atende aos seguintes municipios: 
+Alvinópolis (1298.000000/1298.000000)
+Barra Longa (497.000000/497.000000)
+Dom Silvério (532.000000/532.000000)
+Rio Doce (243.000000/243.000000)
+Santa Cruz do Escalvado (412.000000/412.000000)
+São José do Goiabal (486.000000/486.000000)
+Sem-Peixe (236.000000/236.000000)
+Taxa de utilizacao: 54.809115%
+Distancia total ate a sede: 160.001709
+Distancia media: 26.666952
+-------------------------------------------------------------
+Esmeraldas tem 1.000000 mamografos alocados e atende aos seguintes municipios: 
+Cachoeira da Prata (353.000000/353.000000)
+Esmeraldas (5503.000000/5503.000000)
+Fortuna de Minas (211.000000/211.000000)
+Taxa de utilizacao: 89.775081%
+Distancia total ate a sede: 79.537300
+Distancia media: 39.768650
+-------------------------------------------------------------
+Extrema tem 1.000000 mamografos alocados e atende aos seguintes municipios: 
+Camanducaia (453.000000/1674.000000)
+Extrema (2638.000000/2638.000000)
+Itapeva (771.000000/771.000000)
+Munhoz (502.000000/502.000000)
+Toledo (472.000000/472.000000)
+Taxa de utilizacao: 71.559633%
+Distancia total ate a sede: 96.797005
+Distancia media: 24.199251
+-------------------------------------------------------------
+Felisburgo tem 1.000000 mamografos alocados e atende aos seguintes municipios: 
+Felisburgo (565.000000/565.000000)
+Fronteira dos Vales (204.000000/330.000000)
+Joaíma (1040.000000/1040.000000)
+Palmópolis (419.000000/419.000000)
+Rio do Prado (371.000000/371.000000)
+Rubim (780.000000/780.000000)
+Taxa de utilizacao: 50.000000%
+Distancia total ate a sede: 233.839096
+Distancia media: 46.767818
+-------------------------------------------------------------
+Formiga tem 1.000000 mamografos alocados e atende aos seguintes municipios: 
+Camacho (96.000000/228.000000)
+Córrego Fundo (498.000000/498.000000)
+Formiga (6164.000000/6164.000000)
+Taxa de utilizacao: 100.000000%
+Distancia total ate a sede: 64.533501
+Distancia media: 32.266750
+-------------------------------------------------------------
+Frutal tem 2.000000 mamografos alocados e atende aos seguintes municipios: 
+Campo Florido (469.000000/469.000000)
+Comendador Gomes (200.000000/223.000000)
+Fronteira (990.000000/1100.000000)
+Frutal (4625.000000/4625.000000)
+Itapagipe (1215.000000/1215.000000)
+Pirajuba (243.000000/271.000000)
+Planura (784.000000/784.000000)
+Taxa de utilizacao: 63.080793%
+Distancia total ate a sede: 273.831787
+Distancia media: 45.638630
+-------------------------------------------------------------
+Governador Valadares tem 4.000000 mamografos alocados e atende aos seguintes municipios: 
+Alpercata (587.000000/587.000000)
+Frei Inocêncio (761.000000/761.000000)
+Governador Valadares (23316.000000/23316.000000)
+Jampruca (361.000000/361.000000)
+Marilac (299.000000/299.000000)
+Mathias Lobato (225.000000/225.000000)
+Taxa de utilizacao: 94.513909%
+Distancia total ate a sede: 216.093689
+Distancia media: 43.218739
+-------------------------------------------------------------
+Guaxupé tem 1.000000 mamografos alocados e atende aos seguintes municipios: 
+Guaranésia (1571.000000/1571.000000)
+Guaxupé (4513.000000/4513.000000)
+Jacuí (231.000000/644.000000)
+Juruaia (37.000000/764.000000)
+São Pedro da União (406.000000/406.000000)
+Taxa de utilizacao: 100.000000%
+Distancia total ate a sede: 107.147598
+Distancia media: 26.786900
+-------------------------------------------------------------
+Ibertioga tem 1.000000 mamografos alocados e atende aos seguintes municipios: 
+Antônio Carlos (185.000000/986.000000)
+Barroso (951.000000/1832.000000)
+Bias Fortes (294.000000/294.000000)
+Ibertioga (420.000000/420.000000)
+Madre de Deus de Minas (448.000000/448.000000)
+Pedro Teixeira (137.000000/137.000000)
+Piedade do Rio Grande (467.000000/467.000000)
+Santana do Garambéu (192.000000/192.000000)
+Santa Rita de Ibitipoca (285.000000/285.000000)
+Taxa de utilizacao: 50.000000%
+Distancia total ate a sede: 335.225494
+Distancia media: 41.903187
+-------------------------------------------------------------
+Ibirité tem 2.000000 mamografos alocados e atende aos seguintes municipios: 
+Ibirité (13077.000000/13077.000000)
+Sarzedo (439.000000/2283.000000)
+Taxa de utilizacao: 100.000000%
+Distancia total ate a sede: 10.860000
+Distancia media: 10.860000
+-------------------------------------------------------------
+Inhapim tem 1.000000 mamografos alocados e atende aos seguintes municipios: 
+Bugre (290.000000/290.000000)
+Entre Folhas (430.000000/430.000000)
+Iapu (893.000000/893.000000)
+Imbé de Minas (506.000000/506.000000)
+Inhapim (1994.000000/1994.000000)
+São Domingos das Dores (381.000000/381.000000)
+São João do Oriente (286.000000/639.000000)
+São Sebastião do Anta (481.000000/481.000000)
+Ubaporanga (955.000000/955.000000)
+Vargem Alegre (542.000000/542.000000)
+Taxa de utilizacao: 100.000000%
+Distancia total ate a sede: 218.181595
+Distancia media: 24.242399
+-------------------------------------------------------------
+Ipanema tem 1.000000 mamografos alocados e atende aos seguintes municipios: 
+Chalé (463.000000/463.000000)
+Conceição de Ipanema (371.000000/371.000000)
+Ipanema (1694.000000/1694.000000)
+Lajinha (895.000000/1480.000000)
+Mutum (2099.000000/2099.000000)
+Pocrane (740.000000/740.000000)
+São José do Mantimento (219.000000/219.000000)
+Taparuba (277.000000/277.000000)
+Taxa de utilizacao: 100.000000%
+Distancia total ate a sede: 238.990707
+Distancia media: 34.141529
+-------------------------------------------------------------
+Ipatinga tem 4.000000 mamografos alocados e atende aos seguintes municipios: 
+Ipaba (1285.000000/1285.000000)
+Ipatinga (22536.000000/22536.000000)
+Santana do Paraíso (2441.000000/2441.000000)
+Taxa de utilizacao: 97.151524%
+Distancia total ate a sede: 37.868198
+Distancia media: 18.934099
+-------------------------------------------------------------
+Itabira tem 2.000000 mamografos alocados e atende aos seguintes municipios: 
+Itabira (10255.000000/10255.000000)
+Itambé do Mato Dentro (188.000000/188.000000)
+Passabém (145.000000/145.000000)
+Santa Maria de Itabira (788.000000/788.000000)
+Taxa de utilizacao: 84.166913%
+Distancia total ate a sede: 129.152802
+Distancia media: 43.050934
+-------------------------------------------------------------
+Itabirinha tem 1.000000 mamografos alocados e atende aos seguintes municipios: 
+Central de Minas (523.000000/623.000000)
+Divino das Laranjeiras (403.000000/403.000000)
+Itabirinha (875.000000/875.000000)
+Mendes Pimentel (550.000000/550.000000)
+Nova Belém (244.000000/244.000000)
+Nova Módica (268.000000/268.000000)
+São Félix de Minas (238.000000/238.000000)
+São José do Divino (278.000000/278.000000)
+Taxa de utilizacao: 50.000000%
+Distancia total ate a sede: 283.709717
+Distancia media: 40.529961
+-------------------------------------------------------------
+Itabirito tem 1.000000 mamografos alocados e atende aos seguintes municipios: 
+Belo Vale (689.000000/689.000000)
+Itabirito (4087.000000/4087.000000)
+Rio Acima (781.000000/781.000000)
+Taxa de utilizacao: 82.228470%
+Distancia total ate a sede: 84.357605
+Distancia media: 42.178802
+-------------------------------------------------------------
+Itajubá tem 2.000000 mamografos alocados e atende aos seguintes municipios: 
+Brazópolis (640.000000/1207.000000)
+Conceição das Pedras (234.000000/234.000000)
+Delfim Moreira (690.000000/690.000000)
+Itajubá (8136.000000/8136.000000)
+Maria da Fé (1147.000000/1147.000000)
+Pedralva (960.000000/960.000000)
+Piranguçu (442.000000/442.000000)
+Piranguinho (704.000000/704.000000)
+São José do Alegre (360.000000/360.000000)
+Wenceslau Braz (203.000000/203.000000)
+Taxa de utilizacao: 100.000000%
+Distancia total ate a sede: 219.346008
+Distancia media: 24.371778
+-------------------------------------------------------------
+Itamarandiba tem 1.000000 mamografos alocados e atende aos seguintes municipios: 
+Capelinha (2312.000000/2312.000000)
+Carbonita (655.000000/655.000000)
+Itamarandiba (2148.000000/2148.000000)
+Senador Modestino Gonçalves (323.000000/323.000000)
+Taxa de utilizacao: 80.467594%
+Distancia total ate a sede: 147.459396
+Distancia media: 49.153133
+-------------------------------------------------------------
+Itanhandu tem 1.000000 mamografos alocados e atende aos seguintes municipios: 
+Alagoa (238.000000/238.000000)
+Itamonte (1251.000000/1251.000000)
+Itanhandu (1310.000000/1310.000000)
+Marmelópolis (254.000000/254.000000)
+Passa Quatro (1450.000000/1450.000000)
+Pouso Alto (560.000000/560.000000)
+São Sebastião do Rio Verde (196.000000/196.000000)
+Virgínia (764.000000/764.000000)
+Taxa de utilizacao: 89.124001%
+Distancia total ate a sede: 189.604599
+Distancia media: 27.086370
+-------------------------------------------------------------
+Itaúna tem 2.000000 mamografos alocados e atende aos seguintes municipios: 
+Itatiaiuçu (847.000000/847.000000)
+Itaúna (7977.000000/7977.000000)
+Mateus Leme (2480.000000/2480.000000)
+Taxa de utilizacao: 83.634211%
+Distancia total ate a sede: 47.854301
+Distancia media: 23.927151
+-------------------------------------------------------------
+Ituiutaba tem 2.000000 mamografos alocados e atende aos seguintes municipios: 
+Capinópolis (811.000000/1278.000000)
+Gurinhatã (540.000000/540.000000)
+Ituiutaba (8775.000000/8775.000000)
+Taxa de utilizacao: 74.918615%
+Distancia total ate a sede: 96.369400
+Distancia media: 48.184700
+-------------------------------------------------------------
+Iturama tem 1.000000 mamografos alocados e atende aos seguintes municipios: 
+Carneirinho (784.000000/784.000000)
+Iturama (2930.000000/2930.000000)
+Limeira do Oeste (554.000000/554.000000)
+São Francisco de Sales (458.000000/458.000000)
+União de Minas (293.000000/293.000000)
+Taxa de utilizacao: 74.267535%
+Distancia total ate a sede: 194.630508
+Distancia media: 48.657627
+-------------------------------------------------------------
+Jacinto tem 1.000000 mamografos alocados e atende aos seguintes municipios: 
+Jacinto (906.000000/906.000000)
+Jordânia (765.000000/765.000000)
+Salto da Divisa (477.000000/477.000000)
+Santa Maria do Salto (420.000000/420.000000)
+Santo Antônio do Jacinto (868.000000/868.000000)
+Taxa de utilizacao: 50.843445%
+Distancia total ate a sede: 199.363800
+Distancia media: 49.840950
+-------------------------------------------------------------
+Jacutinga tem 1.000000 mamografos alocados e atende aos seguintes municipios: 
+Albertina (228.000000/228.000000)
+Jacutinga (2041.000000/2041.000000)
+Monte Sião (1974.000000/1974.000000)
+Taxa de utilizacao: 62.784848%
+Distancia total ate a sede: 38.482899
+Distancia media: 19.241449
+-------------------------------------------------------------
+Janaúba tem 1.000000 mamografos alocados e atende aos seguintes municipios: 
+Janaúba (5007.000000/5007.000000)
+Nova Porteirinha (497.000000/497.000000)
+Verdelândia (463.000000/463.000000)
+Taxa de utilizacao: 88.295354%
+Distancia total ate a sede: 43.713799
+Distancia media: 21.856899
+-------------------------------------------------------------
+Januária tem 1.000000 mamografos alocados e atende aos seguintes municipios: 
+Bonito de Minas (612.000000/612.000000)
+Cônego Marinho (482.000000/482.000000)
+Januária (4579.000000/4579.000000)
+Pedras de Maria da Cruz (856.000000/856.000000)
+Taxa de utilizacao: 96.611423%
+Distancia total ate a sede: 97.355804
+Distancia media: 32.451935
+-------------------------------------------------------------
+João Monlevade tem 2.000000 mamografos alocados e atende aos seguintes municipios: 
+Bela Vista de Minas (840.000000/840.000000)
+João Monlevade (7329.000000/7329.000000)
+Nova Era (1488.000000/1488.000000)
+Rio Piracicaba (1329.000000/1329.000000)
+São Domingos do Prata (1509.000000/1509.000000)
+Taxa de utilizacao: 92.445990%
+Distancia total ate a sede: 99.754997
+Distancia media: 24.938749
+-------------------------------------------------------------
+João Pinheiro tem 1.000000 mamografos alocados e atende aos seguintes municipios: 
+João Pinheiro (3257.000000/3257.000000)
+Lagoa Grande (658.000000/658.000000)
+Taxa de utilizacao: 57.931341%
+Distancia total ate a sede: 59.484901
+Distancia media: 59.484901
+-------------------------------------------------------------
+Juiz de Fora tem 8.000000 mamografos alocados e atende aos seguintes municipios: 
+Belmiro Braga (256.000000/256.000000)
+Juiz de Fora (52925.000000/52925.000000)
+Matias Barbosa (649.000000/1306.000000)
+Simão Pereira (234.000000/234.000000)
+Taxa de utilizacao: 100.000000%
+Distancia total ate a sede: 92.768303
+Distancia media: 30.922768
+-------------------------------------------------------------
+Lagamar tem 1.000000 mamografos alocados e atende aos seguintes municipios: 
+Lagamar (688.000000/688.000000)
+Presidente Olegário (1018.000000/1564.000000)
+Vazante (1673.000000/1673.000000)
+Taxa de utilizacao: 50.000000%
+Distancia total ate a sede: 84.613800
+Distancia media: 42.306900
+-------------------------------------------------------------
+Lagoa da Prata tem 1.000000 mamografos alocados e atende aos seguintes municipios: 
+Lagoa da Prata (4173.000000/4173.000000)
+Luz (459.000000/1592.000000)
+Santo Antônio do Monte (2126.000000/2126.000000)
+Taxa de utilizacao: 100.000000%
+Distancia total ate a sede: 63.134300
+Distancia media: 31.567150
+-------------------------------------------------------------
+Lagoa Santa tem 1.000000 mamografos alocados e atende aos seguintes municipios: 
+Lagoa Santa (5503.000000/5503.000000)
+Pedro Leopoldo (191.000000/5576.000000)
+Taxa de utilizacao: 84.255697%
+Distancia total ate a sede: 27.500999
+Distancia media: 27.500999
+-------------------------------------------------------------
+Lambari tem 1.000000 mamografos alocados e atende aos seguintes municipios: 
+Cambuquira (915.000000/1099.000000)
+Conceição do Rio Verde (664.000000/1030.000000)
+Cristina (328.000000/839.000000)
+Jesuânia (421.000000/421.000000)
+Lambari (1781.000000/1781.000000)
+Olímpio Noronha (241.000000/241.000000)
+Taxa de utilizacao: 64.368156%
+Distancia total ate a sede: 142.468994
+Distancia media: 28.493799
+-------------------------------------------------------------
+Lavras tem 2.000000 mamografos alocados e atende aos seguintes municipios: 
+Ijaci (511.000000/511.000000)
+Ingaí (214.000000/214.000000)
+Itumirim (509.000000/509.000000)
+Lavras (8937.000000/8937.000000)
+Luminárias (418.000000/418.000000)
+Ribeirão Vermelho (365.000000/365.000000)
+Taxa de utilizacao: 81.044688%
+Distancia total ate a sede: 119.244293
+Distancia media: 23.848858
+-------------------------------------------------------------
+Leopoldina tem 1.000000 mamografos alocados e atende aos seguintes municipios: 
+Laranjal (612.000000/612.000000)
+Leopoldina (4631.000000/4631.000000)
+Palma (551.000000/557.000000)
+Recreio (961.000000/961.000000)
+Santana de Cataguases (3.000000/363.000000)
+Taxa de utilizacao: 100.000000%
+Distancia total ate a sede: 159.623505
+Distancia media: 39.905876
+-------------------------------------------------------------
+Machado tem 1.000000 mamografos alocados e atende aos seguintes municipios: 
+Campestre (1082.000000/1680.000000)
+Carvalhópolis (306.000000/306.000000)
+Espírito Santo do Dourado (328.000000/397.000000)
+Machado (3354.000000/3354.000000)
+Poço Fundo (1440.000000/1440.000000)
+São João da Mata (248.000000/248.000000)
+Taxa de utilizacao: 100.000000%
+Distancia total ate a sede: 161.082108
+Distancia media: 32.216423
+-------------------------------------------------------------
+Malacacheta tem 1.000000 mamografos alocados e atende aos seguintes municipios: 
+Angelândia (530.000000/530.000000)
+Franciscópolis (368.000000/368.000000)
+Malacacheta (1410.000000/1410.000000)
+Poté (1185.000000/1185.000000)
+Setubinha (631.000000/631.000000)
+Taxa de utilizacao: 61.023972%
+Distancia total ate a sede: 140.048599
+Distancia media: 35.012150
+-------------------------------------------------------------
+Manga tem 1.000000 mamografos alocados e atende aos seguintes municipios: 
+Itacarambi (1127.000000/1127.000000)
+Manga (1290.000000/1290.000000)
+Matias Cardoso (598.000000/598.000000)
+Miravânia (294.000000/294.000000)
+São João das Missões (551.000000/551.000000)
+Taxa de utilizacao: 57.117490%
+Distancia total ate a sede: 144.548004
+Distancia media: 36.137001
+-------------------------------------------------------------
+Manhuaçu tem 1.000000 mamografos alocados e atende aos seguintes municipios: 
+Lajinha (250.000000/1480.000000)
+Manhuaçu (6508.000000/6508.000000)
+Taxa de utilizacao: 100.000000%
+Distancia total ate a sede: 55.834702
+Distancia media: 55.834702
+-------------------------------------------------------------
+Manhumirim tem 1.000000 mamografos alocados e atende aos seguintes municipios: 
+Alto Caparaó (435.000000/435.000000)
+Caparaó (338.000000/338.000000)
+Durandé (538.000000/538.000000)
+Luisburgo (46.000000/436.000000)
+Manhumirim (1749.000000/1749.000000)
+Martins Soares (586.000000/586.000000)
+Alto Jequitibá (694.000000/694.000000)
+Reduto (506.000000/506.000000)
+Santana do Manhuaçu (605.000000/605.000000)
+Simonésia (1261.000000/1261.000000)
+Taxa de utilizacao: 100.000000%
+Distancia total ate a sede: 241.431000
+Distancia media: 26.825666
+-------------------------------------------------------------
+Mantena tem 1.000000 mamografos alocados e atende aos seguintes municipios: 
+Central de Minas (100.000000/623.000000)
+Cuparaque (383.000000/383.000000)
+Goiabeira (84.000000/269.000000)
+Mantena (2315.000000/2315.000000)
+São João do Manteninha (497.000000/497.000000)
+Taxa de utilizacao: 50.000000%
+Distancia total ate a sede: 165.509995
+Distancia media: 41.377499
+-------------------------------------------------------------
+Mariana tem 1.000000 mamografos alocados e atende aos seguintes municipios: 
+Acaiaca (349.000000/349.000000)
+Diogo de Vasconcelos (303.000000/303.000000)
+Mariana (4453.000000/4453.000000)
+Piranga (1234.000000/1234.000000)
+Taxa de utilizacao: 93.799941%
+Distancia total ate a sede: 133.702896
+Distancia media: 44.567631
+-------------------------------------------------------------
+Matipó tem 1.000000 mamografos alocados e atende aos seguintes municipios: 
+Abre Campo (689.000000/1104.000000)
+Caputira (708.000000/708.000000)
+Matipó (1301.000000/1301.000000)
+Santa Margarida (1171.000000/1171.000000)
+Sericita (499.000000/499.000000)
+Taxa de utilizacao: 64.634507%
+Distancia total ate a sede: 110.320702
+Distancia media: 27.580175
+-------------------------------------------------------------
+Matozinhos tem 1.000000 mamografos alocados e atende aos seguintes municipios: 
+Baldim (697.000000/697.000000)
+Capim Branco (811.000000/811.000000)
+Funilândia (355.000000/355.000000)
+Jequitibá (173.000000/412.000000)
+Matozinhos (2942.000000/2942.000000)
+Pedro Leopoldo (893.000000/5576.000000)
+Prudente de Morais (887.000000/887.000000)
+Taxa de utilizacao: 100.000000%
+Distancia total ate a sede: 176.071899
+Distancia media: 29.345316
+-------------------------------------------------------------
+Medina tem 1.000000 mamografos alocados e atende aos seguintes municipios: 
+Comercinho (471.000000/471.000000)
+Itaobim (1503.000000/1503.000000)
+Medina (1453.000000/1453.000000)
+Pedra Azul (1434.000000/1726.000000)
+Taxa de utilizacao: 71.929565%
+Distancia total ate a sede: 134.092697
+Distancia media: 44.697567
+-------------------------------------------------------------
+Minas Novas tem 1.000000 mamografos alocados e atende aos seguintes municipios: 
+Berilo (825.000000/825.000000)
+Chapada do Norte (956.000000/956.000000)
+Leme do Prado (334.000000/334.000000)
+Minas Novas (1932.000000/1932.000000)
+Turmalina (1281.000000/1281.000000)
+Veredinha (415.000000/415.000000)
+Taxa de utilizacao: 84.980764%
+Distancia total ate a sede: 178.636505
+Distancia media: 35.727303
+-------------------------------------------------------------
+Mirabela tem 1.000000 mamografos alocados e atende aos seguintes municipios: 
+Brasília de Minas (1683.000000/2290.000000)
+Luislândia (394.000000/394.000000)
+Mirabela (962.000000/962.000000)
+Patis (368.000000/368.000000)
+Taxa de utilizacao: 50.414324%
+Distancia total ate a sede: 134.178497
+Distancia media: 44.726166
+-------------------------------------------------------------
+Monte Azul tem 1.000000 mamografos alocados e atende aos seguintes municipios: 
+Catuti (391.000000/391.000000)
+Espinosa (2303.000000/2303.000000)
+Gameleiras (392.000000/392.000000)
+Mamonas (576.000000/576.000000)
+Mato Verde (1026.000000/1026.000000)
+Monte Azul (1822.000000/1822.000000)
+Taxa de utilizacao: 96.330275%
+Distancia total ate a sede: 180.492584
+Distancia media: 36.098518
+-------------------------------------------------------------
+Monte Carmelo tem 1.000000 mamografos alocados e atende aos seguintes municipios: 
+Abadia dos Dourados (600.000000/600.000000)
+Coromandel (1262.000000/2427.000000)
+Douradoquara (161.000000/161.000000)
+Estrela do Sul (603.000000/603.000000)
+Grupiara (122.000000/122.000000)
+Monte Carmelo (4010.000000/4010.000000)
+Taxa de utilizacao: 100.000000%
+Distancia total ate a sede: 220.915298
+Distancia media: 44.183060
+-------------------------------------------------------------
+Monte Santo de Minas tem 1.000000 mamografos alocados e atende aos seguintes municipios: 
+Arceburgo (776.000000/776.000000)
+Itamogi (895.000000/895.000000)
+Monte Santo de Minas (1894.000000/1894.000000)
+Taxa de utilizacao: 52.752294%
+Distancia total ate a sede: 40.556999
+Distancia media: 20.278500
+-------------------------------------------------------------
+Montes Claros tem 5.000000 mamografos alocados e atende aos seguintes municipios: 
+Francisco Sá (1767.000000/1767.000000)
+Glaucilândia (234.000000/234.000000)
+Juramento (326.000000/326.000000)
+Montes Claros (30425.000000/30425.000000)
+Taxa de utilizacao: 96.928085%
+Distancia total ate a sede: 123.724701
+Distancia media: 41.241566
+-------------------------------------------------------------
+Muriaé tem 2.000000 mamografos alocados e atende aos seguintes municipios: 
+Antônio Prado de Minas (148.000000/151.000000)
+Barão de Monte Alto (485.000000/485.000000)
+Eugenópolis (919.000000/919.000000)
+Miradouro (849.000000/849.000000)
+Miraí (631.000000/1181.000000)
+Muriaé (9301.000000/9301.000000)
+Patrocínio do Muriaé (498.000000/498.000000)
+Rosário da Limeira (375.000000/375.000000)
+Santana de Cataguases (3.000000/363.000000)
+Vieiras (307.000000/310.000000)
+Taxa de utilizacao: 100.000000%
+Distancia total ate a sede: 312.586609
+Distancia media: 34.731846
+-------------------------------------------------------------
+Muzambinho tem 1.000000 mamografos alocados e atende aos seguintes municipios: 
+Cabo Verde (991.000000/991.000000)
+Juruaia (727.000000/764.000000)
+Monte Belo (1069.000000/1069.000000)
+Muzambinho (1806.000000/1806.000000)
+Nova Resende (1201.000000/1201.000000)
+Taxa de utilizacao: 85.735425%
+Distancia total ate a sede: 107.322701
+Distancia media: 26.830675
+-------------------------------------------------------------
+Nanuque tem 1.000000 mamografos alocados e atende aos seguintes municipios: 
+Carlos Chagas (1510.000000/1510.000000)
+Nanuque (3090.000000/3090.000000)
+Serra dos Aimorés (590.000000/590.000000)
+Taxa de utilizacao: 76.797869%
+Distancia total ate a sede: 73.355698
+Distancia media: 36.677849
+-------------------------------------------------------------
+Nazareno tem 1.000000 mamografos alocados e atende aos seguintes municipios: 
+Bom Sucesso (1573.000000/1573.000000)
+Carrancas (351.000000/351.000000)
+Conceição da Barra de Minas (313.000000/313.000000)
+Ibituruna (220.000000/220.000000)
+Itutinga (346.000000/346.000000)
+Nazareno (674.000000/674.000000)
+São Tiago (892.000000/892.000000)
+Taxa de utilizacao: 64.649305%
+Distancia total ate a sede: 201.401886
+Distancia media: 33.566982
+-------------------------------------------------------------
+Nova Ponte tem 1.000000 mamografos alocados e atende aos seguintes municipios: 
+Indianópolis (489.000000/489.000000)
+Iraí de Minas (504.000000/504.000000)
+Nova Ponte (936.000000/936.000000)
+Pedrinópolis (288.000000/288.000000)
+Romaria (317.000000/317.000000)
+Santa Juliana (900.000000/900.000000)
+Taxa de utilizacao: 50.813850%
+Distancia total ate a sede: 236.362198
+Distancia media: 47.272438
+-------------------------------------------------------------
+Nova Serrana tem 1.000000 mamografos alocados e atende aos seguintes municipios: 
+Conceição do Pará (450.000000/450.000000)
+Leandro Ferreira (269.000000/269.000000)
+Nova Serrana (4655.000000/4655.000000)
+Perdigão (697.000000/697.000000)
+Pitangui (687.000000/2205.000000)
+Taxa de utilizacao: 100.000000%
+Distancia total ate a sede: 93.407394
+Distancia media: 23.351849
+-------------------------------------------------------------
+Novo Cruzeiro tem 1.000000 mamografos alocados e atende aos seguintes municipios: 
+Itaipé (691.000000/691.000000)
+Ladainha (1061.000000/1061.000000)
+Novo Cruzeiro (1893.000000/1893.000000)
+Taxa de utilizacao: 53.936076%
+Distancia total ate a sede: 70.491203
+Distancia media: 35.245602
+-------------------------------------------------------------
+Oliveira tem 1.000000 mamografos alocados e atende aos seguintes municipios: 
+Camacho (132.000000/228.000000)
+Carmo da Mata (977.000000/977.000000)
+Itapecerica (1418.000000/2028.000000)
+Oliveira (3675.000000/3675.000000)
+São Francisco de Paula (556.000000/556.000000)
+Taxa de utilizacao: 100.000000%
+Distancia total ate a sede: 145.309601
+Distancia media: 36.327400
+-------------------------------------------------------------
+Ouro Fino tem 1.000000 mamografos alocados e atende aos seguintes municipios: 
+Borda da Mata (1658.000000/1658.000000)
+Bueno Brandão (939.000000/939.000000)
+Inconfidentes (647.000000/647.000000)
+Ipuiúna (418.000000/863.000000)
+Ouro Fino (2952.000000/2952.000000)
+Senador José Bento (144.000000/144.000000)
+Taxa de utilizacao: 100.000000%
+Distancia total ate a sede: 153.883209
+Distancia media: 30.776642
+-------------------------------------------------------------
+Ouro Preto tem 1.000000 mamografos alocados e atende aos seguintes municipios: 
+Ouro Branco (646.000000/3081.000000)
+Ouro Preto (6112.000000/6112.000000)
+Taxa de utilizacao: 100.000000%
+Distancia total ate a sede: 34.303799
+Distancia media: 34.303799
+-------------------------------------------------------------
+Padre Paraíso tem 1.000000 mamografos alocados e atende aos seguintes municipios: 
+Caraí (1504.000000/1504.000000)
+Catuji (404.000000/404.000000)
+Monte Formoso (267.000000/267.000000)
+Padre Paraíso (1363.000000/1363.000000)
+Ponto dos Volantes (733.000000/733.000000)
+Taxa de utilizacao: 63.199171%
+Distancia total ate a sede: 180.447891
+Distancia media: 45.111973
+-------------------------------------------------------------
+Paracatu tem 1.000000 mamografos alocados e atende aos seguintes municipios: 
+Paracatu (6355.000000/6355.000000)
+Taxa de utilizacao: 94.036697%
+Distancia total ate a sede: 0.000000
+Distancia media: 0
+-------------------------------------------------------------
+Pará de Minas tem 2.000000 mamografos alocados e atende aos seguintes municipios: 
+Florestal (663.000000/663.000000)
+Igaratinga (738.000000/738.000000)
+Onça de Pitangui (237.000000/237.000000)
+Pará de Minas (7641.000000/7641.000000)
+Pequi (386.000000/386.000000)
+Pitangui (1518.000000/2205.000000)
+São José da Varginha (379.000000/379.000000)
+Taxa de utilizacao: 85.543060%
+Distancia total ate a sede: 176.059402
+Distancia media: 29.343233
+-------------------------------------------------------------
+Paraisópolis tem 1.000000 mamografos alocados e atende aos seguintes municipios: 
+Brazópolis (567.000000/1207.000000)
+Conceição dos Ouros (870.000000/870.000000)
+Consolação (144.000000/144.000000)
+Gonçalves (376.000000/376.000000)
+Paraisópolis (1739.000000/1739.000000)
+Sapucaí-Mirim (537.000000/537.000000)
+Taxa de utilizacao: 62.636875%
+Distancia total ate a sede: 111.884804
+Distancia media: 22.376961
+-------------------------------------------------------------
+Passos tem 2.000000 mamografos alocados e atende aos seguintes municipios: 
+Bom Jesus da Penha (368.000000/368.000000)
+Fortaleza de Minas (352.000000/352.000000)
+Itaú de Minas (1494.000000/1494.000000)
+Passos (9606.000000/9606.000000)
+São João Batista do Glória (661.000000/661.000000)
+São José da Barra (584.000000/584.000000)
+Taxa de utilizacao: 96.663214%
+Distancia total ate a sede: 136.530899
+Distancia media: 27.306179
+-------------------------------------------------------------
+Patos de Minas tem 3.000000 mamografos alocados e atende aos seguintes municipios: 
+Lagoa Formosa (1067.000000/1542.000000)
+Patos de Minas (13728.000000/13728.000000)
+Presidente Olegário (546.000000/1564.000000)
+Taxa de utilizacao: 75.668344%
+Distancia total ate a sede: 59.061802
+Distancia media: 29.530901
+-------------------------------------------------------------
+Patrocínio tem 2.000000 mamografos alocados e atende aos seguintes municipios: 
+Cruzeiro da Fortaleza (258.000000/258.000000)
+Guimarânia (623.000000/623.000000)
+Patrocínio (7004.000000/7004.000000)
+Serra do Salitre (801.000000/801.000000)
+Taxa de utilizacao: 64.264575%
+Distancia total ate a sede: 122.284599
+Distancia media: 40.761532
+-------------------------------------------------------------
+Peçanha tem 1.000000 mamografos alocados e atende aos seguintes municipios: 
+Cantagalo (304.000000/304.000000)
+Coroaci (744.000000/744.000000)
+Nacip Raydan (222.000000/222.000000)
+Peçanha (1174.000000/1174.000000)
+São João Evangelista (1223.000000/1223.000000)
+Virgolândia (442.000000/442.000000)
+Taxa de utilizacao: 60.802012%
+Distancia total ate a sede: 171.922897
+Distancia media: 34.384579
+-------------------------------------------------------------
+Perdões tem 1.000000 mamografos alocados e atende aos seguintes municipios: 
+Cana Verde (474.000000/474.000000)
+Nepomuceno (2188.000000/2188.000000)
+Perdões (1838.000000/1838.000000)
+Santana do Jacaré (387.000000/387.000000)
+Santo Antônio do Amparo (1472.000000/1472.000000)
+Taxa de utilizacao: 94.095886%
+Distancia total ate a sede: 104.675499
+Distancia media: 26.168875
+-------------------------------------------------------------
+Pirapora tem 1.000000 mamografos alocados e atende aos seguintes municipios: 
+Buritizeiro (1626.000000/1745.000000)
+Pirapora (4228.000000/4228.000000)
+Taxa de utilizacao: 86.623261%
+Distancia total ate a sede: 9.671100
+Distancia media: 9.671100
+-------------------------------------------------------------
+Piumhi tem 1.000000 mamografos alocados e atende aos seguintes municipios: 
+Capitólio (762.000000/762.000000)
+Doresópolis (118.000000/118.000000)
+Guapé (1130.000000/1130.000000)
+Pimenta (726.000000/726.000000)
+Piumhi (3039.000000/3039.000000)
+Vargem Bonita (167.000000/167.000000)
+Taxa de utilizacao: 87.925422%
+Distancia total ate a sede: 181.186005
+Distancia media: 36.237202
+-------------------------------------------------------------
+Poços de Caldas tem 3.000000 mamografos alocados e atende aos seguintes municipios: 
+Bandeira do Sul (455.000000/455.000000)
+Botelhos (1286.000000/1286.000000)
+Caldas (1304.000000/1304.000000)
+Campestre (598.000000/1680.000000)
+Poços de Caldas (14708.000000/14708.000000)
+Taxa de utilizacao: 90.514945%
+Distancia total ate a sede: 141.823700
+Distancia media: 35.455925
+-------------------------------------------------------------
+Pompéu tem 1.000000 mamografos alocados e atende aos seguintes municipios: 
+Martinho Campos (1115.000000/1115.000000)
+Papagaios (1089.000000/1089.000000)
+Pompéu (2366.000000/2366.000000)
+Taxa de utilizacao: 67.623557%
+Distancia total ate a sede: 74.581001
+Distancia media: 37.290501
+-------------------------------------------------------------
+Ponte Nova tem 1.000000 mamografos alocados e atende aos seguintes municipios: 
+Amparo do Serra (417.000000/417.000000)
+Guaraciaba (660.000000/883.000000)
+Oratórios (375.000000/375.000000)
+Ponte Nova (5306.000000/5306.000000)
+Taxa de utilizacao: 100.000000%
+Distancia total ate a sede: 74.203804
+Distancia media: 24.734602
+-------------------------------------------------------------
+Porteirinha tem 1.000000 mamografos alocados e atende aos seguintes municipios: 
+Pai Pedro (422.000000/422.000000)
+Porteirinha (2944.000000/2944.000000)
+Riacho dos Machados (580.000000/580.000000)
+Serranópolis de Minas (344.000000/344.000000)
+Taxa de utilizacao: 63.480320%
+Distancia total ate a sede: 84.803696
+Distancia media: 28.267899
+-------------------------------------------------------------
+Pouso Alegre tem 2.000000 mamografos alocados e atende aos seguintes municipios: 
+Congonhal (1070.000000/1070.000000)
+Espírito Santo do Dourado (69.000000/397.000000)
+Pouso Alegre (12377.000000/12377.000000)
+Taxa de utilizacao: 100.000000%
+Distancia total ate a sede: 43.977798
+Distancia media: 21.988899
+-------------------------------------------------------------
+Ribeirão das Neves tem 4.000000 mamografos alocados e atende aos seguintes municipios: 
+Pedro Leopoldo (2640.000000/5576.000000)
+Ribeirão das Neves (24392.000000/24392.000000)
+Taxa de utilizacao: 100.000000%
+Distancia total ate a sede: 21.118099
+Distancia media: 21.118099
+-------------------------------------------------------------
+Rio Casca tem 1.000000 mamografos alocados e atende aos seguintes municipios: 
+Abre Campo (415.000000/1104.000000)
+Jequeri (1034.000000/1034.000000)
+Piedade de Ponte Nova (315.000000/315.000000)
+Raul Soares (2062.000000/2062.000000)
+Rio Casca (1110.000000/1110.000000)
+Santo Antônio do Grama (334.000000/334.000000)
+São Pedro dos Ferros (673.000000/673.000000)
+Urucânia (815.000000/815.000000)
+Taxa de utilizacao: 100.000000%
+Distancia total ate a sede: 178.264313
+Distancia media: 25.466330
+-------------------------------------------------------------
+Rio Pomba tem 1.000000 mamografos alocados e atende aos seguintes municipios: 
+Dona Euzébia (188.000000/563.000000)
+Guarani (750.000000/750.000000)
+Mercês (886.000000/886.000000)
+Piraúba (939.000000/939.000000)
+Rio Pomba (1529.000000/1529.000000)
+Silveirânia (201.000000/201.000000)
+Tabuleiro (343.000000/343.000000)
+Taxa de utilizacao: 71.559633%
+Distancia total ate a sede: 161.916382
+Distancia media: 26.986063
+-------------------------------------------------------------
+Rio Vermelho tem 1.000000 mamografos alocados e atende aos seguintes municipios: 
+Coluna (611.000000/611.000000)
+Felício dos Santos (348.000000/348.000000)
+Frei Lagonegro (227.000000/227.000000)
+Materlândia (335.000000/335.000000)
+Paulistas (367.000000/367.000000)
+Rio Vermelho (916.000000/916.000000)
+São José do Jacuri (462.000000/478.000000)
+Serra Azul de Minas (181.000000/252.000000)
+Taxa de utilizacao: 51.006215%
+Distancia total ate a sede: 260.557709
+Distancia media: 37.222530
+-------------------------------------------------------------
+Sabará tem 3.000000 mamografos alocados e atende aos seguintes municipios: 
+Nova Lima (7797.000000/8115.000000)
+Raposos (1387.000000/1387.000000)
+Sabará (11090.000000/11090.000000)
+Taxa de utilizacao: 100.000000%
+Distancia total ate a sede: 34.108501
+Distancia media: 17.054251
+-------------------------------------------------------------
+Salinas tem 1.000000 mamografos alocados e atende aos seguintes municipios: 
+Fruta de Leite (339.000000/339.000000)
+Novorizonte (350.000000/350.000000)
+Rubelita (424.000000/424.000000)
+Salinas (3145.000000/3145.000000)
+Taxa de utilizacao: 63.006807%
+Distancia total ate a sede: 98.036201
+Distancia media: 32.678734
+-------------------------------------------------------------
+Santa Luzia tem 3.000000 mamografos alocados e atende aos seguintes municipios: 
+Jaboticatubas (1740.000000/1740.000000)
+Santa Luzia (16940.000000/16940.000000)
+Taquaraçu de Minas (313.000000/313.000000)
+Taxa de utilizacao: 93.681563%
+Distancia total ate a sede: 67.574203
+Distancia media: 33.787102
+-------------------------------------------------------------
+Santa Maria do Suaçuí tem 1.000000 mamografos alocados e atende aos seguintes municipios: 
+Água Boa (911.000000/911.000000)
+José Raydan (330.000000/330.000000)
+Santa Maria do Suaçuí (1047.000000/1047.000000)
+São José do Jacuri (16.000000/478.000000)
+São Pedro do Suaçuí (402.000000/402.000000)
+São Sebastião do Maranhão (673.000000/673.000000)
+Taxa de utilizacao: 50.000000%
+Distancia total ate a sede: 167.703598
+Distancia media: 33.540718
+-------------------------------------------------------------
+Santa Rita do Sapucaí tem 1.000000 mamografos alocados e atende aos seguintes municipios: 
+Cachoeira de Minas (945.000000/945.000000)
+Natércia (421.000000/421.000000)
+Santa Rita do Sapucaí (3348.000000/3348.000000)
+São Sebastião da Bela Vista (398.000000/398.000000)
+Taxa de utilizacao: 75.643682%
+Distancia total ate a sede: 74.766800
+Distancia media: 24.922266
+-------------------------------------------------------------
+Santos Dumont tem 1.000000 mamografos alocados e atende aos seguintes municipios: 
+Aracitaba (206.000000/206.000000)
+Ewbank da Câmara (306.000000/306.000000)
+Oliveira Fortes (186.000000/186.000000)
+Paiva (155.000000/155.000000)
+Piau (256.000000/256.000000)
+Santa Bárbara do Tugúrio (358.000000/358.000000)
+Santos Dumont (4220.000000/4220.000000)
+Taxa de utilizacao: 84.152116%
+Distancia total ate a sede: 197.757706
+Distancia media: 32.959618
+-------------------------------------------------------------
+São Gonçalo do Sapucaí tem 1.000000 mamografos alocados e atende aos seguintes municipios: 
+Campanha (1358.000000/1358.000000)
+Careaçu (514.000000/514.000000)
+Cordislândia (268.000000/268.000000)
+Heliodora (551.000000/551.000000)
+Monsenhor Paulo (646.000000/646.000000)
+São Gonçalo do Sapucaí (2016.000000/2016.000000)
+Silvianópolis (502.000000/502.000000)
+Turvolândia (381.000000/381.000000)
+Taxa de utilizacao: 92.275821%
+Distancia total ate a sede: 224.654892
+Distancia media: 32.093555
+-------------------------------------------------------------
+São Gotardo tem 1.000000 mamografos alocados e atende aos seguintes municipios: 
+Matutina (375.000000/375.000000)
+Rio Paranaíba (956.000000/956.000000)
+São Gotardo (2523.000000/2523.000000)
+Serra da Saudade (64.000000/64.000000)
+Tiros (576.000000/576.000000)
+Taxa de utilizacao: 66.498964%
+Distancia total ate a sede: 159.145096
+Distancia media: 39.786274
+-------------------------------------------------------------
+São João da Ponte tem 1.000000 mamografos alocados e atende aos seguintes municipios: 
+Ibiracatu (333.000000/333.000000)
+Japonvar (533.000000/533.000000)
+Lontra (623.000000/623.000000)
+São João da Ponte (1666.000000/1666.000000)
+Varzelândia (1189.000000/1189.000000)
+Taxa de utilizacao: 64.279373%
+Distancia total ate a sede: 160.434204
+Distancia media: 40.108551
+-------------------------------------------------------------
+São João del Rei tem 2.000000 mamografos alocados e atende aos seguintes municipios: 
+Barroso (881.000000/1832.000000)
+Coronel Xavier Chaves (286.000000/286.000000)
+Lagoa Dourada (98.000000/949.000000)
+Prados (765.000000/765.000000)
+Resende Costa (1051.000000/1051.000000)
+Ritápolis (467.000000/467.000000)
+Santa Cruz de Minas (732.000000/732.000000)
+São João del Rei (8522.000000/8522.000000)
+Tiradentes (714.000000/714.000000)
+Taxa de utilizacao: 100.000000%
+Distancia total ate a sede: 186.293594
+Distancia media: 23.286699
+-------------------------------------------------------------
+São João Nepomuceno tem 1.000000 mamografos alocados e atende aos seguintes municipios: 
+Coronel Pacheco (288.000000/288.000000)
+Descoberto (412.000000/412.000000)
+Itamarati de Minas (401.000000/401.000000)
+Rio Novo (763.000000/763.000000)
+Rochedo de Minas (209.000000/209.000000)
+São João Nepomuceno (2429.000000/2429.000000)
+Taxa de utilizacao: 66.617342%
+Distancia total ate a sede: 142.105499
+Distancia media: 28.421101
+-------------------------------------------------------------
+São Joaquim de Bicas tem 1.000000 mamografos alocados e atende aos seguintes municipios: 
+Igarapé (3356.000000/3356.000000)
+Juatuba (1463.000000/2001.000000)
+São Joaquim de Bicas (1939.000000/1939.000000)
+Taxa de utilizacao: 100.000000%
+Distancia total ate a sede: 23.152100
+Distancia media: 11.576050
+-------------------------------------------------------------
+São Lourenço tem 1.000000 mamografos alocados e atende aos seguintes municipios: 
+Carmo de Minas (1128.000000/1128.000000)
+Cristina (511.000000/839.000000)
+Dom Viçoso (271.000000/271.000000)
+São Lourenço (4370.000000/4370.000000)
+Soledade de Minas (478.000000/478.000000)
+Taxa de utilizacao: 100.000000%
+Distancia total ate a sede: 75.273697
+Distancia media: 18.818424
+-------------------------------------------------------------
+São Romão tem 1.000000 mamografos alocados e atende aos seguintes municipios: 
+Campo Azul (250.000000/250.000000)
+Icaraí de Minas (639.000000/639.000000)
+Ponto Chique (251.000000/251.000000)
+São Francisco (3484.000000/3484.000000)
+São Romão (699.000000/699.000000)
+Ubaí (738.000000/738.000000)
+Taxa de utilizacao: 89.686298%
+Distancia total ate a sede: 235.882401
+Distancia media: 47.176479
+-------------------------------------------------------------
+São Sebastião do Paraíso tem 1.000000 mamografos alocados e atende aos seguintes municipios: 
+Jacuí (413.000000/644.000000)
+São Sebastião do Paraíso (5826.000000/5826.000000)
+São Tomás de Aquino (519.000000/519.000000)
+Taxa de utilizacao: 100.000000%
+Distancia total ate a sede: 62.617100
+Distancia media: 31.308550
+-------------------------------------------------------------
+Serro tem 1.000000 mamografos alocados e atende aos seguintes municipios: 
+Alvorada de Minas (231.000000/231.000000)
+Presidente Kubitschek (189.000000/189.000000)
+Sabinópolis (1148.000000/1148.000000)
+Santo Antônio do Itambé (256.000000/256.000000)
+Serra Azul de Minas (71.000000/252.000000)
+Serro (1484.000000/1484.000000)
+Taxa de utilizacao: 50.000000%
+Distancia total ate a sede: 174.300415
+Distancia media: 34.860085
+-------------------------------------------------------------
+Sete Lagoas tem 3.000000 mamografos alocados e atende aos seguintes municipios: 
+Jequitibá (239.000000/412.000000)
+Sete Lagoas (20035.000000/20035.000000)
+Taxa de utilizacao: 100.000000%
+Distancia total ate a sede: 37.365101
+Distancia media: 37.365101
+-------------------------------------------------------------
+Taiobeiras tem 1.000000 mamografos alocados e atende aos seguintes municipios: 
+Curral de Dentro (507.000000/507.000000)
+Indaiabira (99.000000/546.000000)
+Rio Pardo de Minas (1905.000000/1905.000000)
+Taiobeiras (2417.000000/2417.000000)
+Taxa de utilizacao: 72.920983%
+Distancia total ate a sede: 135.633102
+Distancia media: 45.211033
+-------------------------------------------------------------
+Tarumirim tem 1.000000 mamografos alocados e atende aos seguintes municipios: 
+Alvarenga (311.000000/311.000000)
+Capitão Andrade (414.000000/414.000000)
+Dom Cavati (471.000000/471.000000)
+Engenheiro Caldas (869.000000/869.000000)
+Fernandes Tourinho (292.000000/292.000000)
+Itanhomi (1023.000000/1023.000000)
+São João do Oriente (353.000000/639.000000)
+Sobrália (459.000000/459.000000)
+Tarumirim (1104.000000/1104.000000)
+Taxa de utilizacao: 78.366381%
+Distancia total ate a sede: 267.422913
+Distancia media: 33.427864
+-------------------------------------------------------------
+Teófilo Otoni tem 2.000000 mamografos alocados e atende aos seguintes municipios: 
+Campanário (166.000000/305.000000)
+Frei Gaspar (377.000000/377.000000)
+Itambacuri (1666.000000/1666.000000)
+Ouro Verde de Minas (389.000000/389.000000)
+Teófilo Otoni (10918.000000/10918.000000)
+Taxa de utilizacao: 100.000000%
+Distancia total ate a sede: 170.987396
+Distancia media: 42.746849
+-------------------------------------------------------------
+Timóteo tem 3.000000 mamografos alocados e atende aos seguintes municipios: 
+Antônio Dias (713.000000/713.000000)
+Coronel Fabriciano (9355.000000/9355.000000)
+Dionísio (671.000000/671.000000)
+Jaguaraçu (268.000000/268.000000)
+Marliéria (339.000000/339.000000)
+Pingo-d'Água (386.000000/386.000000)
+Timóteo (7930.000000/7930.000000)
+Taxa de utilizacao: 96.981355%
+Distancia total ate a sede: 225.654312
+Distancia media: 37.609051
+-------------------------------------------------------------
+Três Corações tem 1.000000 mamografos alocados e atende aos seguintes municipios: 
+Cambuquira (184.000000/1099.000000)
+São Bento Abade (329.000000/329.000000)
+Três Corações (6245.000000/6245.000000)
+Taxa de utilizacao: 100.000000%
+Distancia total ate a sede: 53.949001
+Distancia media: 26.974501
+-------------------------------------------------------------
+Três Pontas tem 1.000000 mamografos alocados e atende aos seguintes municipios: 
+Carmo da Cachoeira (919.000000/919.000000)
+Elói Mendes (220.000000/2260.000000)
+Santana da Vargem (602.000000/602.000000)
+Três Pontas (4734.000000/4734.000000)
+Taxa de utilizacao: 95.812371%
+Distancia total ate a sede: 103.675301
+Distancia media: 34.558434
+-------------------------------------------------------------
+Ubá tem 2.000000 mamografos alocados e atende aos seguintes municipios: 
+Astolfo Dutra (1179.000000/1179.000000)
+Divinésia (299.000000/299.000000)
+Dona Euzébia (375.000000/563.000000)
+Guidoval (638.000000/638.000000)
+Rodeiro (561.000000/561.000000)
+Tocantins (1394.000000/1394.000000)
+Ubá (9070.000000/9070.000000)
+Taxa de utilizacao: 100.000000%
+Distancia total ate a sede: 144.260391
+Distancia media: 24.043398
+-------------------------------------------------------------
+Uberaba tem 5.000000 mamografos alocados e atende aos seguintes municipios: 
+Água Comprida (169.000000/169.000000)
+Conceição das Alagoas (1595.000000/1595.000000)
+Conquista (559.000000/559.000000)
+Delta (416.000000/416.000000)
+Uberaba (27928.000000/27928.000000)
+Veríssimo (323.000000/323.000000)
+Taxa de utilizacao: 91.713525%
+Distancia total ate a sede: 250.070999
+Distancia media: 50.014198
+-------------------------------------------------------------
+Uberlândia tem 9.000000 mamografos alocados e atende aos seguintes municipios: 
+Uberlândia (57304.000000/57304.000000)
+Taxa de utilizacao: 94.215909%
+Distancia total ate a sede: 0.000000
+Distancia media: 0
+-------------------------------------------------------------
+Unaí tem 1.000000 mamografos alocados e atende aos seguintes municipios: 
+Cabeceira Grande (408.000000/510.000000)
+Unaí (6350.000000/6350.000000)
+Taxa de utilizacao: 100.000000%
+Distancia total ate a sede: 48.126701
+Distancia media: 48.126701
+-------------------------------------------------------------
+Varginha tem 2.000000 mamografos alocados e atende aos seguintes municipios: 
+Elói Mendes (2040.000000/2260.000000)
+Varginha (11476.000000/11476.000000)
+Taxa de utilizacao: 100.000000%
+Distancia total ate a sede: 19.476299
+Distancia media: 19.476299
+-------------------------------------------------------------
+Várzea da Palma tem 1.000000 mamografos alocados e atende aos seguintes municipios: 
+Buritizeiro (119.000000/1745.000000)
+Lassance (485.000000/485.000000)
+Várzea da Palma (2775.000000/2775.000000)
+Taxa de utilizacao: 50.000000%
+Distancia total ate a sede: 87.770103
+Distancia media: 43.885052
+-------------------------------------------------------------
+Vespasiano tem 2.000000 mamografos alocados e atende aos seguintes municipios: 
+Confins (553.000000/553.000000)
+Pedro Leopoldo (1852.000000/5576.000000)
+São José da Lapa (1862.000000/1862.000000)
+Vespasiano (9249.000000/9249.000000)
+Taxa de utilizacao: 100.000000%
+Distancia total ate a sede: 42.113701
+Distancia media: 14.037900
+-------------------------------------------------------------
+Viçosa tem 2.000000 mamografos alocados e atende aos seguintes municipios: 
+Araponga (573.000000/573.000000)
+Cajuri (316.000000/316.000000)
+Canaã (369.000000/369.000000)
+Coimbra (6.000000/617.000000)
+Ervália (1421.000000/1421.000000)
+Guaraciaba (223.000000/883.000000)
+Paula Cândido (744.000000/744.000000)
+Pedra do Anta (261.000000/261.000000)
+Porto Firme (937.000000/937.000000)
+São Miguel do Anta (570.000000/570.000000)
+Teixeiras (1093.000000/1093.000000)
+Viçosa (7003.000000/7003.000000)
+Taxa de utilizacao: 100.000000%
+Distancia total ate a sede: 327.670471
+Distancia media: 29.788225
+-------------------------------------------------------------
+Virginópolis tem 1.000000 mamografos alocados e atende aos seguintes municipios: 
+Braúnas (389.000000/389.000000)
+Divinolândia de Minas (568.000000/568.000000)
+Gonzaga (455.000000/455.000000)
+Guanhães (2635.000000/2635.000000)
+Santa Efigênia de Minas (327.000000/327.000000)
+Sardoá (450.000000/450.000000)
+Virginópolis (888.000000/888.000000)
+Taxa de utilizacao: 84.522048%
+Distancia total ate a sede: 215.450104
+Distancia media: 35.908352
+-------------------------------------------------------------
+Visconde do Rio Branco tem 1.000000 mamografos alocados e atende aos seguintes municipios: 
+Coimbra (611.000000/617.000000)
+Guiricema (706.000000/706.000000)
+Miraí (13.000000/1181.000000)
+São Geraldo (964.000000/964.000000)
+São Sebastião da Vargem Alegre (230.000000/230.000000)
+Visconde do Rio Branco (3399.000000/3399.000000)
+Taxa de utilizacao: 87.644273%
+Distancia total ate a sede: 135.098801
+Distancia media: 27.019760
+
+
+
+Distancia da rota realizada pela MMU da sede de MMUs Belo Horizonte: 2135.406494
+Distancia da rota realizada pela MMU da sede de MMUs Ipatinga: 1752.256104
+Distancia da rota realizada pela MMU da sede de MMUs Juiz de Fora: 1428.846558
+Distancia da rota realizada pela MMU da sede de MMUs Montes Claros: 1357.751343
+Distancia da rota realizada pela MMU da sede de MMUs Patos de Minas: 1309.899414
+Distancia da rota realizada pela MMU da sede de MMUs Uberlândia: 984.409790
+Distancia total: 8968.570312
+
+
+A carreta do municipio Belo Horizonte faz a seguinte rota: 
+
+Santo Antônio do Retiro (461.000000/461.000000)
+Vargem Grande do Rio Pardo (297.000008/331.000000)
+Padre Carvalho (297.000008/331.000000)
+Capitão Enéas (92.000002/914.000000)
+Claro dos Poções (59.000000/588.000000)
+Francisco Dumont (319.000000/319.000000)
+Jequitaí (603.000000/603.000000)
+Buenópolis (777.000000/777.000000)
+Augusto de Lima (368.000000/368.000000)
+Joaquim Felício (333.000000/333.000000)
+Santo Hipólito (261.000000/261.000000)
+Monjolos (161.000000/161.000000)
+Santana de Pirapama (632.000000/632.000000)
+Congonhas do Norte (370.000000/370.000000)
+Santana do Riacho (366.000000/366.000000)
+Da Santana do Riacho voltou para a base
+Taxa de utilizacao da MMU: 79.846107%
+-------------------------------------------
+A carreta do municipio Ipatinga faz a seguinte rota: 
+
+Mata Verde (545.000000/545.000000)
+Ninheira (726.000000/726.000000)
+São João do Paraíso (1610.000000/1610.000000)
+Indaiabira (446.999990/546.000000)
+Vargem Grande do Rio Pardo (33.999999/331.000000)
+Padre Carvalho (33.999999/331.000000)
+Josenópolis (282.000000/282.000000)
+Grão Mogol (965.000000/965.000000)
+Cristália (290.000000/290.000000)
+Botumirim (384.000000/384.000000)
+Itacambira (337.000000/337.000000)
+Aricanduva (338.000000/338.000000)
+São José da Safira (255.000000/255.000000)
+São Geraldo da Piedade (334.000000/334.000000)
+Da São Geraldo da Piedade voltou para a base
+Taxa de utilizacao da MMU: 97.380882%
+-------------------------------------------
+A carreta do municipio Juiz de Fora faz a seguinte rota: 
+
+Três Marias (2513.000000/2513.000000)
+Morada Nova de Minas (738.000000/738.000000)
+Estrela do Indaiá (327.000000/327.000000)
+São Roque de Minas (572.000000/572.000000)
+Da São Roque de Minas voltou para a base
+Taxa de utilizacao da MMU: 61.408699%
+-------------------------------------------
+A carreta do municipio Montes Claros faz a seguinte rota: 
+
+Pintópolis (450.000000/450.000000)
+Ibiaí (535.000000/535.000000)
+Claro dos Poções (529.000005/588.000000)
+Capitão Enéas (822.000005/914.000000)
+Jaíba (1982.000000/1982.000000)
+Juvenília (372.000000/372.000000)
+Montalvânia (1132.000000/1132.000000)
+Da Montalvânia voltou para a base
+Taxa de utilizacao da MMU: 86.149750%
+-------------------------------------------
+A carreta do municipio Patos de Minas faz a seguinte rota: 
+
+Brasilândia de Minas (926.000000/926.000000)
+Dom Bosco (289.000000/289.000000)
+Bonfinópolis de Minas (458.000000/458.000000)
+Riachinho (575.000000/575.000000)
+Urucuia (829.999992/849.000000)
+Arinos (1229.000000/1229.000000)
+Chapada Gaúcha (61.000001/607.000000)
+Formoso (515.000000/515.000000)
+Buritis (1641.000000/1641.000000)
+Cabeceira Grande (102.000002/510.000000)
+Da Cabeceira Grande voltou para a base
+Taxa de utilizacao da MMU: 98.046761%
+-------------------------------------------
+A carreta do municipio Uberlândia faz a seguinte rota: 
+
+Sacramento (1043.000021/2003.000000)
+Pirajuba (27.999999/271.000000)
+Fronteira (110.000002/1100.000000)
+Comendador Gomes (23.000000/223.000000)
+Campina Verde (1778.000000/1778.000000)
+Santa Vitória (1579.000000/1579.000000)
+Prata (2099.000000/2099.000000)
+Da Prata voltou para a base
+Taxa de utilizacao da MMU: 98.549866%
+-------------------------------------------

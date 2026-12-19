@@ -1,0 +1,719 @@
+Almirante Tamandaré tem 2 mamografos fixos e atende os municipios:
+
+Almirante Tamandaré (8306/8306) 
+Taxa de utilizacao 61.4531%
+
+-------------------------------------------------
+Apucarana tem 2 mamografos fixos e atende os municipios:
+
+Apucarana (11521/11521) 
+Califórnia (700/700) 
+Cambira (694/694) 
+Jandaia do Sul (601/1953) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Arapongas tem 2 mamografos fixos e atende os municipios:
+
+Arapongas (10199/10199) 
+Rolândia (3317/5508) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Araucária tem 2 mamografos fixos e atende os municipios:
+
+Araucária (10380/10380) 
+Lapa (3136/3727) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Assis Chateaubriand tem 1 mamografos fixos e atende os municipios:
+
+Assis Chateaubriand (3093/3093) 
+Brasilândia do Sul (254/254) 
+Formosa do Oeste (670/670) 
+Iracema do Oeste (215/215) 
+Jesuítas (802/802) 
+Nova Aurora (974/974) 
+Palotina (750/2721) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Astorga tem 1 mamografos fixos e atende os municipios:
+
+Ângulo (241/241) 
+Astorga (2398/2398) 
+Flórida (244/244) 
+Guaraci (438/453) 
+Iguaraçu (366/366) 
+Jaguapitã (1097/1097) 
+Munhoz de Melo (353/353) 
+Pitangueiras (253/253) 
+Prado Ferreira (309/309) 
+Santa Fé (1059/1059) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Bandeirantes tem 1 mamografos fixos e atende os municipios:
+
+Abatiá (660/660) 
+Andirá (1836/1836) 
+Bandeirantes (2769/2769) 
+Barra do Jacaré (268/268) 
+Cambará (346/2216) 
+Itambaracá (569/569) 
+Santa Amélia (310/310) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Bela Vista do Paraíso tem 1 mamografos fixos e atende os municipios:
+
+Alvorada do Sul (1012/1012) 
+Bela Vista do Paraíso (1424/1424) 
+Florestópolis (850/850) 
+Porecatu (929/1178) 
+Primeiro de Maio (1040/1040) 
+Sertanópolis (1503/1503) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Cambé tem 2 mamografos fixos e atende os municipios:
+
+Cambé (9189/9189) 
+Ibiporã (777/4756) 
+Jataizinho (1003/1003) 
+Rolândia (2191/5508) 
+Sabáudia (356/580) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Campo Largo tem 2 mamografos fixos e atende os municipios:
+
+Balsa Nova (1029/1029) 
+Campo Largo (10560/10560) 
+Contenda (1394/1394) 
+Porto Amazonas (378/378) 
+Rio Branco do Sul (155/2081) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Campo Mourão tem 2 mamografos fixos e atende os municipios:
+
+Araruna (1218/1218) 
+Campo Mourão (8154/8154) 
+Engenheiro Beltrão (1259/1259) 
+Farol (265/265) 
+Luiziana (564/564) 
+Mamborê (830/1178) 
+Peabiru (1226/1226) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Cascavel tem 4 mamografos fixos e atende os municipios:
+
+Cascavel (26163/26163) 
+Corbélia (152/1474) 
+Santa Tereza do Oeste (717/717) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Castro tem 1 mamografos fixos e atende os municipios:
+
+Carambeí (1244/1440) 
+Castro (4922/4922) 
+Piraí do Sul (592/1840) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Cianorte tem 2 mamografos fixos e atende os municipios:
+
+Cianorte (6804/6804) 
+Indianópolis (400/400) 
+Japurá (913/913) 
+Jussara (601/601) 
+Rondon (762/762) 
+São Manoel do Paraná (202/202) 
+São Tomé (475/475) 
+Tapejara (1247/1247) 
+Terra Boa (1440/1440) 
+Tuneiras do Oeste (672/683) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Colombo tem 3 mamografos fixos e atende os municipios:
+
+Bocaiúva do Sul (890/890) 
+Campina Grande do Sul (1114/3130) 
+Colombo (17646/17646) 
+Rio Branco do Sul (624/2081) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Colorado tem 1 mamografos fixos e atende os municipios:
+
+Cafeara (262/262) 
+Colorado (2270/2270) 
+Cruzeiro do Sul (382/382) 
+Guaraci (15/453) 
+Inajá (267/267) 
+Itaguajé (375/375) 
+Jardim Olinda (33/119) 
+Lobato (462/462) 
+Lupionópolis (415/415) 
+Nossa Senhora das Graças (376/376) 
+Paranacity (855/855) 
+Paranapoema (253/253) 
+Santa Inês (142/142) 
+Santo Inácio (458/458) 
+Uniflor (193/193) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Cornélio Procópio tem 1 mamografos fixos e atende os municipios:
+
+Cornélio Procópio (4477/4477) 
+Leópolis (366/366) 
+Santa Mariana (1089/1089) 
+Uraí (826/1006) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Curitiba tem 26 mamografos fixos e atende os municipios:
+
+Campo Magro (2213/2213) 
+Curitiba (170588/170588) 
+Quatro Barras (1773/1773) 
+Rio Branco do Sul (1134/2081) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Curiúva tem 1 mamografos fixos e atende os municipios:
+
+Curiúva (1129/1129) 
+Figueira (671/671) 
+Sapopema (485/485) 
+Telêmaco Borba (3705/5624) 
+Ventania (768/768) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Fazenda Rio Grande tem 2 mamografos fixos e atende os municipios:
+
+Agudos do Sul (732/732) 
+Fazenda Rio Grande (6974/6974) 
+Piên (883/883) 
+Quitandinha (1448/1448) 
+Tijucas do Sul (1261/1261) 
+Taxa de utilizacao 83.5898%
+
+-------------------------------------------------
+Foz do Iguaçu tem 4 mamografos fixos e atende os municipios:
+
+Foz do Iguaçu (21403/21403) 
+Medianeira (1217/3887) 
+Santa Terezinha de Itaipu (2065/2065) 
+São Miguel do Iguaçu (2347/2347) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Francisco Beltrão tem 2 mamografos fixos e atende os municipios:
+
+Bom Sucesso do Sul (281/281) 
+Dois Vizinhos (242/3254) 
+Enéas Marques (531/531) 
+Flor da Serra do Sul (371/371) 
+Francisco Beltrão (7173/7173) 
+Itapejara d'Oeste (1025/1025) 
+Manfrinópolis (192/192) 
+Marmeleiro (1157/1157) 
+Nova Esperança do Sudoeste (423/423) 
+Renascença (560/560) 
+Salgado Filho (304/304) 
+Verê (681/681) 
+Vitorino (576/576) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Goioerê tem 1 mamografos fixos e atende os municipios:
+
+Boa Esperança (395/405) 
+Goioerê (2654/2654) 
+Janiópolis (479/479) 
+Juranda (693/693) 
+Mariluz (801/816) 
+Moreira Sales (1098/1098) 
+Quarto Centenário (401/401) 
+Rancho Alegre D'Oeste (237/237) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Guarapuava tem 3 mamografos fixos e atende os municipios:
+
+Guarapuava (14319/14319) 
+Pinhão (2173/2173) 
+Turvo (953/953) 
+Taxa de utilizacao 86.0462%
+
+-------------------------------------------------
+Iporã tem 1 mamografos fixos e atende os municipios:
+
+Altônia (1814/1814) 
+Alto Piquiri (814/814) 
+Esperança Nova (155/155) 
+Iporã (1269/1269) 
+Maripá (438/517) 
+Pérola (964/964) 
+São Jorge do Patrocínio (509/509) 
+Taxa de utilizacao 88.2362%
+
+-------------------------------------------------
+Irati tem 1 mamografos fixos e atende os municipios:
+
+Fernandes Pinheiro (392/392) 
+Irati (4910/4910) 
+Rebouças (1148/1148) 
+Teixeira Soares (308/838) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Jaguariaíva tem 1 mamografos fixos e atende os municipios:
+
+Arapoti (2088/2088) 
+Jaguariaíva (2477/2477) 
+Piraí do Sul (925/1840) 
+Sengés (1268/1268) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Jardim Alegre tem 1 mamografos fixos e atende os municipios:
+
+Arapuã (274/274) 
+Borrazópolis (67/631) 
+Godoy Moreira (280/280) 
+Grandes Rios (466/466) 
+Ivaiporã (2953/2953) 
+Jardim Alegre (976/976) 
+Lidianópolis (329/329) 
+Lunardelli (449/449) 
+São João do Ivaí (964/964) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Laranjeiras do Sul tem 1 mamografos fixos e atende os municipios:
+
+Cantagalo (979/979) 
+Laranjeiras do Sul (2520/2520) 
+Marquinho (325/325) 
+Nova Laranjeiras (782/782) 
+Porto Barreiro (249/249) 
+Rio Bonito do Iguaçu (1050/1050) 
+Saudade do Iguaçu (401/401) 
+Virmond (334/334) 
+Taxa de utilizacao 98.2539%
+
+-------------------------------------------------
+Loanda tem 1 mamografos fixos e atende os municipios:
+
+Amaporã (453/453) 
+Loanda (1927/1927) 
+Marilena (590/590) 
+Nova Londrina (1116/1116) 
+Planaltina do Paraná (353/353) 
+Porto Rico (209/209) 
+Querência do Norte (122/966) 
+Santa Cruz de Monte Castelo (675/675) 
+Santa Isabel do Ivaí (805/805) 
+Santa Mônica (291/291) 
+São Pedro do Paraná (217/217) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Londrina tem 8 mamografos fixos e atende os municipios:
+
+Ibiporã (3979/4756) 
+Londrina (50085/50085) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Mandaguari tem 1 mamografos fixos e atende os municipios:
+
+Bom Sucesso (551/551) 
+Itambé (456/539) 
+Jandaia do Sul (1352/1953) 
+Kaloré (395/395) 
+Mandaguari (3097/3097) 
+Marumbi (427/427) 
+Novo Itacolomi (256/256) 
+Sabáudia (224/580) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Marechal Cândido Rondon tem 1 mamografos fixos e atende os municipios:
+
+Entre Rios do Oeste (159/402) 
+Marechal Cândido Rondon (4639/4639) 
+Mercedes (475/475) 
+Nova Santa Rosa (725/725) 
+Pato Bragado (483/483) 
+Quatro Pontes (277/390) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Maringá tem 6 mamografos fixos e atende os municipios:
+
+Maringá (38204/38204) 
+Paiçandu (2344/3354) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Matelândia tem 1 mamografos fixos e atende os municipios:
+
+Céu Azul (1025/1025) 
+Matelândia (1394/1394) 
+Medianeira (2670/3887) 
+Missal (205/998) 
+Ramilândia (322/322) 
+Serranópolis do Iguaçu (432/432) 
+Vera Cruz do Oeste (710/710) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Matinhos tem 1 mamografos fixos e atende os municipios:
+
+Guaratuba (3207/3414) 
+Matinhos (3551/3551) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Paranaguá tem 2 mamografos fixos e atende os municipios:
+
+Paranaguá (11197/11197) 
+Pontal do Paraná (2319/2794) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Paranavaí tem 2 mamografos fixos e atende os municipios:
+
+Alto Paraná (1255/1255) 
+Nova Aliança do Ivaí (112/112) 
+Nova Esperança (2498/2498) 
+Paraíso do Norte (776/1079) 
+Paranavaí (7884/7884) 
+São Carlos do Ivaí (541/541) 
+Tamboara (450/450) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Pato Branco tem 2 mamografos fixos e atende os municipios:
+
+Chopinzinho (1633/1633) 
+Clevelândia (1378/1378) 
+Coronel Vivida (1812/1812) 
+Mariópolis (570/570) 
+Pato Branco (6780/6780) 
+Taxa de utilizacao 90.0636%
+
+-------------------------------------------------
+Pinhais tem 2 mamografos fixos e atende os municipios:
+
+Itaperuçu (1672/1672) 
+Pinhais (10467/10467) 
+Rio Branco do Sul (168/2081) 
+Taxa de utilizacao 91.055%
+
+-------------------------------------------------
+Piraquara tem 2 mamografos fixos e atende os municipios:
+
+Piraquara (7224/7224) 
+Taxa de utilizacao 53.4478%
+
+-------------------------------------------------
+Pitanga tem 1 mamografos fixos e atende os municipios:
+
+Ariranha do Ivaí (180/180) 
+Boa Ventura de São Roque (428/428) 
+Campina do Simão (268/268) 
+Manoel Ribas (1037/1037) 
+Mato Rico (238/238) 
+Nova Tebas (481/481) 
+Pitanga (2383/2383) 
+Santa Maria do Oeste (671/671) 
+Taxa de utilizacao 84.1373%
+
+-------------------------------------------------
+Ponta Grossa tem 4 mamografos fixos e atende os municipios:
+
+Carambeí (196/1440) 
+Ponta Grossa (26836/26836) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Prudentópolis tem 1 mamografos fixos e atende os municipios:
+
+Guamiranga (639/639) 
+Imbituva (2198/2234) 
+Prudentópolis (3921/3921) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Santa Izabel do Oeste tem 2 mamografos fixos e atende os municipios:
+
+Ampére (1545/1545) 
+Bela Vista da Caroba (307/307) 
+Capanema (1702/1702) 
+Capitão Leônidas Marques (1280/1280) 
+Dois Vizinhos (1208/3254) 
+Pérola d'Oeste (597/597) 
+Pinhal de São Bento (223/223) 
+Planalto (1264/1264) 
+Realeza (1463/1463) 
+Salto do Lontra (1120/1120) 
+Santa Izabel do Oeste (1189/1189) 
+Santo Antônio do Sudoeste (1618/1618) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Santo Antônio da Platina tem 1 mamografos fixos e atende os municipios:
+
+Jacarezinho (3017/3235) 
+Santo Antônio da Platina (3741/3741) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+São João do Triunfo tem 1 mamografos fixos e atende os municipios:
+
+Palmeira (2517/2643) 
+São João do Triunfo (950/950) 
+São Mateus do Sul (3291/3291) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+São José dos Pinhais tem 4 mamografos fixos e atende os municipios:
+
+Campina Grande do Sul (2016/3130) 
+Mandirituba (2057/2057) 
+São José dos Pinhais (22959/22959) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+São Sebastião da Amoreira tem 1 mamografos fixos e atende os municipios:
+
+Assaí (1312/1312) 
+Congonhinhas (705/705) 
+Nova América da Colina (285/285) 
+Nova Fátima (701/701) 
+Nova Santa Bárbara (383/383) 
+Ribeirão do Pinhal (1121/1129) 
+Santa Cecília do Pavão (286/286) 
+Santo Antônio do Paraíso (196/196) 
+São Jerônimo da Serra (801/801) 
+São Sebastião da Amoreira (788/788) 
+Uraí (180/1006) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Sarandi tem 2 mamografos fixos e atende os municipios:
+
+Mandaguaçu (1726/1886) 
+Marialva (3105/3105) 
+Paiçandu (1010/3354) 
+Sarandi (7675/7675) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Siqueira Campos tem 1 mamografos fixos e atende os municipios:
+
+Joaquim Távora (910/910) 
+Pinhalão (308/566) 
+Quatiguá (709/709) 
+Salto do Itararé (436/436) 
+Santana do Itararé (417/417) 
+Siqueira Campos (1703/1703) 
+Tomazina (667/667) 
+Wenceslau Braz (1608/1608) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Terra Roxa tem 1 mamografos fixos e atende os municipios:
+
+Francisco Alves (554/554) 
+Guaíra (2615/2615) 
+Maripá (79/517) 
+Palotina (1971/2721) 
+Terra Roxa (1539/1539) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Toledo tem 2 mamografos fixos e atende os municipios:
+
+Ouro Verde do Oeste (476/476) 
+Quatro Pontes (113/390) 
+São Pedro do Iguaçu (504/504) 
+Toledo (11691/11691) 
+Tupãssi (732/732) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Três Barras do Paraná tem 1 mamografos fixos e atende os municipios:
+
+Boa Esperança do Iguaçu (197/197) 
+Boa Vista da Aparecida (615/615) 
+Catanduvas (752/752) 
+Espigão Alto do Iguaçu (299/299) 
+Nova Prata do Iguaçu (882/882) 
+Quedas do Iguaçu (2584/2584) 
+Três Barras do Paraná (914/914) 
+Taxa de utilizacao 92.3794%
+
+-------------------------------------------------
+Ubiratã tem 1 mamografos fixos e atende os municipios:
+
+Anahy (239/239) 
+Boa Esperança (10/405) 
+Cafelândia (1471/1471) 
+Campina da Lagoa (1223/1223) 
+Corbélia (1322/1474) 
+Iguatu (193/193) 
+Ubiratã (1938/1938) 
+Taxa de utilizacao 94.6434%
+
+-------------------------------------------------
+Umuarama tem 2 mamografos fixos e atende os municipios:
+
+Cafezal do Sul (385/385) 
+Cruzeiro do Oeste (1827/1827) 
+Maria Helena (495/495) 
+Mariluz (15/816) 
+Perobal (527/527) 
+Umuarama (9762/9762) 
+Xambrê (505/505) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+União da Vitória tem 1 mamografos fixos e atende os municipios:
+
+General Carneiro (939/939) 
+Paula Freitas (466/466) 
+Paulo Frontin (387/554) 
+Porto Vitória (341/341) 
+União da Vitória (4625/4625) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+
+Cobertura possivel 890904 exames
+
+
+
+Cobertura provavel de 858957.112958 exames
+
+Distância da rota realizada pela MMU 1 da sede de MMUs Cascavel: 582.971900
+Distância da rota realizada pela MMU 1 da sede de MMUs Curitiba: 849.900900
+Distância da rota realizada pela MMU 1 da sede de MMUs Foz do Iguaçu: 158.353400
+Distância da rota realizada pela MMU 1 da sede de MMUs Guarapuava: 817.464300
+Distância da rota realizada pela MMU 1 da sede de MMUs Maringá: 418.249800
+Distância da rota realizada pela MMU 1 da sede de MMUs Ponta Grossa: 473.379500
+Distância da rota realizada pela MMU 1 da sede de MMUs União da Vitória: 543.648700
+Distância total: 3843.968500
+
+
+============================================================
+ROTAS DAS MMUs (exames realizados pela MMU / demanda do municipio)
+============================================================
+A MMU 1 do municipio Cascavel faz a seguinte rota:
+  Cascavel (base)
+  Ibema (500/500)
+  Diamante do Sul (236/236)
+  Guaraniaçu (1056/1056)
+  Campo Bonito (300/300)
+  Braganey (441/441)
+  Santa Lúcia (315/315)
+  Lindoeste (432/432)
+  Diamante D'Oeste (411/411)
+  Santa Helena (2357/2357)
+  Entre Rios do Oeste (243/402)
+  São José das Palmeiras (309/309)
+  Cascavel (base)
+Distância: 582.97 km  |  Utilizacao: 98.87% (capacidade efetiva: 6675.14)
+============================================================
+A MMU 1 do municipio Curitiba faz a seguinte rota:
+  Curitiba (base)
+  Lapa (591/3727)
+  Pontal do Paraná (475/2794)
+  Antonina (1565/1565)
+  Morretes (1271/1271)
+  Tunas do Paraná (324/324)
+  Cerro Azul (1212/1212)
+  Piraí do Sul (323/1840)
+  Doutor Ulysses (368/368)
+  Adrianópolis (442/442)
+  Curitiba (base)
+Distância: 849.90 km  |  Utilizacao: 98.58% (capacidade efetiva: 6665.34)
+============================================================
+A MMU 1 do municipio Foz do Iguaçu faz a seguinte rota:
+  Foz do Iguaçu (base)
+  Missal (793/998)
+  Itaipulândia (1009/1009)
+  Foz do Iguaçu (base)
+Distância: 158.35 km  |  Utilizacao: 26.74% (capacidade efetiva: 6739.44)
+============================================================
+A MMU 1 do municipio Guarapuava faz a seguinte rota:
+  Guarapuava (base)
+  Ivaí (910/910)
+  Ipiranga (980/980)
+  Teixeira Soares (530/838)
+  Campo do Tenente (533/533)
+  Antônio Olinto (624/624)
+  Mallet (1029/1029)
+  Paulo Frontin (167/554)
+  Rio Azul (1041/1041)
+  Inácio Martins (684/684)
+  Guarapuava (base)
+Distância: 817.46 km  |  Utilizacao: 97.46% (capacidade efetiva: 6667.50)
+============================================================
+A MMU 1 do municipio Maringá faz a seguinte rota:
+  Maringá (base)
+  Presidente Castelo Branco (406/406)
+  Atalaia (393/393)
+  Floraí (481/481)
+  Ourizona (299/299)
+  São Jorge do Ivaí (524/524)
+  Doutor Camargo (608/608)
+  Ivatuba (271/271)
+  Quinta do Sol (411/411)
+  Fênix (427/427)
+  Corumbataí do Sul (281/281)
+  Barbosa Ferraz (1023/1023)
+  São Pedro do Ivaí (856/856)
+  Itambé (83/539)
+  Floresta (606/606)
+  Maringá (base)
+Distância: 418.25 km  |  Utilizacao: 99.92% (capacidade efetiva: 6674.12)
+============================================================
+A MMU 1 do municipio Ponta Grossa faz a seguinte rota:
+  Ponta Grossa (base)
+  Reserva (1642/1642)
+  Rosário do Ivaí (393/393)
+  Rio Branco do Ivaí (289/289)
+  Imbaú (824/824)
+  Telêmaco Borba (1919/5624)
+  Tibagi (1418/1418)
+  Ponta Grossa (base)
+Distância: 473.38 km  |  Utilizacao: 96.76% (capacidade efetiva: 6702.44)
+============================================================
+A MMU 1 do municipio União da Vitória faz a seguinte rota:
+  União da Vitória (base)
+  Bituruna (1077/1077)
+  Coronel Domingos Soares (428/428)
+  Honório Serpa (397/397)
+  Mangueirinha (1236/1236)
+  Candói (1146/1146)
+  Foz do Jordão (355/355)
+  Reserva do Iguaçu (484/484)
+  Cruz Machado (1337/1337)
+  União da Vitória (base)
+Distância: 543.65 km  |  Utilizacao: 96.57% (capacidade efetiva: 6689.76)
+============================================================
+
+SOLUCAO VIAVEL: todas as restricoes foram satisfeitas.
+

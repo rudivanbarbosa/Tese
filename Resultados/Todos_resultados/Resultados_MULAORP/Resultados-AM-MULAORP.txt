@@ -1,0 +1,248 @@
+Version identifier: 20.1.0.0 | 2020-11-10 | 9bedb6d68
+CPXPARAM_Threads                                 1
+CPXPARAM_TimeLimit                               3600
+Tried aggregator 3 times.
+MIP Presolve eliminated 20068 rows and 12684 columns.
+MIP Presolve modified 91 coefficients.
+Aggregator did 239 substitutions.
+Reduced MIP has 505 rows, 703 columns, and 2730 nonzeros.
+Reduced MIP has 507 binaries, 4 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.01 sec. (22.40 ticks)
+Found incumbent of value 171232.000000 after 0.02 sec. (29.35 ticks)
+Probing fixed 48 vars, tightened 17 bounds.
+Probing changed sense of 4 constraints.
+Probing time = 0.00 sec. (2.40 ticks)
+Tried aggregator 1 time.
+Detecting symmetries...
+MIP Presolve eliminated 71 rows and 70 columns.
+MIP Presolve modified 12 coefficients.
+Reduced MIP has 434 rows, 633 columns, and 2423 nonzeros.
+Reduced MIP has 454 binaries, 1 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.00 sec. (2.60 ticks)
+Probing time = 0.00 sec. (2.16 ticks)
+Clique table members: 1440.
+MIP emphasis: balance optimality and feasibility.
+MIP search method: dynamic search.
+Parallel mode: none, using 1 thread.
+Root relaxation solution time = 0.00 sec. (3.82 ticks)
+
+        Nodes                                         Cuts/
+   Node  Left     Objective  IInf  Best Integer    Best Bound    ItCnt     Gap
+
+*     0+    0                       171232.0000   221578.0000            29.40%
+      0     0   205780.6606    88   171232.0000   205780.6606      316   20.18%
+      0     0   205194.3160    27   171232.0000      Cuts: 12      390   19.83%
+      0     0   204836.7285    59   171232.0000      Cuts: 34      456   19.63%
+      0     0   204777.5761    57   171232.0000      Cuts: 34      485   19.59%
+      0     0   204773.3182    68   171232.0000      Cuts: 31      527   19.59%
+      0     0   204770.9384    45   171232.0000      Cuts: 11      570   19.59%
+Detecting symmetries...
+      0     0   204761.4297    64   171232.0000      Cuts: 28      625   19.58%
+*     0+    0                       200814.0000   204761.4297             1.97%
+*     0+    0                       201353.0000   204761.4297             1.69%
+      0     0        cutoff         201353.0000   204761.4297      625    1.69%
+Detecting symmetries...
+      0     2   204761.4297    59   201353.0000   204704.5089      625    1.66%
+Elapsed time = 0.11 sec. (122.74 ticks, tree = 0.01 MB, solutions = 3)
+*   180+  116                       202017.0000   204340.0511             1.15%
+*   246   121      integral     0   202795.0000   204340.0511     4538    0.76%
+*   250+  119                       202841.0000   204340.0511             0.74%
+    420   257   203584.6428    31   202841.0000   204340.0511     7768    0.74%
+    819   546   204253.3947    65   202841.0000   204340.0511    15538    0.74%
+
+Performing restart 1
+
+Repeating presolve.
+Tried aggregator 1 time.
+MIP Presolve eliminated 12 rows and 47 columns.
+MIP Presolve modified 460 coefficients.
+Reduced MIP has 422 rows, 586 columns, and 2032 nonzeros.
+Reduced MIP has 410 binaries, 1 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.00 sec. (2.03 ticks)
+Tried aggregator 1 time.
+MIP Presolve modified 2 coefficients.
+Reduced MIP has 422 rows, 586 columns, and 2032 nonzeros.
+Reduced MIP has 410 binaries, 1 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.00 sec. (1.58 ticks)
+Represolve time = 0.01 sec. (13.12 ticks)
+   1022     0   203689.4333    73   202841.0000      Cuts: 88    20547    0.42%
+   1022     0   203667.2150    72   202841.0000      Cuts: 41    20615    0.41%
+   1022     0   203584.6326    73   202841.0000      Cuts: 46    20715    0.37%
+   1022     0   203561.1111    91   202841.0000      Cuts: 79    20998    0.36%
+   1022     0   203013.0000    39   202841.0000      Cuts: 71    21283    0.08%
+   1022     0   203013.0000    32   202841.0000      Cuts: 37    21338    0.08%
+   1022     0   203013.0000    30   202841.0000      Cuts: 42    21447    0.08%
+   1022     0   203013.0000    18   202841.0000       Cuts: 4    21508    0.08%
+   1022     0   203013.0000    29   202841.0000      Cuts: 23    21578    0.08%
+   1022     0   203013.0000    18   202841.0000       Cuts: 6    21607    0.08%
+
+Repeating presolve.
+Tried aggregator 2 times.
+MIP Presolve eliminated 142 rows and 230 columns.
+MIP Presolve modified 18 coefficients.
+Aggregator did 4 substitutions.
+Reduced MIP has 276 rows, 352 columns, and 1199 nonzeros.
+Reduced MIP has 241 binaries, 1 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.00 sec. (1.31 ticks)
+Tried aggregator 1 time.
+MIP Presolve eliminated 74 rows and 74 columns.
+MIP Presolve modified 4 coefficients.
+Reduced MIP has 202 rows, 278 columns, and 932 nonzeros.
+Reduced MIP has 198 binaries, 0 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.00 sec. (0.59 ticks)
+Tried aggregator 1 time.
+Reduced MIP has 202 rows, 278 columns, and 932 nonzeros.
+Reduced MIP has 198 binaries, 0 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.00 sec. (0.71 ticks)
+Represolve time = 0.01 sec. (17.08 ticks)
+   1022     0   203013.0000    32   202841.0000      Cuts: 29    21828    0.08%
+   1022     0   203013.0000    29   202841.0000      Cuts: 33    21884    0.08%
+   1022     0   203013.0000    26   202841.0000      Cuts: 22    21926    0.08%
+   1022     0   203013.0000    25   202841.0000      Cuts: 18    21968    0.08%
+   1022     0   203013.0000    25   202841.0000       Cuts: 3    21996    0.08%
+   1022     2   203013.0000     2   202841.0000   203013.0000    21996    0.08%
+
+GUB cover cuts applied:  1
+Cover cuts applied:  5
+Implied bound cuts applied:  7
+Flow cuts applied:  14
+Mixed integer rounding cuts applied:  4
+Lift and project cuts applied:  5
+Gomory fractional cuts applied:  1
+
+Root node processing (before b&c):
+  Real time             =    0.11 sec. (123.38 ticks)
+Sequential b&c:
+  Real time             =    0.92 sec. (1193.47 ticks)
+                          ------------
+Total (root+branch&cut) =    1.03 sec. (1316.85 ticks)
+Demanda total do estado:  216003
+Demanda atendida = 202841
+Demanda atendida pelos mamografos fixos = 160883
+Demanda atendida pelas MMUs = 41958
+-------------------------------------------------------------
+Itacoatiara tem 1 mamografos alocados e atende as seguintes cidades: 
+Itacoatiara(4984)
+Taxa de utilizacao: 74%
+Distancia total ate a sede: 0
+Distancia media: 0
+-------------------------------------------------------------
+Manacapuru tem 1 mamografos alocados e atende as seguintes cidades: 
+Manacapuru(4505)
+Taxa de utilizacao: 67%
+Distancia total ate a sede: 0
+Distancia media: 0
+-------------------------------------------------------------
+Manaus tem 21 mamografos alocados e atende as seguintes cidades: 
+Careiro da Várzea(1609)
+Iranduba(2393)
+Manaus(135189)
+Taxa de utilizacao: 98%
+Distancia total ate a sede: 73
+Distancia media: 36
+-------------------------------------------------------------
+Parintins tem 2 mamografos alocados e atende as seguintes cidades: 
+Barreirinha(1183)
+Nhamundá(999)
+Parintins(5213)
+Taxa de utilizacao: 55%
+Distancia total ate a sede: 52
+Distancia media: 26
+-------------------------------------------------------------
+Tabatinga tem 1 mamografos alocados e atende as seguintes cidades: 
+Atalaia do Norte(576)
+Benjamin Constant(1507)
+Tabatinga(2725)
+Taxa de utilizacao: 71%
+Distancia total ate a sede: 47
+Distancia media: 24
+
+
+A carreta da cidade Coari faz a seguinte rota: 
+
+Coari(3119)
+Taxa de utilizacao da MMU: 46%
+Distancia da rota da MMU: 0
+-------------------------------------------
+A carreta da cidade Humaitá faz a seguinte rota: 
+
+Humaitá(2489)
+Taxa de utilizacao da MMU: 37%
+Distancia da rota da MMU: 0
+-------------------------------------------
+A carreta da cidade Itacoatiara faz a seguinte rota: 
+
+Anori(789)
+Anamã(512)
+Beruri(690)
+Codajás(1084)
+Caapiranga(489)
+Novo Airão(933)
+Taxa de utilizacao da MMU: 67%
+Distancia da rota da MMU: 893
+-------------------------------------------
+A carreta da cidade Manaus faz a seguinte rota: 
+
+Manaquiri(1358)
+Rio Preto da Eva(1690)
+Presidente Figueiredo(1872)
+Taxa de utilizacao da MMU: 73%
+Distancia da rota da MMU: 434
+-------------------------------------------
+A carreta da cidade Manicoré faz a seguinte rota: 
+
+Manicoré(2232)
+Taxa de utilizacao da MMU: 33%
+Distancia da rota da MMU: 0
+-------------------------------------------
+A carreta da cidade Maués faz a seguinte rota: 
+
+Maués(2461)
+Silves(431)
+Urucará(756)
+Urucurituba(879)
+São Sebastião do Uatumã(556)
+Itapiranga(417)
+Boa Vista do Ramos(689)
+Taxa de utilizacao da MMU: 92%
+Distancia da rota da MMU: 603
+-------------------------------------------
+A carreta da cidade Parintins faz a seguinte rota: 
+
+Careiro(1727)
+Autazes(1777)
+Nova Olinda do Norte(1521)
+Borba(1517)
+Taxa de utilizacao da MMU: 97%
+Distancia da rota da MMU: 833
+-------------------------------------------
+A carreta da cidade São Gabriel da Cachoeira faz a seguinte rota: 
+
+São Gabriel da Cachoeira(1960)
+Taxa de utilizacao da MMU: 29%
+Distancia da rota da MMU: 0
+-------------------------------------------
+A carreta da cidade Tabatinga faz a seguinte rota: 
+
+Santo Antônio do Içá(653)
+Amaturá(386)
+Tonantins(539)
+São Paulo de Olivença(1488)
+Carauari(1134)
+Itamarati(276)
+Pauini(616)
+Boca do Acre(1635)
+Taxa de utilizacao da MMU: 100%
+Distancia da rota da MMU: 679
+-------------------------------------------
+A carreta da cidade Tefé faz a seguinte rota: 
+
+Tefé(2353)
+Uarini(425)
+Alvarães(505)
+Taxa de utilizacao da MMU: 49%
+Distancia da rota da MMU: 125
+-------------------------------------------
+
+
+Distancia total das rotas: 3566

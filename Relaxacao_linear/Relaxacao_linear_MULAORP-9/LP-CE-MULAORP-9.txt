@@ -1,0 +1,69 @@
+Version identifier: 20.1.0.0 | 2020-11-10 | 9bedb6d68
+CPXPARAM_LPMethod                                2
+CPXPARAM_QPMethod                                2
+CPXPARAM_Threads                                 1
+CPXPARAM_MIP_Strategy_StartAlgorithm             2
+CPXPARAM_TimeLimit                               7200
+Tried aggregator 1 time.
+LP Presolve eliminated 217006 rows and 193512 columns.
+Aggregator did 1499 substitutions.
+Reduced LP has 80260 rows, 105004 columns, and 469797 nonzeros.
+Presolve time = 0.39 sec. (318.59 ticks)
+Initializing dual steep norms . . .
+
+Iteration log . . .
+Iteration:     1   Dual objective     =       5143845.869793
+Perturbation started.
+Iteration:   303   Dual objective     =        547363.282264
+Iteration:   795   Dual objective     =        547362.904896
+Iteration:  1240   Dual objective     =        547362.899455
+Iteration:  1685   Dual objective     =        547362.370207
+Iteration:  2212   Dual objective     =        547361.976260
+Iteration:  2647   Dual objective     =        547361.447011
+Iteration:  3177   Dual objective     =        547360.014465
+Iteration:  3642   Dual objective     =        547359.521759
+Iteration:  4111   Dual objective     =        547358.482211
+Iteration:  4560   Dual objective     =        547357.911210
+Iteration:  5156   Dual objective     =        547355.009234
+Iteration:  5728   Dual objective     =        547352.942488
+Iteration:  6115   Dual objective     =        547352.472451
+Iteration:  6668   Dual objective     =        547351.085935
+Iteration:  7216   Dual objective     =        547350.063361
+Iteration:  7650   Dual objective     =        547349.919191
+Iteration:  8155   Dual objective     =        547348.382122
+Iteration:  8670   Dual objective     =        547347.360615
+Iteration:  9119   Dual objective     =        547347.159193
+Iteration:  9464   Dual objective     =        547347.078754
+Iteration:  9795   Dual objective     =        547347.078752
+Iteration: 10160   Dual objective     =        547346.828992
+Iteration: 10441   Dual objective     =        547346.760437
+Iteration: 10751   Dual objective     =        547346.725670
+Iteration: 11095   Dual objective     =        547346.628972
+Iteration: 11559   Dual objective     =        547346.375500
+Iteration: 12066   Dual objective     =        547346.122523
+Iteration: 12310   Dual objective     =        547346.122522
+Iteration: 12684   Dual objective     =        547346.000189
+Iteration: 13038   Dual objective     =        547345.945935
+Iteration: 13304   Dual objective     =        547345.927494
+Iteration: 13726   Dual objective     =        547345.862595
+Iteration: 14092   Dual objective     =        547344.984443
+Iteration: 14405   Dual objective     =        547344.868689
+Iteration: 14749   Dual objective     =        547344.804201
+Iteration: 15010   Dual objective     =        547344.757145
+Iteration: 15256   Dual objective     =        547344.195330
+Iteration: 15696   Dual objective     =        547343.742951
+Iteration: 15964   Dual objective     =        547343.742951
+Iteration: 16213   Dual objective     =        547343.742951
+Iteration: 16452   Dual objective     =        547343.742950
+Iteration: 16693   Dual objective     =        547343.742950
+Iteration: 16926   Dual objective     =        547343.742950
+Iteration: 17354   Dual objective     =        547343.416174
+Iteration: 17788   Dual objective     =        547343.141882
+Iteration: 18238   Dual objective     =        547343.012691
+Iteration: 18490   Dual objective     =        547343.012690
+Iteration: 18850   Dual objective     =        547342.867989
+Iteration: 19225   Dual objective     =        547342.681681
+Iteration: 19575   Dual objective     =        547342.509095
+Iteration: 19824   Dual objective     =        547342.491780
+Removing perturbation.
+RELAXACAO_LINEAR 547342.156209

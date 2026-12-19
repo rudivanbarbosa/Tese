@@ -1,0 +1,204 @@
+Araguaína tem 2 mamografos fixos e atende os municipios:
+
+Aragominas (401/401) 
+Araguaína (10800/10800) 
+Carmolândia (181/181) 
+Muricilândia (199/199) 
+Nova Olinda (668/668) 
+Wanderlândia (720/720) 
+Taxa de utilizacao 95.9529%
+
+-------------------------------------------------
+Araguatins tem 1 mamografos fixos e atende os municipios:
+
+Araguatins (1927/1927) 
+Augustinópolis (1011/1011) 
+Axixá do Tocantins (584/584) 
+Buriti do Tocantins (636/636) 
+Praia Norte (432/432) 
+Sampaio (232/232) 
+São Bento do Tocantins (255/255) 
+São Sebastião do Tocantins (276/276) 
+Taxa de utilizacao 79.2098%
+
+-------------------------------------------------
+Guaraí tem 1 mamografos fixos e atende os municipios:
+
+Bom Jesus do Tocantins (219/219) 
+Brasilândia do Tocantins (150/150) 
+Tabocão (170/170) 
+Goianorte (343/343) 
+Guaraí (1785/1785) 
+Itaporã do Tocantins (169/169) 
+Pedro Afonso (704/704) 
+Colméia (611/611) 
+Presidente Kennedy (256/256) 
+Rio dos Bois (188/188) 
+Tupirama (121/121) 
+Taxa de utilizacao 69.784%
+
+-------------------------------------------------
+Gurupi tem 2 mamografos fixos e atende os municipios:
+
+Aliança do Tocantins (406/406) 
+Cariri do Tocantins (265/265) 
+Dueré (320/320) 
+Figueirópolis (458/458) 
+Gurupi (5875/5875) 
+Sucupira (128/128) 
+Taxa de utilizacao 55.1347%
+
+-------------------------------------------------
+Paraíso do Tocantins tem 1 mamografos fixos e atende os municipios:
+
+Barrolândia (401/401) 
+Chapada de Areia (103/103) 
+Monte Santo do Tocantins (164/164) 
+Nova Rosalândia (314/314) 
+Paraíso do Tocantins (3479/3479) 
+Pugmil (159/159) 
+Taxa de utilizacao 68.3634%
+
+-------------------------------------------------
+Porto Nacional tem 1 mamografos fixos e atende os municipios:
+
+Brejinho de Nazaré (364/364) 
+Monte do Carmo (522/522) 
+Porto Nacional (3285/3285) 
+Taxa de utilizacao 61.7194%
+
+-------------------------------------------------
+Palmas tem 3 mamografos fixos e atende os municipios:
+
+Palmas (17237/17237) 
+Taxa de utilizacao 85.0202%
+
+-------------------------------------------------
+
+Cobertura possivel 88387 exames
+
+
+
+Cobertura provavel de 85776.966810 exames
+
+Distância da rota realizada pela MMU 1 da sede de MMUs Araguaína: 930.007500
+Distância da rota realizada pela MMU 1 da sede de MMUs Araguatins: 230.620200
+Distância da rota realizada pela MMU 1 da sede de MMUs Guaraí: 1134.519300
+Distância da rota realizada pela MMU 1 da sede de MMUs Gurupi: 1238.187900
+Distância da rota realizada pela MMU 1 da sede de MMUs Palmas: 1535.339700
+Distância da rota realizada pela MMU 1 da sede de MMUs Tocantinópolis: 1001.861000
+Distância total: 6070.535600
+
+
+============================================================
+ROTAS DAS MMUs (exames realizados pela MMU / demanda do municipio)
+============================================================
+A MMU 1 do municipio Araguaína faz a seguinte rota:
+  Araguaína (base)
+  Piraquê (203/203)
+  Riachinho (318/318)
+  Ananás (579/579)
+  Cachoeirinha (138/138)
+  Luzinópolis (203/203)
+  Santa Terezinha do Tocantins (152/152)
+  Nazaré (263/263)
+  Angico (226/226)
+  Maurilândia do Tocantins (199/199)
+  São Miguel do Tocantins (687/687)
+  Sítio Novo do Tocantins (557/557)
+  Itaguatins (386/386)
+  Aguiarnópolis (283/283)
+  Palmeiras do Tocantins (366/366)
+  Darcinópolis (350/350)
+  Xambioá (710/710)
+  Araguanã (374/374)
+  Santa Fé do Araguaia (416/416)
+  Araguaína (base)
+Distância: 930.01 km  |  Utilizacao: 96.77% (capacidade efetiva: 6624.00)
+============================================================
+A MMU 1 do municipio Araguatins faz a seguinte rota:
+  Araguatins (base)
+  Esperantina (522/522)
+  Carrasco Bonito (216/216)
+  Araguatins (base)
+Distância: 230.62 km  |  Utilizacao: 10.96% (capacidade efetiva: 6734.63)
+============================================================
+A MMU 1 do municipio Guaraí faz a seguinte rota:
+  Guaraí (base)
+  Miranorte (949/949)
+  Oliveira de Fátima (67/67)
+  Abreulândia (154/154)
+  Dois Irmãos do Tocantins (502/502)
+  Araguacema (461/461)
+  Couto Magalhães (363/363)
+  Arapoema (458/458)
+  Pau D'Arco (292/292)
+  Bandeirantes do Tocantins (205/205)
+  Colinas do Tocantins (2292/2292)
+  Bernardo Sayão (305/305)
+  Juarina (137/137)
+  Pequizeiro (398/398)
+  Guaraí (base)
+Distância: 1134.52 km  |  Utilizacao: 99.29% (capacidade efetiva: 6630.37)
+============================================================
+A MMU 1 do municipio Gurupi faz a seguinte rota:
+  Gurupi (base)
+  Formoso do Araguaia (1241/1241)
+  Alvorada (595/595)
+  Talismã (209/209)
+  Jaú do Tocantins (309/309)
+  São Valério (303/303)
+  Natividade (593/593)
+  Chapada da Natividade (204/204)
+  Pindorama do Tocantins (291/291)
+  Santa Rosa do Tocantins (301/301)
+  Silvanópolis (365/365)
+  Ipueiras (116/116)
+  Crixás do Tocantins (138/138)
+  Cristalândia (577/577)
+  Fátima (280/280)
+  Santa Rita do Tocantins (149/149)
+  Peixe (824/824)
+  Gurupi (base)
+Distância: 1238.19 km  |  Utilizacao: 98.24% (capacidade efetiva: 6611.45)
+============================================================
+A MMU 1 do municipio Palmas faz a seguinte rota:
+  Palmas (base)
+  Santa Tereza do Tocantins (154/154)
+  Ponte Alta do Tocantins (434/434)
+  Lagoa do Tocantins (205/205)
+  Novo Acordo (291/291)
+  Aparecida do Rio Negro (280/280)
+  Rio Sono (392/392)
+  Centenário (178/178)
+  Recursolândia (203/203)
+  Santa Maria do Tocantins (234/234)
+  Miracema do Tocantins (1270/1270)
+  Tocantínia (349/349)
+  Lajeado (204/204)
+  Divinópolis do Tocantins (507/507)
+  Caseara (373/373)
+  Marianópolis do Tocantins (316/316)
+  Lagoa da Confusão (603/603)
+  Pium (505/505)
+  Palmas (base)
+Distância: 1535.34 km  |  Utilizacao: 98.64% (capacidade efetiva: 6587.64)
+============================================================
+A MMU 1 do municipio Tocantinópolis faz a seguinte rota:
+  Tocantinópolis (base)
+  Babaçulândia (693/693)
+  Barra do Ouro (232/232)
+  Palmeirante (317/317)
+  Itacajá (437/437)
+  Tupiratins (177/177)
+  Itapiratins (218/218)
+  Goiatins (694/694)
+  Campos Lindos (414/414)
+  Filadélfia (507/507)
+  Tocantinópolis (1456/1456)
+  Tocantinópolis (base)
+Distância: 1001.86 km  |  Utilizacao: 77.35% (capacidade efetiva: 6651.21)
+============================================================
+
+SOLUCAO VIAVEL: todas as restricoes foram satisfeitas.
+

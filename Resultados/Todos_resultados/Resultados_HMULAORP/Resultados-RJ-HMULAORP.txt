@@ -1,0 +1,220 @@
+Arraial do Cabo tem 1 mamografos fixos e atende os municipios:
+
+Armação dos Búzios (2825/2825) 
+Arraial do Cabo (2809/2809) 
+Iguaba Grande (1124/2914) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Bom Jesus do Itabapoana tem 1 mamografos fixos e atende os municipios:
+
+Bom Jesus do Itabapoana (3441/3441) 
+Italva (1452/1452) 
+São José de Ubá (608/608) 
+Taxa de utilizacao 81.3998%
+
+-------------------------------------------------
+Cachoeiras de Macacu tem 2 mamografos fixos e atende os municipios:
+
+Cachoeiras de Macacu (4978/4978) 
+Guapimirim (4658/4658) 
+Tanguá (877/2673) 
+Taxa de utilizacao 77.7819%
+
+-------------------------------------------------
+Conceição de Macabu tem 2 mamografos fixos e atende os municipios:
+
+Carapebus (1292/1292) 
+Conceição de Macabu (1941/1941) 
+Quissamã (2002/2002) 
+Santa Maria Madalena (867/867) 
+Trajano de Moraes (901/901) 
+Taxa de utilizacao 51.8127%
+
+-------------------------------------------------
+Cordeiro tem 2 mamografos fixos e atende os municipios:
+
+Bom Jardim (2291/2291) 
+Cantagalo (1716/1716) 
+Cordeiro (2017/2017) 
+Duas Barras (279/937) 
+Macuco (455/455) 
+São Sebastião do Alto (799/799) 
+Taxa de utilizacao 55.9115%
+
+-------------------------------------------------
+Engenheiro Paulo de Frontin tem 1 mamografos fixos e atende os municipios:
+
+Engenheiro Paulo de Frontin (1271/1271) 
+Mendes (1881/1881) 
+Paracambi (3606/4298) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Miguel Pereira tem 1 mamografos fixos e atende os municipios:
+
+Miguel Pereira (2616/2616) 
+Paty do Alferes (2407/2407) 
+Vassouras (1735/3280) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Natividade tem 1 mamografos fixos e atende os municipios:
+
+Laje do Muriaé (615/615) 
+Natividade (1380/1380) 
+Porciúncula (1555/1555) 
+Varre-Sai (780/780) 
+Taxa de utilizacao 64.0722%
+
+-------------------------------------------------
+Paraíba do Sul tem 1 mamografos fixos e atende os municipios:
+
+Areal (1059/1059) 
+Comendador Levy Gasparian (760/760) 
+Paraíba do Sul (3900/3900) 
+Rio das Flores (754/754) 
+Vassouras (285/3280) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Piraí tem 1 mamografos fixos e atende os municipios:
+
+Paracambi (517/4298) 
+Pinheiral (2235/2235) 
+Piraí (2574/2574) 
+Rio Claro (1432/1544) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Porto Real tem 1 mamografos fixos e atende os municipios:
+
+Itatiaia (2646/2646) 
+Porto Real (1493/1493) 
+Quatis (1201/1201) 
+Rio Claro (112/1544) 
+Taxa de utilizacao 80.6748%
+
+-------------------------------------------------
+Rio Bonito tem 1 mamografos fixos e atende os municipios:
+
+Rio Bonito (4962/4962) 
+Tanguá (1796/2673) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Rio de Janeiro tem 89 mamografos fixos e atende os municipios:
+
+Rio de Janeiro (600897/600897) 
+Taxa de utilizacao 99.9061%
+
+-------------------------------------------------
+Santo Antônio de Pádua tem 2 mamografos fixos e atende os municipios:
+
+Aperibé (1058/1058) 
+Itaocara (1410/2230) 
+Miracema (2349/2349) 
+Santo Antônio de Pádua (3836/3836) 
+Taxa de utilizacao 64.0204%
+
+-------------------------------------------------
+São Francisco de Itabapoana tem 1 mamografos fixos e atende os municipios:
+
+São Francisco de Itabapoana (3398/3398) 
+Taxa de utilizacao 50.2811%
+
+-------------------------------------------------
+São Fidélis tem 1 mamografos fixos e atende os municipios:
+
+Cambuci (1429/1429) 
+Cardoso Moreira (1081/1081) 
+Itaocara (820/2230) 
+São Fidélis (3428/3428) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Seropédica tem 2 mamografos fixos e atende os municipios:
+
+Mangaratiba (3907/3907) 
+Paracambi (175/4298) 
+Seropédica (6583/6583) 
+Vassouras (1260/3280) 
+Taxa de utilizacao 88.2288%
+
+-------------------------------------------------
+Silva Jardim tem 2 mamografos fixos e atende os municipios:
+
+Casimiro de Abreu (3568/3568) 
+Iguaba Grande (1790/2914) 
+Silva Jardim (1663/1663) 
+Taxa de utilizacao 51.9458%
+
+-------------------------------------------------
+Sumidouro tem 2 mamografos fixos e atende os municipios:
+
+Carmo (1675/1675) 
+Duas Barras (658/937) 
+São José do Vale do Rio Preto (1729/1729) 
+Sapucaia (1535/1535) 
+Sumidouro (1227/1227) 
+Taxa de utilizacao 50.4883%
+
+-------------------------------------------------
+
+Cobertura possivel 732665 exames
+
+
+
+Cobertura provavel de 722090.362981 exames
+
+Distância da rota realizada pela MMU 1 da sede de MMUs Angra dos Reis: 96.042900
+Distância da rota realizada pela MMU 1 da sede de MMUs Cabo Frio: 222.248000
+Distância da rota realizada pela MMU 1 da sede de MMUs Campos dos Goytacazes: 0.000000
+Distância da rota realizada pela MMU 1 da sede de MMUs Itaguaí: 0.000000
+Distância da rota realizada pela MMU 1 da sede de MMUs Macaé: 0.000000
+Distância da rota realizada pela MMU 1 da sede de MMUs Niterói: 0.000000
+Distância da rota realizada pela MMU 1 da sede de MMUs Nova Friburgo: 0.000000
+Distância da rota realizada pela MMU 1 da sede de MMUs Petrópolis: 0.000000
+Distância da rota realizada pela MMU 1 da sede de MMUs Queimados: 0.000000
+Distância da rota realizada pela MMU 1 da sede de MMUs Resende: 0.000000
+Distância da rota realizada pela MMU 1 da sede de MMUs Teresópolis: 0.000000
+Distância da rota realizada pela MMU 1 da sede de MMUs Volta Redonda: 0.000000
+Distância total: 318.290900
+
+
+============================================================
+ROTAS DAS MMUs (exames realizados pela MMU / demanda do municipio)
+============================================================
+A MMU 1 do municipio Angra dos Reis faz a seguinte rota:
+  Angra dos Reis (base)
+  Paraty (3219/3219)
+Distância: 96.04 km  |  Utilizacao: 47.71% (capacidade efetiva: 6747.60)
+============================================================
+A MMU 1 do municipio Cabo Frio faz a seguinte rota:
+  Cabo Frio (base)
+  São João da Barra (3066/3066)
+Distância: 222.25 km  |  Utilizacao: 45.50% (capacidade efetiva: 6739.18)
+============================================================
+A MMU 1 do municipio Campos dos Goytacazes: rota vazia
+============================================================
+A MMU 1 do municipio Itaguaí: rota vazia
+============================================================
+A MMU 1 do municipio Macaé: rota vazia
+============================================================
+A MMU 1 do municipio Niterói: rota vazia
+============================================================
+A MMU 1 do municipio Nova Friburgo: rota vazia
+============================================================
+A MMU 1 do municipio Petrópolis: rota vazia
+============================================================
+A MMU 1 do municipio Queimados: rota vazia
+============================================================
+A MMU 1 do municipio Resende: rota vazia
+============================================================
+A MMU 1 do municipio Teresópolis: rota vazia
+============================================================
+A MMU 1 do municipio Volta Redonda: rota vazia
+============================================================
+
+SOLUCAO VIAVEL: todas as restricoes foram satisfeitas.
+

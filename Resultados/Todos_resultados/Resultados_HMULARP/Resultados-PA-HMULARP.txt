@@ -1,0 +1,265 @@
+Abaetetuba tem 2 mamografos fixos e atende os municipios:
+
+Abaetetuba (8597/8597) 
+Igarapé-Miri (50/3077) 
+Moju (3366/3366) 
+Ponta de Pedras (1503/1503) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Altamira tem 1 mamografos fixos e atende os municipios:
+
+Altamira (6675/6675) 
+Brasil Novo (83/920) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Ananindeua tem 6 mamografos fixos e atende os municipios:
+
+Ananindeua (39119/39119) 
+Santa Bárbara do Pará (1262/1262) 
+Santa Izabel do Pará (167/4071) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Belém tem 19 mamografos fixos e atende os municipios:
+
+Belém (122167/122167) 
+Benevides (3866/3866) 
+Santa Izabel do Pará (2369/4071) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Bragança tem 1 mamografos fixos e atende os municipios:
+
+Bragança (6697/6697) 
+Tracuateua (61/1490) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Breves tem 1 mamografos fixos e atende os municipios:
+
+Bagre (1075/1075) 
+Breves (4353/4353) 
+Portel (1330/2020) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Cametá tem 1 mamografos fixos e atende os municipios:
+
+Cametá (6275/6275) 
+São Sebastião da Boa Vista (483/1155) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Capanema tem 1 mamografos fixos e atende os municipios:
+
+Capanema (4697/4697) 
+Nova Timboteua (1009/1009) 
+Peixe-Boi (510/510) 
+Primavera (542/702) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Castanhal tem 2 mamografos fixos e atende os municipios:
+
+Castanhal (12523/12523) 
+Inhangapi (667/667) 
+São Francisco do Pará (326/1032) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Concórdia do Pará tem 1 mamografos fixos e atende os municipios:
+
+Acará (2527/2527) 
+Concórdia do Pará (1442/1442) 
+Mãe do Rio (1752/1752) 
+Tomé-Açu (1037/2985) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Itaituba tem 1 mamografos fixos e atende os municipios:
+
+Itaituba (5595/5595) 
+Trairão (804/804) 
+Taxa de utilizacao 94.6878%
+
+-------------------------------------------------
+Marabá tem 3 mamografos fixos e atende os municipios:
+
+Itupiranga (2407/2407) 
+Marabá (13739/13739) 
+São Domingos do Araguaia (1401/1401) 
+São João do Araguaia (701/701) 
+Taxa de utilizacao 90.0069%
+
+-------------------------------------------------
+Marituba tem 2 mamografos fixos e atende os municipios:
+
+Barcarena (2892/6423) 
+Marituba (7221/7221) 
+Santa Izabel do Pará (1535/4071) 
+Santo Antônio do Tauá (1868/1868) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Muaná tem 1 mamografos fixos e atende os municipios:
+
+Igarapé-Miri (3027/3077) 
+Limoeiro do Ajuru (1170/1170) 
+Muaná (1697/1697) 
+São Sebastião da Boa Vista (672/1155) 
+Taxa de utilizacao 97.1589%
+
+-------------------------------------------------
+Ourém tem 1 mamografos fixos e atende os municipios:
+
+Bonito (538/735) 
+Capitão Poço (2908/2908) 
+Garrafão do Norte (1179/1213) 
+Ourém (1036/1036) 
+Santa Luzia do Pará (1097/1097) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Paragominas tem 1 mamografos fixos e atende os municipios:
+
+Ipixuna do Pará (1371/2317) 
+Paragominas (5387/5387) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Parauapebas tem 2 mamografos fixos e atende os municipios:
+
+Curionópolis (1005/1005) 
+Parauapebas (8237/8237) 
+Taxa de utilizacao 68.3782%
+
+-------------------------------------------------
+Santarém tem 3 mamografos fixos e atende os municipios:
+
+Belterra (1033/1033) 
+Mojuí dos Campos (1006/1006) 
+Santarém (17682/17682) 
+Taxa de utilizacao 97.2724%
+
+-------------------------------------------------
+São Miguel do Guamá tem 1 mamografos fixos e atende os municipios:
+
+Bonito (197/735) 
+Irituia (1766/1766) 
+Santa Maria do Pará (1637/1637) 
+São Miguel do Guamá (3158/3158) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Tucuruí tem 1 mamografos fixos e atende os municipios:
+
+Breu Branco (773/3020) 
+Tucuruí (5985/5985) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Vigia tem 1 mamografos fixos e atende os municipios:
+
+Colares (709/709) 
+Curuçá (1601/2367) 
+São Caetano de Odivelas (1076/1076) 
+São João da Ponta (326/326) 
+Vigia (3046/3046) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+
+Cobertura possivel 386670 exames
+
+
+
+Cobertura provavel de 376889.536015 exames
+
+Distância da rota realizada pela MMU 1 da sede de MMUs Altamira: 784.571300
+Distância da rota realizada pela MMU 1 da sede de MMUs Belém: 570.720300
+Distância da rota realizada pela MMU 1 da sede de MMUs Breves: 1008.707500
+Distância da rota realizada pela MMU 1 da sede de MMUs Itaituba: 532.491700
+Distância da rota realizada pela MMU 1 da sede de MMUs Paragominas: 583.776500
+Distância da rota realizada pela MMU 1 da sede de MMUs Parauapebas: 661.749200
+Distância da rota realizada pela MMU 1 da sede de MMUs Santarém: 435.098300
+Distância total: 4577.114800
+
+
+============================================================
+ROTAS DAS MMUs (exames realizados pela MMU / demanda do municipio)
+============================================================
+A MMU 1 do municipio Altamira faz a seguinte rota:
+  Altamira (base)
+  Senador José Porfírio (527/527)
+  Anapu (1103/1103)
+  Vitória do Xingu (725/725)
+  Medicilândia (1482/1482)
+  Uruará (1869/1869)
+  Brasil Novo (837/920)
+  Altamira (base)
+Distância: 784.57 km  |  Utilizacao: 97.92% (capacidade efetiva: 6681.70)
+============================================================
+A MMU 1 do municipio Belém faz a seguinte rota:
+  Belém (base)
+  Santarém Novo (342/342)
+  São Francisco do Pará (706/1032)
+  Terra Alta (698/698)
+  Bujaru (1294/1294)
+  Barcarena (3531/6423)
+  Belém (base)
+Distância: 570.72 km  |  Utilizacao: 98.08% (capacidade efetiva: 6699.95)
+============================================================
+A MMU 1 do municipio Breves faz a seguinte rota:
+  Breves (base)
+  Santa Cruz do Arari (564/564)
+  Chaves (920/920)
+  Anajás (988/988)
+  Melgaço (774/774)
+  Portel (690/2020)
+  Oeiras do Pará (1210/1210)
+  Curralinho (1121/1121)
+  Breves (base)
+Distância: 1008.71 km  |  Utilizacao: 94.06% (capacidade efetiva: 6662.75)
+============================================================
+A MMU 1 do municipio Itaituba faz a seguinte rota:
+  Itaituba (base)
+  Rurópolis (2194/2194)
+  Placas (1209/1209)
+  Aveiro (718/718)
+  Itaituba (base)
+Distância: 532.49 km  |  Utilizacao: 61.41% (capacidade efetiva: 6710.50)
+============================================================
+A MMU 1 do municipio Paragominas faz a seguinte rota:
+  Paragominas (base)
+  Nova Esperança do Piriá (829/829)
+  Tomé-Açu (1948/2985)
+  São Domingos do Capim (1316/1316)
+  Aurora do Pará (1490/1490)
+  Ipixuna do Pará (946/2317)
+  Paragominas (base)
+Distância: 583.78 km  |  Utilizacao: 97.46% (capacidade efetiva: 6699.08)
+============================================================
+A MMU 1 do municipio Parauapebas faz a seguinte rota:
+  Parauapebas (base)
+  Eldorado do Carajás (1681/1681)
+  Sapucaia (326/326)
+  Bannach (203/203)
+  Pau D'Arco (331/331)
+  Xinguara (2557/2557)
+  Canaã dos Carajás (1500/1500)
+  Parauapebas (base)
+Distância: 661.75 km  |  Utilizacao: 98.63% (capacidade efetiva: 6689.88)
+============================================================
+A MMU 1 do municipio Santarém faz a seguinte rota:
+  Santarém (base)
+  Óbidos (2679/2679)
+  Curuá (601/601)
+  Alenquer (2749/2749)
+  Santarém (base)
+Distância: 435.10 km  |  Utilizacao: 89.76% (capacidade efetiva: 6716.99)
+============================================================
+
+SOLUCAO VIAVEL: todas as restricoes foram satisfeitas.
+

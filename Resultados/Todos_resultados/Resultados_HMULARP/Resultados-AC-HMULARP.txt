@@ -1,0 +1,73 @@
+
+Cobertura possivel 24567 exames
+
+
+
+Cobertura provavel de 24567.000000 exames
+
+Distância da rota realizada pela MMU 1 da sede de MMUs Brasiléia: 751.174600
+Distância da rota realizada pela MMU 1 da sede de MMUs Cruzeiro do Sul: 294.891400
+Distância da rota realizada pela MMU 1 da sede de MMUs Marechal Thaumaturgo: 0.000000
+Distância da rota realizada pela MMU 1 da sede de MMUs Rio Branco: 290.405400
+Distância da rota realizada pela MMU 1 da sede de MMUs Sena Madureira: 460.910900
+Distância da rota realizada pela MMU 1 da sede de MMUs Tarauacá: 0.000000
+Distância total: 1797.382300
+
+
+============================================================
+ROTAS DAS MMUs (exames realizados pela MMU / demanda do municipio)
+============================================================
+A MMU 1 do municipio Brasiléia faz a seguinte rota:
+  Brasiléia (base)
+  Senador Guiomard (1290/1290)
+  Bujari (563/563)
+  Acrelândia (781/781)
+  Capixaba (676/676)
+  Xapuri (957/957)
+  Epitaciolândia (1004/1004)
+  Brasiléia (1385/1385)
+  Brasiléia (base)
+Distância: 751.17 km  |  Utilizacao: 99.64% (capacidade efetiva: 6679.92)
+============================================================
+A MMU 1 do municipio Cruzeiro do Sul faz a seguinte rota:
+  Cruzeiro do Sul (base)
+  Mâncio Lima (827/827)
+  Porto Walter (295/295)
+  Rodrigues Alves (635/635)
+  Jordão (178/178)
+  Cruzeiro do Sul (4076/4076)
+  Cruzeiro do Sul (base)
+Distância: 294.89 km  |  Utilizacao: 89.47% (capacidade efetiva: 6718.34)
+============================================================
+A MMU 1 do municipio Marechal Thaumaturgo faz a seguinte rota:
+  Marechal Thaumaturgo (base)
+  Marechal Thaumaturgo (494/494)
+  Marechal Thaumaturgo (base)
+Distância: 0.00 km  |  Utilizacao: 7.31% (capacidade efetiva: 6754.00)
+============================================================
+A MMU 1 do municipio Rio Branco faz a seguinte rota:
+  Rio Branco (base)
+  Porto Acre (986/986)
+  Rio Branco (3957/3957)
+  Plácido de Castro (1094/1094)
+  Rio Branco (base)
+Distância: 290.41 km  |  Utilizacao: 89.75% (capacidade efetiva: 6726.64)
+============================================================
+A MMU 1 do municipio Sena Madureira faz a seguinte rota:
+  Sena Madureira (base)
+  Feijó (1302/1302)
+  Santa Rosa do Purus (200/200)
+  Manoel Urbano (370/370)
+  Sena Madureira (1975/1975)
+  Sena Madureira (base)
+Distância: 460.91 km  |  Utilizacao: 57.32% (capacidade efetiva: 6711.27)
+============================================================
+A MMU 1 do municipio Tarauacá faz a seguinte rota:
+  Tarauacá (base)
+  Tarauacá (1522/1522)
+  Tarauacá (base)
+Distância: 0.00 km  |  Utilizacao: 22.53% (capacidade efetiva: 6754.00)
+============================================================
+
+SOLUCAO VIAVEL: todas as restricoes foram satisfeitas.
+

@@ -1,0 +1,188 @@
+Amambai tem 1 mamografos fixos e atende os municipios:
+
+Amambai (2461/2461) 
+Aral Moreira (639/639) 
+Coronel Sapucaia (952/952) 
+Taxa de utilizacao 59.9586%
+
+-------------------------------------------------
+Aquidauana tem 1 mamografos fixos e atende os municipios:
+
+Anastácio (1848/1848) 
+Aquidauana (3472/3472) 
+Taxa de utilizacao 78.7215%
+
+-------------------------------------------------
+Campo Grande tem 11 mamografos fixos e atende os municipios:
+
+Campo Grande (72713/72713) 
+Terenos (1625/1727) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Corumbá tem 2 mamografos fixos e atende os municipios:
+
+Corumbá (7155/7155) 
+Ladário (1406/1406) 
+Taxa de utilizacao 63.3397%
+
+-------------------------------------------------
+Coxim tem 1 mamografos fixos e atende os municipios:
+
+Coxim (2587/2587) 
+Pedro Gomes (615/615) 
+Rio Verde de Mato Grosso (1591/1591) 
+Taxa de utilizacao 70.9234%
+
+-------------------------------------------------
+Deodápolis tem 1 mamografos fixos e atende os municipios:
+
+Angélica (720/720) 
+Deodápolis (1011/1011) 
+Fátima do Sul (446/1839) 
+Glória de Dourados (850/850) 
+Ivinhema (345/1899) 
+Jateí (285/285) 
+Vicentina (550/550) 
+Taxa de utilizacao 62.2521%
+
+-------------------------------------------------
+Dourados tem 4 mamografos fixos e atende os municipios:
+
+Caarapó (1816/1816) 
+Douradina (429/429) 
+Dourados (16844/16844) 
+Fátima do Sul (1393/1839) 
+Itaporã (1608/1608) 
+Laguna Carapã (463/463) 
+Taxa de utilizacao 83.4307%
+
+-------------------------------------------------
+Itaquiraí tem 1 mamografos fixos e atende os municipios:
+
+Eldorado (926/926) 
+Itaquiraí (1513/1513) 
+Mundo Novo (396/1514) 
+Naviraí (3923/3923) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Jardim tem 1 mamografos fixos e atende os municipios:
+
+Guia Lopes da Laguna (755/755) 
+Jardim (1928/1928) 
+Nioaque (973/973) 
+Taxa de utilizacao 54.0988%
+
+-------------------------------------------------
+Nova Andradina tem 1 mamografos fixos e atende os municipios:
+
+Batayporã (900/900) 
+Ivinhema (1554/1899) 
+Nova Andradina (4021/4021) 
+Taquarussu (283/283) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Paranaíba tem 1 mamografos fixos e atende os municipios:
+
+Aparecida do Taboado (1935/1935) 
+Paranaíba (3540/3540) 
+Taxa de utilizacao 81.0151%
+
+-------------------------------------------------
+Ponta Porã tem 1 mamografos fixos e atende os municipios:
+
+Antônio João (515/533) 
+Ponta Porã (6243/6243) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Rio Brilhante tem 1 mamografos fixos e atende os municipios:
+
+Nova Alvorada do Sul (1221/1221) 
+Rio Brilhante (2331/2331) 
+Taxa de utilizacao 52.5599%
+
+-------------------------------------------------
+Sidrolândia tem 1 mamografos fixos e atende os municipios:
+
+Sidrolândia (4057/4057) 
+Taxa de utilizacao 60.0326%
+
+-------------------------------------------------
+Três Lagoas tem 2 mamografos fixos e atende os municipios:
+
+Três Lagoas (8542/8542) 
+Taxa de utilizacao 63.1992%
+
+-------------------------------------------------
+
+Cobertura possivel 197250 exames
+
+
+
+Cobertura provavel de 191548.923013 exames
+
+Distância da rota realizada pela MMU 1 da sede de MMUs Campo Grande: 761.678400
+Distância da rota realizada pela MMU 1 da sede de MMUs Corumbá: 573.124400
+Distância da rota realizada pela MMU 1 da sede de MMUs Dourados: 246.494400
+Distância da rota realizada pela MMU 1 da sede de MMUs Nova Andradina: 575.234400
+Distância da rota realizada pela MMU 1 da sede de MMUs Três Lagoas: 442.587900
+Distância total: 2599.119500
+
+
+============================================================
+ROTAS DAS MMUs (exames realizados pela MMU / demanda do municipio)
+============================================================
+A MMU 1 do municipio Campo Grande faz a seguinte rota:
+  Campo Grande (base)
+  Jaraguari (649/649)
+  Bandeirantes (569/569)
+  São Gabriel do Oeste (1843/1843)
+  Rio Negro (381/381)
+  Corguinho (492/492)
+  Rochedo (421/421)
+  Camapuã (1098/1098)
+  Figueirão (215/215)
+  Alcinópolis (351/351)
+  Paraíso das Águas (390/390)
+Distância: 761.68 km  |  Utilizacao: 96.13% (capacidade efetiva: 6667.22)
+============================================================
+A MMU 1 do municipio Corumbá faz a seguinte rota:
+  Corumbá (base)
+  Miranda (1714/1714)
+  Bodoquena (560/560)
+  Bonito (1584/1584)
+  Caracol (377/377)
+  Bela Vista (1640/1640)
+Distância: 573.12 km  |  Utilizacao: 87.69% (capacidade efetiva: 6699.79)
+============================================================
+A MMU 1 do municipio Dourados faz a seguinte rota:
+  Dourados (base)
+  Maracaju (2784/2784)
+  Dois Irmãos do Buriti (736/736)
+Distância: 246.49 km  |  Utilizacao: 52.28% (capacidade efetiva: 6733.57)
+============================================================
+A MMU 1 do municipio Nova Andradina faz a seguinte rota:
+  Nova Andradina (base)
+  Anaurilândia (689/689)
+  Bataguassu (1634/1634)
+  Brasilândia (842/842)
+  Santa Rita do Pardo (526/526)
+  Água Clara (959/959)
+  Ribas do Rio Pardo (1453/1453)
+Distância: 575.23 km  |  Utilizacao: 91.15% (capacidade efetiva: 6695.65)
+============================================================
+A MMU 1 do municipio Três Lagoas faz a seguinte rota:
+  Três Lagoas (base)
+  Selvíria (506/506)
+  Inocência (614/614)
+  Cassilândia (1882/1882)
+  Chapadão do Sul (1542/1542)
+  Costa Rica (1419/1419)
+Distância: 442.59 km  |  Utilizacao: 88.89% (capacidade efetiva: 6708.49)
+============================================================
+
+SOLUCAO VIAVEL: todas as restricoes foram satisfeitas.
+

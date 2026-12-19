@@ -1,0 +1,126 @@
+Itacoatiara tem 1 mamografos fixos e atende os municipios:
+
+Itacoatiara (4984/4984) 
+Silves (431/431) 
+Urucurituba (879/879) 
+Taxa de utilizacao 93.1341%
+
+-------------------------------------------------
+Manacapuru tem 1 mamografos fixos e atende os municipios:
+
+Manacapuru (4505/4505) 
+Taxa de utilizacao 66.6617%
+
+-------------------------------------------------
+Manaus tem 21 mamografos fixos e atende os municipios:
+
+Careiro da Várzea (1609/1609) 
+Iranduba (2393/2393) 
+Manaus (135189/135189) 
+Taxa de utilizacao 98.0785%
+
+-------------------------------------------------
+Parintins tem 2 mamografos fixos e atende os municipios:
+
+Barreirinha (1183/1183) 
+Nhamundá (999/999) 
+Parintins (5213/5213) 
+Taxa de utilizacao 54.7129%
+
+-------------------------------------------------
+Tabatinga tem 1 mamografos fixos e atende os municipios:
+
+Atalaia do Norte (576/576) 
+Benjamin Constant (1507/1507) 
+Tabatinga (2725/2725) 
+Taxa de utilizacao 71.1453%
+
+-------------------------------------------------
+
+Cobertura possivel 194138 exames
+
+
+
+Cobertura provavel de 192895.725823 exames
+
+Distância da rota realizada pela MMU 1 da sede de MMUs Coari: 0.000000
+Distância da rota realizada pela MMU 1 da sede de MMUs Humaitá: 0.000000
+Distância da rota realizada pela MMU 1 da sede de MMUs Itacoatiara: 78.023500
+Distância da rota realizada pela MMU 1 da sede de MMUs Manaus: 436.731500
+Distância da rota realizada pela MMU 1 da sede de MMUs Manicoré: 0.000000
+Distância da rota realizada pela MMU 1 da sede de MMUs Maués: 62.112800
+Distância da rota realizada pela MMU 1 da sede de MMUs Parintins: 464.136800
+Distância da rota realizada pela MMU 1 da sede de MMUs São Gabriel da Cachoeira: 0.000000
+Distância da rota realizada pela MMU 1 da sede de MMUs Tabatinga: 297.563600
+Distância da rota realizada pela MMU 1 da sede de MMUs Tefé: 68.760700
+Distância total: 1407.328900
+
+
+============================================================
+ROTAS DAS MMUs (exames realizados pela MMU / demanda do municipio)
+============================================================
+A MMU 1 do municipio Coari faz a seguinte rota:
+  Coari (base)
+  Coari (3119/3119)
+Distância: 0.00 km  |  Utilizacao: 46.18% (capacidade efetiva: 6754.00)
+============================================================
+A MMU 1 do municipio Humaitá faz a seguinte rota:
+  Humaitá (base)
+  Humaitá (2489/2489)
+Distância: 0.00 km  |  Utilizacao: 36.85% (capacidade efetiva: 6754.00)
+============================================================
+A MMU 1 do municipio Itacoatiara faz a seguinte rota:
+  Itacoatiara (base)
+  Itapiranga (417/417)
+  São Sebastião do Uatumã (556/556)
+Distância: 78.02 km  |  Utilizacao: 14.43% (capacidade efetiva: 6744.80)
+============================================================
+A MMU 1 do municipio Manaus faz a seguinte rota:
+  Manaus (base)
+  Rio Preto da Eva (1690/1690)
+  Manaquiri (1358/1358)
+  Careiro (1727/1727)
+  Autazes (1777/1777)
+Distância: 436.73 km  |  Utilizacao: 97.60% (capacidade efetiva: 6712.88)
+============================================================
+A MMU 1 do municipio Manicoré faz a seguinte rota:
+  Manicoré (base)
+  Manicoré (2232/2232)
+Distância: 0.00 km  |  Utilizacao: 33.05% (capacidade efetiva: 6754.00)
+============================================================
+A MMU 1 do municipio Maués faz a seguinte rota:
+  Maués (base)
+  Maués (2461/2461)
+  Boa Vista do Ramos (689/689)
+Distância: 62.11 km  |  Utilizacao: 46.70% (capacidade efetiva: 6745.86)
+============================================================
+A MMU 1 do municipio Parintins faz a seguinte rota:
+  Parintins (base)
+  Nova Olinda do Norte (1521/1521)
+  Borba (1517/1517)
+Distância: 464.14 km  |  Utilizacao: 45.21% (capacidade efetiva: 6719.06)
+============================================================
+A MMU 1 do municipio São Gabriel da Cachoeira faz a seguinte rota:
+  São Gabriel da Cachoeira (base)
+  São Gabriel da Cachoeira (1960/1960)
+Distância: 0.00 km  |  Utilizacao: 29.02% (capacidade efetiva: 6754.00)
+============================================================
+A MMU 1 do municipio Tabatinga faz a seguinte rota:
+  Tabatinga (base)
+  São Paulo de Olivença (1488/1488)
+  Carauari (1134/1134)
+  Itamarati (276/276)
+  Pauini (616/616)
+  Boca do Acre (1635/1635)
+Distância: 297.56 km  |  Utilizacao: 76.64% (capacidade efetiva: 6718.16)
+============================================================
+A MMU 1 do municipio Tefé faz a seguinte rota:
+  Tefé (base)
+  Tefé (2353/2353)
+  Alvarães (505/505)
+  Uarini (425/425)
+Distância: 68.76 km  |  Utilizacao: 48.70% (capacidade efetiva: 6741.42)
+============================================================
+
+SOLUCAO VIAVEL: todas as restricoes foram satisfeitas.
+

@@ -1,0 +1,41 @@
+Version identifier: 20.1.0.0 | 2020-11-10 | 9bedb6d68
+CPXPARAM_LPMethod                                2
+CPXPARAM_QPMethod                                2
+CPXPARAM_Threads                                 1
+CPXPARAM_MIP_Strategy_StartAlgorithm             2
+CPXPARAM_TimeLimit                               7200
+Tried aggregator 1 time.
+LP Presolve eliminated 234604 rows and 210829 columns.
+Aggregator did 2624 substitutions.
+Reduced LP has 84143 rows, 111011 columns, and 447584 nonzeros.
+Presolve time = 0.55 sec. (307.30 ticks)
+Initializing dual steep norms . . .
+
+Iteration log . . .
+Iteration:     1   Dual objective     =       6077370.470000
+Perturbation started.
+Iteration:  1010   Dual objective     =        989343.000000
+Iteration:  1623   Dual objective     =        989342.999982
+Iteration:  2224   Dual objective     =        989342.999980
+Iteration:  2769   Dual objective     =        989342.999979
+Iteration:  3307   Dual objective     =        989342.999978
+Iteration:  3733   Dual objective     =        989342.999977
+Iteration:  4170   Dual objective     =        989342.999977
+Iteration:  4576   Dual objective     =        989342.999977
+Iteration:  4999   Dual objective     =        989342.999976
+Iteration:  5380   Dual objective     =        989342.999976
+Iteration:  5726   Dual objective     =        989342.999976
+Iteration:  6129   Dual objective     =        989342.999976
+Iteration:  6513   Dual objective     =        989342.999976
+Iteration:  6818   Dual objective     =        989342.999976
+Iteration:  7159   Dual objective     =        989342.999976
+Iteration:  7499   Dual objective     =        989342.999976
+Iteration:  7793   Dual objective     =        989342.999976
+Iteration:  8072   Dual objective     =        989342.999976
+Iteration:  8436   Dual objective     =        989342.999976
+Iteration:  8752   Dual objective     =        989342.999976
+Iteration:  9022   Dual objective     =        989342.999976
+Iteration:  9325   Dual objective     =        989342.999976
+Iteration:  9585   Dual objective     =        989342.999976
+Removing perturbation.
+RELAXACAO_LINEAR 989343.000000

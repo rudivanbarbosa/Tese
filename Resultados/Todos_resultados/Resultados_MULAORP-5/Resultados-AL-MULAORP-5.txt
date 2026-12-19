@@ -1,0 +1,481 @@
+Version identifier: 20.1.0.0 | 2020-11-10 | 9bedb6d68
+CPXPARAM_Threads                                 1
+CPXPARAM_TimeLimit                               3600
+Tried aggregator 2 times.
+MIP Presolve eliminated 7761 rows and 4414 columns.
+MIP Presolve modified 16 coefficients.
+Aggregator did 604 substitutions.
+Reduced MIP has 11297 rows, 14930 columns, and 60348 nonzeros.
+Reduced MIP has 8165 binaries, 51 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.07 sec. (59.39 ticks)
+Found incumbent of value 3233.784900 after 0.17 sec. (144.95 ticks)
+Probing fixed 420 vars, tightened 379 bounds.
+Probing changed sense of 1 constraints.
+Probing time = 0.39 sec. (234.47 ticks)
+Tried aggregator 1 time.
+Detecting symmetries...
+MIP Presolve eliminated 719 rows and 804 columns.
+MIP Presolve modified 40 coefficients.
+Reduced MIP has 10578 rows, 14126 columns, and 56856 nonzeros.
+Reduced MIP has 7740 binaries, 48 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.05 sec. (52.74 ticks)
+Probing time = 0.01 sec. (6.76 ticks)
+Clique table members: 39225.
+MIP emphasis: balance optimality and feasibility.
+MIP search method: dynamic search.
+Parallel mode: none, using 1 thread.
+Root relaxation solution time = 0.28 sec. (512.73 ticks)
+
+        Nodes                                         Cuts/
+   Node  Left     Objective  IInf  Best Integer    Best Bound    ItCnt     Gap
+
+*     0+    0                         3233.7849        0.0000           100.00%
+      0     0      928.7232   143     3233.7849      928.7232     4352   71.28%
+      0     0     1472.2294   332     3233.7849     Cuts: 219     9322   54.47%
+      0     0     1509.0072   333     3233.7849     Cuts: 143    10735   53.34%
+      0     0     1524.5283   360     3233.7849     Cuts: 100    12077   52.86%
+*     0+    0                         1687.9790     1524.5283             9.68%
+*     0+    0                         1665.7847     1524.5283             8.48%
+*     0+    0                         1652.9653     1524.5283             7.77%
+      0     0  -1.00000e+75     0     1652.9653     1524.5283    12077    7.77%
+      0     0     1532.5122   330     1652.9653      Cuts: 54    13150    7.29%
+      0     0     1538.7547   331     1652.9653      Cuts: 61    14356    6.91%
+Detecting symmetries...
+      0     0     1540.5288   316     1652.9653      Cuts: 52    15332    6.80%
+      0     0     1541.4262   370     1652.9653      Cuts: 34    15509    6.75%
+      0     0     1542.0817   345     1652.9653      Cuts: 38    15693    6.71%
+      0     0     1542.6837   361     1652.9653      Cuts: 20    16061    6.67%
+Detecting symmetries...
+
+Repeating presolve.
+Tried aggregator 1 time.
+MIP Presolve eliminated 2640 rows and 3616 columns.
+MIP Presolve modified 39 coefficients.
+Reduced MIP has 7938 rows, 10510 columns, and 42146 nonzeros.
+Reduced MIP has 5802 binaries, 48 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.02 sec. (21.49 ticks)
+Probing time = 0.01 sec. (5.63 ticks)
+Tried aggregator 1 time.
+Detecting symmetries...
+Reduced MIP has 7938 rows, 10510 columns, and 42146 nonzeros.
+Reduced MIP has 5802 binaries, 48 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.03 sec. (25.83 ticks)
+Represolve time = 0.14 sec. (96.10 ticks)
+Probing time = 0.01 sec. (5.63 ticks)
+Clique table members: 28751.
+MIP emphasis: balance optimality and feasibility.
+MIP search method: dynamic search.
+Parallel mode: none, using 1 thread.
+Root relaxation solution time = 0.81 sec. (1477.87 ticks)
+
+        Nodes                                         Cuts/
+   Node  Left     Objective  IInf  Best Integer    Best Bound    ItCnt     Gap
+
+*     0+    0                         1652.9653     1542.6837             6.67%
+      0     0     1542.6837   363     1652.9653     1542.6837    22678    6.67%
+      0     0     1543.1675   363     1652.9653      Cuts: 53    23126    6.64%
+      0     0     1543.7795   338     1652.9653      Cuts: 34    23437    6.61%
+      0     0     1544.3702   332     1652.9653      Cuts: 32    23726    6.57%
+*     0+    0                         1612.3552     1544.3702             4.22%
+      0     0     1544.4402   337     1612.3552      Cuts: 25    23790    4.21%
+      0     0     1544.5769   309     1612.3552      Cuts: 17    23929    4.20%
+      0     0     1545.2738   341     1612.3552      Cuts: 20    24221    4.16%
+      0     0     1545.4021   338     1612.3552      Cuts: 20    24342    4.15%
+      0     0     1545.4906   335     1612.3552      Cuts: 17    24557    4.15%
+      0     0     1545.6439   327     1612.3552      Cuts: 25    24703    4.14%
+      0     0     1545.6866   311     1612.3552      Cuts: 33    24782    4.13%
+      0     0     1545.7044   308     1612.3552      Cuts: 14    24843    4.13%
+Detecting symmetries...
+      0     2     1545.7044   308     1612.3552     1545.7197    24843    4.13%
+Elapsed time = 12.29 sec. (19505.99 ticks, tree = 0.01 MB, solutions = 5)
+      3     5     1547.1376   283     1612.3552     1545.7346    26582    4.13%
+      5     7     1549.1316   288     1612.3552     1545.7346    27990    4.13%
+      7     9     1552.4845   228     1612.3552     1545.7346    34424    4.13%
+      9    11     1560.4706   226     1612.3552     1545.7346    36592    4.13%
+     12    14     1560.7304   207     1612.3552     1545.7346    38321    4.13%
+     20    22     1574.4034   210     1612.3552     1545.7346    40846    4.13%
+     25    27     1580.8804   183     1612.3552     1545.7346    43105    4.13%
+     30    32     1583.7789   184     1612.3552     1545.7346    46391    4.13%
+     37    39     1582.3927   147     1612.3552     1545.7346    48784    4.13%
+     56    58     1598.0552    51     1612.3552     1545.7346    55967    4.13%
+Elapsed time = 15.30 sec. (23577.02 ticks, tree = 0.57 MB, solutions = 5)
+     70    66     1555.5601   175     1612.3552     1547.1464    59312    4.04%
+     80    76     1609.3254   210     1612.3552     1547.1464    65940    4.04%
+     97    87     1551.4655   180     1612.3552     1549.2018    74072    3.92%
+    104    94     1556.4955   236     1612.3552     1549.2018    76362    3.92%
+    120   110     1569.7961   110     1612.3552     1549.2018    80709    3.92%
+    173   157     1552.5773   316     1612.3552     1549.2583    87650    3.91%
+    198   176     1549.7505   353     1612.3552     1549.3389    94629    3.91%
+    201   179     1555.4989   346     1612.3552     1549.3389    96206    3.91%
+    219   197     1584.1842   249     1612.3552     1549.3389   103034    3.91%
+    240   214     1558.5150   286     1612.3552     1549.7681   109412    3.88%
+Elapsed time = 22.56 sec. (34031.05 ticks, tree = 2.30 MB, solutions = 5)
+    254   228     1568.5179   160     1612.3552     1549.7681   116360    3.88%
+    280   254     1586.2024   108     1612.3552     1549.7681   125139    3.88%
+    311   275     1566.1592   185     1612.3552     1550.4430   131842    3.84%
+    326   290     1578.8938   108     1612.3552     1550.4430   135514    3.84%
+    344   304        cutoff           1612.3552     1550.4430   143035    3.84%
+    360   320     1568.9534   223     1612.3552     1550.5327   148248    3.83%
+    392   346     1553.3567   295     1612.3552     1551.0043   155438    3.81%
+    405   359     1574.8987   306     1612.3552     1551.0043   161796    3.81%
+    440   394     1600.4615    90     1612.3552     1551.0043   168032    3.81%
+    465   415     1568.5875   236     1612.3552     1551.0734   175309    3.80%
+Elapsed time = 30.12 sec. (43780.70 ticks, tree = 3.20 MB, solutions = 5)
+    494   440     1554.5373   159     1612.3552     1551.4682   184191    3.78%
+
+Performing restart 1
+
+Repeating presolve.
+Tried aggregator 1 time.
+MIP Presolve eliminated 2989 rows and 4245 columns.
+MIP Presolve modified 4536 coefficients.
+Reduced MIP has 4949 rows, 6265 columns, and 23814 nonzeros.
+Reduced MIP has 3611 binaries, 48 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.05 sec. (50.82 ticks)
+Tried aggregator 1 time.
+Reduced MIP has 4949 rows, 6265 columns, and 23814 nonzeros.
+Reduced MIP has 3611 binaries, 48 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.05 sec. (41.23 ticks)
+Represolve time = 0.27 sec. (197.53 ticks)
+    513     0     1547.1148   393     1612.3552      Cuts: 50   196751    3.78%
+    513     0     1548.6169   393     1612.3552      Cuts: 72   197175    3.78%
+    513     0     1549.2958   354     1612.3552      Cuts: 54   197500    3.78%
+*   513+    0                         1602.5138     1551.4682             3.19%
+*   513+    0                         1598.2417     1551.4682             2.93%
+    513     0  -1.00000e+75     0     1598.2417     1551.4682   197500    2.93%
+    513     0     1550.5071   389     1598.2417      Cuts: 68   197843    2.93%
+    513     0     1551.7944   400     1598.2417      Cuts: 85   198184    2.91%
+
+Repeating presolve.
+Tried aggregator 1 time.
+MIP Presolve eliminated 1145 rows and 1618 columns.
+MIP Presolve modified 162 coefficients.
+Reduced MIP has 3804 rows, 4647 columns, and 17997 nonzeros.
+Reduced MIP has 2771 binaries, 48 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.04 sec. (34.81 ticks)
+Tried aggregator 1 time.
+MIP Presolve modified 5 coefficients.
+Reduced MIP has 3804 rows, 4647 columns, and 17997 nonzeros.
+Reduced MIP has 2771 binaries, 48 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.03 sec. (31.99 ticks)
+Represolve time = 0.17 sec. (149.91 ticks)
+    513     0     1553.2058   420     1598.2417     Cuts: 127   202174    2.82%
+    513     0     1554.4475   401     1598.2417      Cuts: 82   202444    2.74%
+    513     0     1554.8652   392     1598.2417      Cuts: 55   202692    2.71%
+*   513+    0                         1593.5403     1554.8652             2.43%
+    513     0  -1.00000e+75     0     1593.5403     1554.8652   202692    2.43%
+    513     0     1555.6449   395     1593.5403      Cuts: 63   202966    2.38%
+    513     0     1556.3784   407     1593.5403      Cuts: 54   203148    2.33%
+    513     0     1556.8778   407     1593.5403      Cuts: 52   203327    2.30%
+    513     0     1557.0844   407     1593.5403      Cuts: 63   203467    2.29%
+    513     0     1557.2846   416     1593.5403      Cuts: 48   203693    2.28%
+    513     0     1557.4575   430     1593.5403      Cuts: 55   203868    2.26%
+    513     0     1557.6774   414     1593.5403      Cuts: 39   204046    2.25%
+    513     0     1557.8873   429     1593.5403      Cuts: 41   204249    2.24%
+    513     0     1558.1019   441     1593.5403      Cuts: 47   204469    2.22%
+    513     0     1558.2793   454     1593.5403      Cuts: 46   204598    2.21%
+    513     0     1558.4000   430     1593.5403      Cuts: 32   204762    2.21%
+    513     0     1558.5206   430     1593.5403      Cuts: 37   204941    2.20%
+    513     0     1558.7365   437     1593.5403      Cuts: 23   205180    2.18%
+    513     0     1558.7858   429     1593.5403      Cuts: 35   205252    2.18%
+    513     0     1558.9181   435     1593.5403      Cuts: 64   205363    2.17%
+    513     0     1558.9892   444     1593.5403      Cuts: 29   205437    2.17%
+    513     0     1559.1061   447     1593.5403      Cuts: 35   205603    2.16%
+    513     0     1559.2141   435     1593.5403      Cuts: 36   205736    2.15%
+*   513+    0                         1583.4914     1559.2141             1.53%
+*   513+    0                         1580.1643     1559.2141             1.33%
+*   513+    0                         1574.4329     1559.2141             0.97%
+    513     0  -1.00000e+75     0     1574.4329     1559.2141   205736    0.97%
+    513     2     1559.2141   435     1574.4329     1559.2168   205736    0.97%
+    514     3     1560.4166   398     1574.4329     1560.4199   206345    0.89%
+    515     4     1561.6839   386     1574.4329     1560.4223   206805    0.89%
+    516     4     1563.8975   408     1574.4329     1561.6840   207343    0.81%
+    517     4     1565.4943   411     1574.4329     1561.6840   207390    0.81%
+    518     4     1568.7166   394     1574.4329     1561.6840   207656    0.81%
+    519     4     1571.4696   357     1574.4329     1561.6840   207900    0.81%
+    520     3     1575.9327   225     1574.4329     1561.6840   208420    0.81%
+    521     3     1565.3083   292     1574.4329     1561.6876   208684    0.81%
+Elapsed time = 72.09 sec. (96736.13 ticks, tree = 0.01 MB, solutions = 11)
+    522     3     1565.5102   371     1574.4329     1561.6876   209332    0.81%
+    526     4     1567.6119   315     1574.4329     1561.6876   211404    0.81%
+    533     6     1568.4568   321     1574.4329     1561.6876   212315    0.81%
+    547    11     1572.7657   277     1574.4329     1561.6876   214044    0.81%
+    552    10     1563.0530   403     1574.4329     1562.4592   214619    0.76%
+    557    13     1564.3506   382     1574.4329     1562.4592   215410    0.76%
+    573    24     1571.1487   322     1574.4329     1562.4592   217834    0.76%
+    575    25     1572.1740   338     1574.4329     1562.4592   217960    0.76%
+    583    25     1567.8948   365     1574.4329     1562.7275   219854    0.74%
+    589    27     1573.6490   354     1574.4329     1562.7275   220815    0.74%
+Elapsed time = 81.48 sec. (109401.44 ticks, tree = 0.26 MB, solutions = 11)
+    606    36     1571.3457   318     1574.4329     1563.0546   224460    0.72%
+    622    39        cutoff           1574.4329     1563.2438   228189    0.71%
+    629    38     1569.2095   352     1574.4329     1564.3769   230568    0.64%
+    646    39     1571.1482   208     1574.4329     1565.7335   234635    0.55%
+    672    45     1568.3444   239     1574.4329     1566.6649   238677    0.49%
+    693    50     1571.5564   217     1574.4329     1568.2678   242328    0.39%
+    720    51     1571.6081   298     1574.4329     1568.7906   247698    0.36%
+    744    59     1572.1573   330     1574.4329     1569.4818   250966    0.31%
+    798    31     1574.4221   166     1574.4329     1571.5618   257611    0.18%
+
+GUB cover cuts applied:  13
+Clique cuts applied:  38
+Cover cuts applied:  4
+Implied bound cuts applied:  71
+Flow cuts applied:  198
+Mixed integer rounding cuts applied:  139
+Zero-half cuts applied:  66
+Lift and project cuts applied:  8
+Gomory fractional cuts applied:  21
+
+Root node processing (before b&c):
+  Real time             =   12.23 sec. (19462.53 ticks)
+Sequential b&c:
+  Real time             =   76.38 sec. (99515.32 ticks)
+                          ------------
+Total (root+branch&cut) =   88.61 sec. (118977.85 ticks)
+Demanda total do estado:  228011
+Distancia total = 1574
+Demanda atendida pelos mamografos fixos = 193683
+Demanda atendida pelas MMUs = 34328
+-------------------------------------------------------------
+Anadia tem 1 mamografos alocados e atende as seguintes cidades: 
+Anadia(1202)
+Boca da Mata(1826)
+Campo Alegre(3023)
+Taxa de utilizacao: 90%
+Distancia total ate a sede: 32
+Distancia media: 16
+-------------------------------------------------------------
+Arapiraca tem 3 mamografos alocados e atende as seguintes cidades: 
+Arapiraca(16490)
+Feira Grande(1371)
+Limoeiro de Anadia(1849)
+Taxa de utilizacao: 97%
+Distancia total ate a sede: 40
+Distancia media: 20
+-------------------------------------------------------------
+Batalha tem 1 mamografos alocados e atende as seguintes cidades: 
+Batalha(1170)
+Belo Monte(417)
+Jacaré dos Homens(339)
+Jaramataia(339)
+Monteirópolis(407)
+Olivença(703)
+Palestina(318)
+Taxa de utilizacao: 55%
+Distancia total ate a sede: 126
+Distancia media: 21
+-------------------------------------------------------------
+Cacimbinhas tem 1 mamografos alocados e atende as seguintes cidades: 
+Cacimbinhas(731)
+Dois Riachos(673)
+Estrela de Alagoas(1289)
+Major Isidoro(1292)
+Minador do Negrão(391)
+Taxa de utilizacao: 65%
+Distancia total ate a sede: 82
+Distancia media: 21
+-------------------------------------------------------------
+Cajueiro tem 1 mamografos alocados e atende as seguintes cidades: 
+Cajueiro(1198)
+Capela(985)
+Viçosa(1739)
+Taxa de utilizacao: 58%
+Distancia total ate a sede: 27
+Distancia media: 13
+-------------------------------------------------------------
+Coruripe tem 1 mamografos alocados e atende as seguintes cidades: 
+Coruripe(3484)
+Taxa de utilizacao: 52%
+Distancia total ate a sede: 0
+Distancia media: 0
+-------------------------------------------------------------
+Delmiro Gouveia tem 1 mamografos alocados e atende as seguintes cidades: 
+Delmiro Gouveia(3546)
+Olho d'Água do Casado(522)
+Pariconha(615)
+Piranhas(1455)
+Taxa de utilizacao: 91%
+Distancia total ate a sede: 81
+Distancia media: 27
+-------------------------------------------------------------
+Girau do Ponciano tem 1 mamografos alocados e atende as seguintes cidades: 
+Campo Grande(600)
+Girau do Ponciano(2488)
+Lagoa da Canoa(1269)
+Traipu(1594)
+Taxa de utilizacao: 88%
+Distancia total ate a sede: 53
+Distancia media: 18
+-------------------------------------------------------------
+Igaci tem 1 mamografos alocados e atende as seguintes cidades: 
+Coité do Nóia(782)
+Craíbas(1596)
+Igaci(1785)
+Taxa de utilizacao: 62%
+Distancia total ate a sede: 43
+Distancia media: 22
+-------------------------------------------------------------
+Joaquim Gomes tem 1 mamografos alocados e atende as seguintes cidades: 
+Flexeiras(774)
+Joaquim Gomes(1276)
+Matriz de Camaragibe(1600)
+Taxa de utilizacao: 54%
+Distancia total ate a sede: 59
+Distancia media: 30
+-------------------------------------------------------------
+Junqueiro tem 1 mamografos alocados e atende as seguintes cidades: 
+Junqueiro(1589)
+São Sebastião(2045)
+Teotônio Vilela(2621)
+Taxa de utilizacao: 93%
+Distancia total ate a sede: 36
+Distancia media: 18
+-------------------------------------------------------------
+Maceió tem 13 mamografos alocados e atende as seguintes cidades: 
+Maceió(81995)
+Taxa de utilizacao: 93%
+Distancia total ate a sede: 0
+Distancia media: 0
+-------------------------------------------------------------
+Maragogi tem 1 mamografos alocados e atende as seguintes cidades: 
+Japaratinga(490)
+Maragogi(1774)
+Porto Calvo(1605)
+Taxa de utilizacao: 57%
+Distancia total ate a sede: 41
+Distancia media: 21
+-------------------------------------------------------------
+Palmeira dos Índios tem 1 mamografos alocados e atende as seguintes cidades: 
+Palmeira dos Índios(5549)
+Taxa de utilizacao: 82%
+Distancia total ate a sede: 0
+Distancia media: 0
+-------------------------------------------------------------
+Pilar tem 1 mamografos alocados e atende as seguintes cidades: 
+Atalaia(2707)
+Pilar(2251)
+Taxa de utilizacao: 73%
+Distancia total ate a sede: 12
+Distancia media: 12
+-------------------------------------------------------------
+Rio Largo tem 1 mamografos alocados e atende as seguintes cidades: 
+Messias(1023)
+Rio Largo(5152)
+Taxa de utilizacao: 91%
+Distancia total ate a sede: 12
+Distancia media: 12
+-------------------------------------------------------------
+Santana do Ipanema tem 1 mamografos alocados e atende as seguintes cidades: 
+Poço das Trincheiras(763)
+Santana do Ipanema(2925)
+Taxa de utilizacao: 55%
+Distancia total ate a sede: 11
+Distancia media: 11
+-------------------------------------------------------------
+São Brás tem 1 mamografos alocados e atende as seguintes cidades: 
+Igreja Nova(1477)
+Olho d'Água Grande(281)
+Porto Real do Colégio(1253)
+São Brás(494)
+Taxa de utilizacao: 52%
+Distancia total ate a sede: 67
+Distancia media: 22
+-------------------------------------------------------------
+São José da Tapera tem 1 mamografos alocados e atende as seguintes cidades: 
+Carneiros(491)
+Olho d'Água das Flores(1420)
+Pão de Açúcar(1507)
+São José da Tapera(1703)
+Senador Rui Palmeira(743)
+Taxa de utilizacao: 87%
+Distancia total ate a sede: 64
+Distancia media: 16
+-------------------------------------------------------------
+São Miguel dos Campos tem 1 mamografos alocados e atende as seguintes cidades: 
+Jequiá da Praia(625)
+São Miguel dos Campos(3771)
+Taxa de utilizacao: 65%
+Distancia total ate a sede: 21
+Distancia media: 21
+-------------------------------------------------------------
+União dos Palmares tem 1 mamografos alocados e atende as seguintes cidades: 
+Branquinha(575)
+Murici(1598)
+União dos Palmares(4118)
+Taxa de utilizacao: 93%
+Distancia total ate a sede: 36
+Distancia media: 18
+
+
+A carreta da cidade Arapiraca faz a seguinte rota: 
+
+Taquarana(1427)
+Belém(317)
+Tanque d'Arca(424)
+Maribondo(931)
+Pindoba(200)
+Mar Vermelho(274)
+Paulo Jacinto(520)
+Quebrangulo(760)
+Chã Preta(442)
+Santana do Mundaú(639)
+Taxa de utilizacao da MMU: 88%
+Distancia da rota da MMU: 197
+-------------------------------------------
+A carreta da cidade Delmiro Gouveia faz a seguinte rota: 
+
+Água Branca(1173)
+Inhapi(1031)
+Mata Grande(1429)
+Canapi(987)
+Ouro Branco(746)
+Maravilha(593)
+Taxa de utilizacao da MMU: 88%
+Distancia da rota da MMU: 116
+-------------------------------------------
+A carreta da cidade Maceió faz a seguinte rota: 
+
+Paripueira(809)
+Barra de Santo Antônio(972)
+São Luís do Quitunde(1759)
+Passo de Camaragibe(812)
+São Miguel dos Milagres(504)
+Porto de Pedras(463)
+Taxa de utilizacao da MMU: 79%
+Distancia da rota da MMU: 116
+-------------------------------------------
+A carreta da cidade Penedo faz a seguinte rota: 
+
+Penedo(4354)
+Piaçabuçu(1088)
+Feliz Deserto(302)
+Taxa de utilizacao da MMU: 85%
+Distancia da rota da MMU: 48
+-------------------------------------------
+A carreta da cidade São Miguel dos Campos faz a seguinte rota: 
+
+Roteiro(293)
+Barra de São Miguel(491)
+Marechal Deodoro(3525)
+Coqueiro Seco(387)
+Santa Luzia do Norte(503)
+Satuba(916)
+Taxa de utilizacao da MMU: 90%
+Distancia da rota da MMU: 105
+-------------------------------------------
+A carreta da cidade União dos Palmares faz a seguinte rota: 
+
+São José da Laje(1445)
+Ibateguara(934)
+Colônia Leopoldina(1144)
+Novo Lino(721)
+Jundiá(263)
+Campestre(386)
+Jacuípe(364)
+Taxa de utilizacao da MMU: 78%
+Distancia da rota da MMU: 150
+-------------------------------------------
+
+
+Distancia total das rotas: 732

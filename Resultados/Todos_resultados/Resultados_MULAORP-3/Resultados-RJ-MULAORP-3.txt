@@ -1,0 +1,245 @@
+Version identifier: 20.1.0.0 | 2020-11-10 | 9bedb6d68
+CPXPARAM_Threads                                 1
+CPXPARAM_TimeLimit                               3600
+Tried aggregator 2 times.
+MIP Presolve eliminated 40563 rows and 27493 columns.
+MIP Presolve modified 117 coefficients.
+Aggregator did 1993 substitutions.
+Reduced MIP has 6957 rows, 9402 columns, and 38346 nonzeros.
+Reduced MIP has 4887 binaries, 855 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.12 sec. (64.28 ticks)
+Found incumbent of value 600897.000000 after 0.14 sec. (76.06 ticks)
+Probing time = 0.01 sec. (4.92 ticks)
+Tried aggregator 1 time.
+Detecting symmetries...
+MIP Presolve modified 3 coefficients.
+Reduced MIP has 6957 rows, 9402 columns, and 38346 nonzeros.
+Reduced MIP has 4887 binaries, 855 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.05 sec. (25.12 ticks)
+Probing time = 0.01 sec. (4.79 ticks)
+Clique table members: 2281.
+MIP emphasis: balance optimality and feasibility.
+MIP search method: dynamic search.
+Parallel mode: none, using 1 thread.
+Root relaxation solution time = 0.20 sec. (168.05 ticks)
+
+        Nodes                                         Cuts/
+   Node  Left     Objective  IInf  Best Integer    Best Bound    ItCnt     Gap
+
+*     0+    0                       600897.0000   1.11714e+07              --- 
+      0     0  1142102.0000    83   600897.0000  1142102.0000     2067   90.07%
+      0     0  1142102.0000    71   600897.0000      Cuts: 62     2531   90.07%
+      0     0  1142102.0000    44   600897.0000      Cuts: 60     2859   90.07%
+      0     0  1142102.0000    32   600897.0000      Cuts: 18     3262   90.07%
+*     0+    0                      1135457.0000  1142102.0000             0.59%
+*     0+    0                      1140944.0000  1142102.0000             0.10%
+*     0+    0                      1141024.0000  1142102.0000             0.09%
+*     0+    0                      1142102.0000  1142102.0000             0.00%
+      0     0        cutoff        1142102.0000  1142102.0000     3262    0.00%
+      0     0        cutoff        1142102.0000  1142102.0000     3262    0.00%
+Elapsed time = 1.08 sec. (813.45 ticks, tree = 0.01 MB, solutions = 5)
+
+Clique cuts applied:  2
+Implied bound cuts applied:  20
+Flow cuts applied:  12
+Mixed integer rounding cuts applied:  38
+Zero-half cuts applied:  2
+Lift and project cuts applied:  7
+Gomory fractional cuts applied:  13
+
+Root node processing (before b&c):
+  Real time             =    1.08 sec. (815.76 ticks)
+Sequential b&c:
+  Real time             =    0.00 sec. (0.00 ticks)
+                          ------------
+Total (root+branch&cut) =    1.08 sec. (815.76 ticks)
+
+Demanda total do estado:  1502052
+Demanda atendida = 1142102
+Demanda atendida pelos mamografos fixos = 1061006
+Demanda atendida pelas MMUs = 81096
+-------------------------------------------------------------
+Areal tem 4 mamografos alocados e atende as seguintes cidades: 
+Areal(1059/1059)
+Comendador Levy Gasparian(760/760)
+Petrópolis(25213/28164)
+Taxa de utilizacao: 100%
+Distancia total ate a sede: 75
+Distancia media: 37
+-------------------------------------------------------------
+Arraial do Cabo tem 6 mamografos alocados e atende as seguintes cidades: 
+Araruama(5965/12305)
+Armação dos Búzios(2825/2825)
+Arraial do Cabo(2809/2809)
+Cabo Frio(20088/20088)
+São Pedro da Aldeia(8861/8861)
+Taxa de utilizacao: 100%
+Distancia total ate a sede: 134
+Distancia media: 33
+-------------------------------------------------------------
+Barra do Piraí tem 2 mamografos alocados e atende as seguintes cidades: 
+Barra do Piraí(9247/9247)
+Valença(4269/7015)
+Taxa de utilizacao: 100%
+Distancia total ate a sede: 35
+Distancia media: 35
+-------------------------------------------------------------
+Barra Mansa tem 5 mamografos alocados e atende as seguintes cidades: 
+Barra Mansa(16903/16903)
+Volta Redonda(16887/26401)
+Taxa de utilizacao: 100%
+Distancia total ate a sede: 10
+Distancia media: 10
+-------------------------------------------------------------
+Bom Jesus do Itabapoana tem 2 mamografos alocados e atende as seguintes cidades: 
+Bom Jesus do Itabapoana(3441/3441)
+Cardoso Moreira(1081/1081)
+Italva(1452/1452)
+Itaperuna(7542/9526)
+Taxa de utilizacao: 100%
+Distancia total ate a sede: 137
+Distancia media: 46
+-------------------------------------------------------------
+Cordeiro tem 3 mamografos alocados e atende as seguintes cidades: 
+Cantagalo(1716/1716)
+Cordeiro(2017/2017)
+Macuco(455/455)
+Nova Friburgo(16086/18366)
+Taxa de utilizacao: 100%
+Distancia total ate a sede: 74
+Distancia media: 25
+-------------------------------------------------------------
+Niterói tem 12 mamografos alocados e atende as seguintes cidades: 
+Niterói(50728/50728)
+Nova Iguaçu(30368/67999)
+Taxa de utilizacao: 100%
+Distancia total ate a sede: 48
+Distancia media: 48
+-------------------------------------------------------------
+Paracambi tem 3 mamografos alocados e atende as seguintes cidades: 
+Itaguaí(2583/9862)
+Mesquita(8751/15509)
+Paracambi(4298/4298)
+Paty do Alferes(2407/2407)
+Pinheiral(2235/2235)
+Taxa de utilizacao: 100%
+Distancia total ate a sede: 198
+Distancia media: 50
+-------------------------------------------------------------
+Queimados tem 24 mamografos alocados e atende as seguintes cidades: 
+Belford Roxo(35589/40286)
+Duque de Caxias(74223/74223)
+Queimados(11655/11655)
+São João de Meriti(40725/40725)
+Taxa de utilizacao: 100%
+Distancia total ate a sede: 79
+Distancia media: 26
+-------------------------------------------------------------
+Rio de Janeiro tem 89 mamografos alocados e atende as seguintes cidades: 
+Rio de Janeiro(600897/600897)
+São Gonçalo(565/96819)
+Taxa de utilizacao: 100%
+Distancia total ate a sede: 24
+Distancia media: 24
+-------------------------------------------------------------
+Santo Antônio de Pádua tem 1 mamografos alocados e atende as seguintes cidades: 
+Itaocara(2230/2230)
+Miracema(692/2349)
+Santo Antônio de Pádua(3836/3836)
+Taxa de utilizacao: 100%
+Distancia total ate a sede: 39
+Distancia media: 20
+-------------------------------------------------------------
+Tanguá tem 6 mamografos alocados e atende as seguintes cidades: 
+Itaboraí(13673/20431)
+Magé(15960/19643)
+Maricá(8242/15000)
+Tanguá(2673/2673)
+Taxa de utilizacao: 100%
+Distancia total ate a sede: 93
+Distancia media: 31
+
+
+A carreta da cidade Angra dos Reis faz a seguinte rota: 
+
+Maricá(6758/15000)
+Taxa de utilizacao da MMU: 100%
+Distancia da rota da MMU: 0
+-------------------------------------------
+A carreta da cidade Cabo Frio faz a seguinte rota: 
+
+Mesquita(6758/15509)
+Taxa de utilizacao da MMU: 100%
+Distancia da rota da MMU: 0
+-------------------------------------------
+A carreta da cidade Campos dos Goytacazes faz a seguinte rota: 
+
+Japeri(6758/7079)
+Taxa de utilizacao da MMU: 100%
+Distancia da rota da MMU: 0
+-------------------------------------------
+A carreta da cidade Itaguaí faz a seguinte rota: 
+
+Rio Claro(1544/1544)
+Itatiaia(2646/2646)
+Porto Real(1493/1493)
+Paraíba do Sul(1075/3900)
+Taxa de utilizacao da MMU: 100%
+Distancia da rota da MMU: 256
+-------------------------------------------
+A carreta da cidade Macaé faz a seguinte rota: 
+
+Itaboraí(6758/20431)
+Taxa de utilizacao da MMU: 100%
+Distancia da rota da MMU: 0
+-------------------------------------------
+A carreta da cidade Niterói faz a seguinte rota: 
+
+Rio Bonito(4962/4962)
+Itaguaí(1796/9862)
+Taxa de utilizacao da MMU: 100%
+Distancia da rota da MMU: 140
+-------------------------------------------
+A carreta da cidade Nova Friburgo faz a seguinte rota: 
+
+Volta Redonda(6758/26401)
+Taxa de utilizacao da MMU: 100%
+Distancia da rota da MMU: 0
+-------------------------------------------
+A carreta da cidade Petrópolis faz a seguinte rota: 
+
+São João da Barra(2943/3066)
+Trajano de Moraes(901/901)
+Iguaba Grande(2914/2914)
+Taxa de utilizacao da MMU: 100%
+Distancia da rota da MMU: 314
+-------------------------------------------
+A carreta da cidade Queimados faz a seguinte rota: 
+
+Nilópolis(6758/15121)
+Taxa de utilizacao da MMU: 100%
+Distancia da rota da MMU: 0
+-------------------------------------------
+A carreta da cidade Resende faz a seguinte rota: 
+
+Resende(6758/11077)
+Taxa de utilizacao da MMU: 100%
+Distancia da rota da MMU: 0
+-------------------------------------------
+A carreta da cidade Teresópolis faz a seguinte rota: 
+
+Angra dos Reis(6758/14823)
+Taxa de utilizacao da MMU: 100%
+Distancia da rota da MMU: 0
+-------------------------------------------
+A carreta da cidade Volta Redonda faz a seguinte rota: 
+
+Mendes(829/1881)
+Guapimirim(4658/4658)
+Engenheiro Paulo de Frontin(1271/1271)
+Taxa de utilizacao da MMU: 100%
+Distancia da rota da MMU: 245
+-------------------------------------------
+
+
+Distancia total das rotas: 955

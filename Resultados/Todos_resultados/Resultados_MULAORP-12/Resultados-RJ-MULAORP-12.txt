@@ -1,0 +1,275 @@
+Version identifier: 20.1.0.0 | 2020-11-10 | 9bedb6d68
+CPXPARAM_Threads                                 1
+CPXPARAM_TimeLimit                               3600
+Tried aggregator 2 times.
+MIP Presolve eliminated 40563 rows and 27493 columns.
+MIP Presolve modified 117 coefficients.
+Aggregator did 1993 substitutions.
+Reduced MIP has 6957 rows, 9402 columns, and 38346 nonzeros.
+Reduced MIP has 4887 binaries, 855 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.12 sec. (64.28 ticks)
+Found incumbent of value 600897.000000 after 0.14 sec. (76.06 ticks)
+Probing time = 0.01 sec. (4.92 ticks)
+Tried aggregator 1 time.
+Detecting symmetries...
+MIP Presolve modified 3 coefficients.
+Reduced MIP has 6957 rows, 9402 columns, and 38346 nonzeros.
+Reduced MIP has 4887 binaries, 855 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.04 sec. (25.08 ticks)
+Probing time = 0.01 sec. (4.79 ticks)
+Clique table members: 2281.
+MIP emphasis: balance optimality and feasibility.
+MIP search method: dynamic search.
+Parallel mode: none, using 1 thread.
+Root relaxation solution time = 0.10 sec. (78.27 ticks)
+
+        Nodes                                         Cuts/
+   Node  Left     Objective  IInf  Best Integer    Best Bound    ItCnt     Gap
+
+*     0+    0                       600897.0000  9531433.3159              --- 
+      0     0  1142054.8174    90   600897.0000  1142054.8174     2064   90.06%
+      0     0  1142049.8668   105   600897.0000      Cuts: 68     4614   90.06%
+      0     0  1141175.2222    36   600897.0000      Cuts: 99     5448   89.91%
+      0     0  1141175.2222    45   600897.0000      Cuts: 22     6302   89.91%
+*     0+    0                      1118025.5651  1141175.2222             2.07%
+*     0+    0                      1132989.6506  1141175.2222             0.72%
+*     0+    0                      1133204.6506  1141175.2222             0.70%
+      0     0        cutoff        1133204.6506  1141175.2222     6302    0.70%
+*     0+    0                      1135559.8544  1141175.2222             0.49%
+*     0+    0                      1137162.4952  1141175.2222             0.35%
+*     0+    0                      1139910.4202  1141175.2222             0.11%
+*     0+    0                      1140079.4202  1141175.2222             0.10%
+*     0+    0                      1140087.9948  1141175.2222             0.10%
+*     0+    0                      1140092.9948  1141175.2222             0.09%
+      0     0        cutoff        1140092.9948  1141175.2222     6302    0.09%
+      0     2  1141175.2222    24  1140092.9948  1141048.2513     6302    0.08%
+Elapsed time = 3.70 sec. (2712.95 ticks, tree = 0.01 MB, solutions = 10)
+      2     3  1140469.0053    75  1140092.9948  1140967.3243     8612    0.08%
+     20    21  1140848.9511    32  1140092.9948  1140871.1361     9724    0.07%
+     29    30  1140848.9511    35  1140092.9948  1140871.1361    11738    0.07%
+     40    41  1140848.9511    21  1140092.9948  1140871.1361    13401    0.07%
+     47    48  1140848.9511    39  1140092.9948  1140871.1361    15356    0.07%
+     59    60  1140848.9511    31  1140092.9948  1140871.1361    17030    0.07%
+     67    68  1140848.9511    17  1140092.9948  1140871.1361    19190    0.07%
+     80    79  1140848.9511    16  1140092.9948  1140871.1361    20592    0.07%
+     92    91  1140848.9511    20  1140092.9948  1140871.1361    22789    0.07%
+    120   119  1140848.9511    22  1140092.9948  1140871.1361    29334    0.07%
+Elapsed time = 8.26 sec. (6430.35 ticks, tree = 3.81 MB, solutions = 10)
+    151   148  1140848.9511    33  1140092.9948  1140871.1361    38612    0.07%
+*   180+  173                      1140288.9511  1140871.1361             0.05%
+    189   184  1140848.9511    20  1140288.9511  1140871.1361    46406    0.05%
+*   200+  193                      1140310.9511  1140871.1361             0.05%
+    220   215  1140848.9511    17  1140310.9511  1140871.1361    56779    0.05%
+    250   233  1140789.5212    32  1140310.9511  1140848.9511    59569    0.05%
+    299   281  1140704.9502    25  1140310.9511  1140848.9511    65164    0.05%
+*   300+  210                      1140744.9511  1140848.9511             0.01%
+
+Implied bound cuts applied:  25
+Flow cuts applied:  8
+Mixed integer rounding cuts applied:  106
+Lift and project cuts applied:  1
+Gomory fractional cuts applied:  17
+
+Root node processing (before b&c):
+  Real time             =    3.65 sec. (2693.04 ticks)
+Sequential b&c:
+  Real time             =   10.89 sec. (8957.69 ticks)
+                          ------------
+Total (root+branch&cut) =   14.55 sec. (11650.72 ticks)
+
+Demanda total do estado:  1502052
+Demanda atendida = 1141998
+Demanda atendida pelos mamografos fixos = 1061006
+Demanda atendida pelas MMUs = 80992
+-------------------------------------------------------------
+Araruama tem 2 mamografos alocados e atende as seguintes cidades: 
+Araruama(12305/12305)
+Iguaba Grande(1211/2914)
+Taxa de utilizacao: 100%
+Distancia total ate a sede: 15
+Distancia media: 15
+-------------------------------------------------------------
+Belford Roxo tem 6 mamografos alocados e atende as seguintes cidades: 
+Belford Roxo(40286/40286)
+Nilópolis(262/15121)
+Taxa de utilizacao: 100%
+Distancia total ate a sede: 8
+Distancia media: 8
+-------------------------------------------------------------
+Cabo Frio tem 3 mamografos alocados e atende as seguintes cidades: 
+Cabo Frio(20088/20088)
+São Pedro da Aldeia(186/8861)
+Taxa de utilizacao: 100%
+Distancia total ate a sede: 14
+Distancia media: 14
+-------------------------------------------------------------
+Duque de Caxias tem 11 mamografos alocados e atende as seguintes cidades: 
+Duque de Caxias(74223/74223)
+Nilópolis(115/15121)
+Taxa de utilizacao: 100%
+Distancia total ate a sede: 17
+Distancia media: 17
+-------------------------------------------------------------
+Magé tem 3 mamografos alocados e atende as seguintes cidades: 
+Guapimirim(631/4658)
+Magé(19643/19643)
+Taxa de utilizacao: 100%
+Distancia total ate a sede: 18
+Distancia media: 18
+-------------------------------------------------------------
+Mesquita tem 3 mamografos alocados e atende as seguintes cidades: 
+Mesquita(15509/15509)
+Nilópolis(4765/15121)
+Taxa de utilizacao: 100%
+Distancia total ate a sede: 5
+Distancia media: 5
+-------------------------------------------------------------
+Nova Iguaçu tem 11 mamografos alocados e atende as seguintes cidades: 
+Nilópolis(3398/15121)
+Nova Iguaçu(67999/67999)
+Queimados(2941/11655)
+Taxa de utilizacao: 100%
+Distancia total ate a sede: 22
+Distancia media: 11
+-------------------------------------------------------------
+Resende tem 2 mamografos alocados e atende as seguintes cidades: 
+Itatiaia(2439/2646)
+Resende(11077/11077)
+Taxa de utilizacao: 100%
+Distancia total ate a sede: 15
+Distancia media: 15
+-------------------------------------------------------------
+Rio de Janeiro tem 89 mamografos alocados e atende as seguintes cidades: 
+Niterói(565/50728)
+Rio de Janeiro(600897/600897)
+Taxa de utilizacao: 100%
+Distancia total ate a sede: 18
+Distancia media: 18
+-------------------------------------------------------------
+São Gonçalo tem 15 mamografos alocados e atende as seguintes cidades: 
+Niterói(4551/50728)
+São Gonçalo(96819/96819)
+Taxa de utilizacao: 100%
+Distancia total ate a sede: 9
+Distancia media: 9
+-------------------------------------------------------------
+São João de Meriti tem 7 mamografos alocados e atende as seguintes cidades: 
+Nilópolis(6581/15121)
+São João de Meriti(40725/40725)
+Taxa de utilizacao: 100%
+Distancia total ate a sede: 7
+Distancia media: 7
+-------------------------------------------------------------
+Seropédica tem 1 mamografos alocados e atende as seguintes cidades: 
+Itaguaí(175/9862)
+Seropédica(6583/6583)
+Taxa de utilizacao: 100%
+Distancia total ate a sede: 16
+Distancia media: 16
+-------------------------------------------------------------
+Volta Redonda tem 4 mamografos alocados e atende as seguintes cidades: 
+Barra Mansa(631/16903)
+Volta Redonda(26401/26401)
+Taxa de utilizacao: 100%
+Distancia total ate a sede: 10
+Distancia media: 10
+
+
+A carreta da cidade Angra dos Reis faz a seguinte rota: 
+
+Paraíba do Sul(3900/3900)
+Piraí(1857/2574)
+Comendador Levy Gasparian(760/760)
+Paty do Alferes(241/2407)
+Taxa de utilizacao da MMU: 100%
+Distancia da rota da MMU: 288
+-------------------------------------------
+A carreta da cidade Cabo Frio faz a seguinte rota: 
+
+Valença(6758/7015)
+Taxa de utilizacao da MMU: 100%
+Distancia da rota da MMU: 0
+-------------------------------------------
+A carreta da cidade Campos dos Goytacazes faz a seguinte rota: 
+
+Rio das Ostras(6758/11593)
+Taxa de utilizacao da MMU: 100%
+Distancia da rota da MMU: 0
+-------------------------------------------
+A carreta da cidade Itaguaí faz a seguinte rota: 
+
+Engenheiro Paulo de Frontin(1271/1271)
+Tanguá(2673/2673)
+Cordeiro(1240/2017)
+Aperibé(1058/1058)
+Santa Maria Madalena(516/867)
+Taxa de utilizacao da MMU: 100%
+Distancia da rota da MMU: 447
+-------------------------------------------
+A carreta da cidade Macaé faz a seguinte rota: 
+
+Três Rios(4369/7224)
+Sumidouro(545/1227)
+Conceição de Macabu(221/1941)
+Italva(166/1452)
+Varre-Sai(78/780)
+Natividade(1379/1380)
+Taxa de utilizacao da MMU: 100%
+Distancia da rota da MMU: 510
+-------------------------------------------
+A carreta da cidade Niterói faz a seguinte rota: 
+
+Angra dos Reis(6758/14823)
+Taxa de utilizacao da MMU: 100%
+Distancia da rota da MMU: 0
+-------------------------------------------
+A carreta da cidade Nova Friburgo faz a seguinte rota: 
+
+Vassouras(3280/3280)
+Mendes(1881/1881)
+Porto Real(1493/1493)
+Taxa de utilizacao da MMU: 98%
+Distancia da rota da MMU: 105
+-------------------------------------------
+A carreta da cidade Petrópolis faz a seguinte rota: 
+
+Paraty(3219/3219)
+Mangaratiba(3539/3907)
+Taxa de utilizacao da MMU: 100%
+Distancia da rota da MMU: 146
+-------------------------------------------
+A carreta da cidade Queimados faz a seguinte rota: 
+
+São Pedro da Aldeia(6758/8861)
+Taxa de utilizacao da MMU: 100%
+Distancia da rota da MMU: 0
+-------------------------------------------
+A carreta da cidade Resende faz a seguinte rota: 
+
+Saquarema(4756/7976)
+Quissamã(2002/2002)
+Taxa de utilizacao da MMU: 100%
+Distancia da rota da MMU: 173
+-------------------------------------------
+A carreta da cidade Teresópolis faz a seguinte rota: 
+
+Arraial do Cabo(1308/2809)
+Casimiro de Abreu(3568/3568)
+Maricá(1882/15000)
+Taxa de utilizacao da MMU: 100%
+Distancia da rota da MMU: 205
+-------------------------------------------
+A carreta da cidade Volta Redonda faz a seguinte rota: 
+
+Carmo(552/1675)
+Trajano de Moraes(91/901)
+Rio Bonito(4096/4962)
+Cantagalo(1295/1716)
+Cardoso Moreira(109/1081)
+Laje do Muriaé(615/615)
+Taxa de utilizacao da MMU: 100%
+Distancia da rota da MMU: 566
+-------------------------------------------
+
+
+Distancia total das rotas: 2440

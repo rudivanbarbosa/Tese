@@ -1,0 +1,512 @@
+Version identifier: 20.1.0.0 | 2020-11-10 | 9bedb6d68
+CPXPARAM_Threads                                 1
+CPXPARAM_TimeLimit                               3600
+Presolve has eliminated 30767856 rows and 29783133 columns...
+Presolve has improved bounds 27308 times...
+Aggregator has done 4027 substitutions...
+Tried aggregator 3 times.
+MIP Presolve eliminated 30791383 rows and 29798835 columns.
+MIP Presolve modified 13981 coefficients.
+Aggregator did 4027 substitutions.
+Reduced MIP has 289288 rows, 192583 columns, and 1084423 nonzeros.
+Reduced MIP has 65363 binaries, 2420 generals, 0 SOSs, and 0 indicators.
+Presolve time = 50.64 sec. (29408.43 ticks)
+Found incumbent of value 545397.000000 after 59.38 sec. (33088.24 ticks)
+Probing fixed 0 vars, tightened 47 bounds.
+Probing time = 1.17 sec. (347.84 ticks)
+Tried aggregator 1 time.
+Detecting symmetries...
+MIP Presolve eliminated 60 rows and 56 columns.
+MIP Presolve modified 224 coefficients.
+Reduced MIP has 289228 rows, 192527 columns, and 1084301 nonzeros.
+Reduced MIP has 65307 binaries, 2420 generals, 0 SOSs, and 0 indicators.
+Presolve time = 2.70 sec. (1021.27 ticks)
+Probing fixed 0 vars, tightened 253 bounds.
+Probing time = 0.99 sec. (425.77 ticks)
+Clique table members: 63290.
+MIP emphasis: balance optimality and feasibility.
+MIP search method: dynamic search.
+Parallel mode: none, using 1 thread.
+Root relaxation solution time = 109.19 sec. (50720.10 ticks)
+
+        Nodes                                         Cuts/
+   Node  Left     Objective  IInf  Best Integer    Best Bound    ItCnt     Gap
+
+*     0+    0                       545397.0000  3183255.0000           483.66%
+      0     0   690577.5603   167   545397.0000   690577.5603    67787   26.62%
+      0     0   690566.2872   197   545397.0000     Cuts: 157    77758   26.62%
+      0     0   690561.4068   233   545397.0000     Cuts: 103    85759   26.62%
+      0     0   690557.9809   272   545397.0000      Cuts: 75    97808   26.62%
+*     0+    0                       684098.0000   690557.9809             0.94%
+*     0+    0                       684949.0000   690557.9809             0.82%
+*     0+    0                       686464.0000   690557.9809             0.60%
+*     0+    0                       687945.0000   690557.9809             0.38%
+*     0+    0                       688944.0000   690557.9809             0.23%
+*     0+    0                       690468.0000   690557.9809             0.01%
+      0     0        cutoff         690468.0000   690557.9809    97808    0.01%
+Heuristic still looking.
+Detecting symmetries...
+      0     2   690557.9809   272   690468.0000   690557.9809    97808    0.01%
+Elapsed time = 652.56 sec. (348774.19 ticks, tree = 0.01 MB, solutions = 7)
+      1     3   690557.9809   280   690468.0000   690557.9809    97971    0.01%
+      3     5   690557.9809   251   690468.0000   690557.9809    98026    0.01%
+      4     6   690557.9022   241   690468.0000   690557.9809    98691    0.01%
+      7     9   690557.9022   231   690468.0000   690557.9809    98862    0.01%
+      9    11   690557.9022   223   690468.0000   690557.9809    98968    0.01%
+     11    13   690557.9022   224   690468.0000   690557.9809    98995    0.01%
+     12    14   690557.9022   229   690468.0000   690557.9809    99213    0.01%
+     13    15   690557.9022   223   690468.0000   690557.9809    99226    0.01%
+     14    16   690557.0539   246   690468.0000   690557.9809    99557    0.01%
+     15    17   690557.6469   200   690468.0000   690557.9809   101823    0.01%
+Elapsed time = 678.29 sec. (362288.81 ticks, tree = 10.13 MB, solutions = 7)
+     19    21   690557.2631   286   690468.0000   690557.9809   109209    0.01%
+     20    22   690557.6469   194   690468.0000   690557.9809   117200    0.01%
+     21    23   690557.6469   217   690468.0000   690557.9809   130031    0.01%
+     22    24   690557.6469   196   690468.0000   690557.9809   138058    0.01%
+     23    25   690557.2631   282   690468.0000   690557.9809   148568    0.01%
+     24    26   690557.6469   194   690468.0000   690557.9809   148575    0.01%
+     27    29   690557.2631   286   690468.0000   690557.9809   153566    0.01%
+     31    33   690557.2631   289   690468.0000   690557.9809   159799    0.01%
+     32    34   690557.6469   194   690468.0000   690557.9809   175440    0.01%
+     33    35   690557.6469   217   690468.0000   690557.9809   186545    0.01%
+Elapsed time = 907.20 sec. (483552.24 ticks, tree = 11.67 MB, solutions = 7)
+     34    36   690557.6469   196   690468.0000   690557.9809   190059    0.01%
+     35    37   690557.2631   290   690468.0000   690557.9809   194354    0.01%
+     40    42   690557.6469   211   690468.0000   690557.9809   194649    0.01%
+     41    43   690557.4283   176   690468.0000   690557.9809   197731    0.01%
+     42    44   690557.4283   173   690468.0000   690557.9809   220587    0.01%
+     43    45   690557.3870   184   690468.0000   690557.9809   223481    0.01%
+     44    46   690557.3075   196   690468.0000   690557.9809   225576    0.01%
+     45    47   690557.2569   209   690468.0000   690557.9809   230205    0.01%
+     46    48   690556.6101   204   690468.0000   690557.9809   232886    0.01%
+     47    49   690556.5500   183   690468.0000   690557.9809   233883    0.01%
+Elapsed time = 1040.64 sec. (551528.78 ticks, tree = 13.03 MB, solutions = 7)
+     53    53   690556.5498   212   690468.0000   690557.9809   234249    0.01%
+     54    54   690556.1588   189   690468.0000   690557.9809   235470    0.01%
+     59    57   690556.0438   214   690468.0000   690557.9809   236410    0.01%
+     61    57   690555.9596   196   690468.0000   690557.9809   238661    0.01%
+     62    58   690555.9141   194   690468.0000   690557.9809   242370    0.01%
+     64    60   690546.9783   201   690468.0000   690557.9809   246340    0.01%
+     65    61   690545.3242   214   690468.0000   690557.9809   253156    0.01%
+     68    62   690542.8281   242   690468.0000   690557.9809   262298    0.01%
+     69    63   690545.3119   189   690468.0000   690557.9809   262631    0.01%
+     70    64   690545.2382   173   690468.0000   690557.9809   263393    0.01%
+Elapsed time = 1199.76 sec. (638697.59 ticks, tree = 14.42 MB, solutions = 7)
+     71    65   690544.7362   190   690468.0000   690557.9809   267445    0.01%
+     72    66   690544.4080   181   690468.0000   690557.9809   271103    0.01%
+     73    67   690543.7350   177   690468.0000   690557.9809   279382    0.01%
+     74    68   690542.8592   199   690468.0000   690557.9809   284536    0.01%
+     75    69   690541.8240   214   690468.0000   690557.9809   290365    0.01%
+     76    70   690542.1650   187   690468.0000   690557.9809   326842    0.01%
+     77    71   690540.2275   201   690468.0000   690557.9809   328688    0.01%
+     78    72   690541.3916   183   690468.0000   690557.9809   332152    0.01%
+     79    73   690539.8522   207   690468.0000   690557.9809   334665    0.01%
+     80    74   690539.4506   215   690468.0000   690557.9809   338766    0.01%
+Elapsed time = 1447.21 sec. (773487.07 ticks, tree = 15.37 MB, solutions = 7)
+     81    75   690539.4194   240   690468.0000   690557.9809   340172    0.01%
+     82    76   690536.0335   218   690468.0000   690557.9809   342375    0.01%
+     83    77   690535.2061   198   690468.0000   690557.9809   345067    0.01%
+     84    78   690534.8416   200   690468.0000   690557.9809   346901    0.01%
+     85    79   690521.6240   245   690468.0000   690557.9809   383388    0.01%
+     86    80   690534.7019   180   690468.0000   690557.9809   385492    0.01%
+     87    81   690534.5128   226   690468.0000   690557.9809   410743    0.01%
+     88    82   690532.1601   189   690468.0000   690557.9809   417121    0.01%
+     89    83   690532.0951   165   690468.0000   690557.9809   418368    0.01%
+     90    84   690532.0765   178   690468.0000   690557.9809   418930    0.01%
+Elapsed time = 1653.41 sec. (884293.91 ticks, tree = 16.22 MB, solutions = 7)
+     91    85   690518.7681   183   690468.0000   690557.9809   427946    0.01%
+     93    87   690531.2968   182   690468.0000   690557.9809   429116    0.01%
+     94    88   690520.4915   156   690468.0000   690557.9809   429931    0.01%
+     96    90   690520.4334   121   690468.0000   690557.9809   430235    0.01%
+     98    92   690514.3750   101   690468.0000   690557.9809   431336    0.01%
+    101    95   690503.0763   160   690468.0000   690557.9809   442490    0.01%
+    102    96   690513.8662    98   690468.0000   690557.9809   442889    0.01%
+    103    97   690501.1234   123   690468.0000   690557.9809   453559    0.01%
+    104    98   690513.8421    97   690468.0000   690557.9809   454117    0.01%
+    105    99   690513.4256    90   690468.0000   690557.9809   454396    0.01%
+Elapsed time = 1862.08 sec. (996586.53 ticks, tree = 24.38 MB, solutions = 7)
+    106   100   690513.0263    92   690468.0000   690557.9809   456054    0.01%
+    107   101   690508.5083    85   690468.0000   690557.9809   459623    0.01%
+    108   102   690508.2426    94   690468.0000   690557.9809   461377    0.01%
+    109   103   690501.8025    84   690468.0000   690557.9809   466396    0.01%
+    110   104   690501.7719    96   690468.0000   690557.9809   466679    0.01%
+    111   105   690487.7237    97   690468.0000   690557.9809   471589    0.01%
+    113   107   690487.6729    97   690468.0000   690557.9809   475493    0.01%
+    114   108   690487.1879   119   690468.0000   690557.9809   476777    0.01%
+    116   110   690485.8826   108   690468.0000   690557.9809   477388    0.01%
+    117   111   690483.7051   117   690468.0000   690557.9809   478923    0.01%
+Elapsed time = 1978.38 sec. (1060568.34 ticks, tree = 25.43 MB, solutions = 7)
+    118   112   690482.8393   116   690468.0000   690557.9809   481892    0.01%
+    120   114   690482.3961    71   690468.0000   690557.9809   482201    0.01%
+    121   115   690479.2866    30   690468.0000   690557.9809   482765    0.01%
+    127   121   690474.8576    31   690468.0000   690557.9809   485218    0.01%
+    138   130   690479.1469    20   690468.0000   690557.9809   485502    0.01%
+    143   134   690479.0931    35   690468.0000   690557.9809   487166    0.01%
+    147   138   690473.4032    76   690468.0000   690557.9809   491231    0.01%
+*   150+  139                       690469.0000   690557.9809             0.01%
+    150   141   690473.4061     6   690469.0000   690557.9809   491236    0.01%
+    157   148   690473.4047     8   690469.0000   690557.9809   493140    0.01%
+    160   151   690473.4061     8   690469.0000   690557.9809   494260    0.01%
+Elapsed time = 2019.64 sec. (1084170.08 ticks, tree = 29.47 MB, solutions = 8)
+    161   152   690473.4047     8   690469.0000   690557.9809   497636    0.01%
+    164   155   690473.4061     8   690469.0000   690557.9809   499343    0.01%
+    165   156   690473.4047     8   690469.0000   690557.9809   503011    0.01%
+    169   160   690473.4047     8   690469.0000   690557.9809   505499    0.01%
+    173   164   690473.4047     8   690469.0000   690557.9809   509523    0.01%
+    177   168   690473.4047     8   690469.0000   690557.9809   511902    0.01%
+    180   171   690473.4061     8   690469.0000   690557.9809   512576    0.01%
+    183   174   690473.4047     8   690469.0000   690557.9809   515602    0.01%
+    187   178   690473.4047     8   690469.0000   690557.9809   519747    0.01%
+    195   186   690473.4047     8   690469.0000   690557.9809   526743    0.01%
+Elapsed time = 2046.48 sec. (1102395.00 ticks, tree = 32.87 MB, solutions = 8)
+    210   201   690473.4061     8   690469.0000   690557.9809   530821    0.01%
+    236   227   690473.4061     8   690469.0000   690557.9809   533500    0.01%
+    250   241   690473.4061     8   690469.0000   690557.9809   534954    0.01%
+    273   264   690473.4047     8   690469.0000   690557.9809   537456    0.01%
+    294   285   690473.4061     8   690469.0000   690557.9809   539506    0.01%
+    309   300   690473.4047     8   690469.0000   690557.9809   541032    0.01%
+    328   319   690473.4061     8   690469.0000   690557.9809   542766    0.01%
+    351   342   690473.4047     8   690469.0000   690557.9809   545268    0.01%
+    372   363   690473.4061     8   690469.0000   690557.9809   547318    0.01%
+    389   380   690473.4047     8   690469.0000   690557.9809   549160    0.01%
+Elapsed time = 2104.34 sec. (1144629.73 ticks, tree = 52.32 MB, solutions = 8)
+    409   400   690473.4047     8   690469.0000   690557.9809   551192    0.01%
+    433   424   690473.4047     8   690469.0000   690557.9809   553712    0.01%
+    454   445   690473.4061     8   690469.0000   690557.9809   555762    0.01%
+    478   469   690473.4061     8   690469.0000   690557.9809   558200    0.01%
+    502   493   690473.4061     8   690469.0000   690557.9809   560558    0.01%
+*   505+   96                       690504.0000   690557.9809             0.01%
+
+Clique cuts applied:  2
+Implied bound cuts applied:  76
+Flow cuts applied:  25
+Mixed integer rounding cuts applied:  81
+Zero-half cuts applied:  15
+Lift and project cuts applied:  2
+Gomory fractional cuts applied:  9
+
+Root node processing (before b&c):
+  Real time             =  648.13 sec. (344799.27 ticks)
+Sequential b&c:
+  Real time             = 1514.40 sec. (838709.09 ticks)
+                          ------------
+Total (root+branch&cut) = 2162.53 sec. (1183508.36 ticks)
+Demanda total do estado:  753384
+Demanda atendida = 690504.000000
+
+-------------------------------------------------------------
+Anápolis tem 5.000000 mamografos alocados e atende as seguintes cidades: 
+Abadiânia(746.000000/1427.000000)
+Anápolis(30753.000000/30753.000000)
+Bonfinópolis(808.000000/808.000000)
+Brazabrantes(160.000000/344.000000)
+Gameleira de Goiás(289.000000/289.000000)
+Santo Antônio de Goiás(484.000000/484.000000)
+Terezópolis de Goiás(550.000000/550.000000)
+Taxa de utilizacao: 100.000000%
+Distancia total ate a sede: 268.585480
+Distancia media: 44.764248
+-------------------------------------------------------------
+Caldas Novas tem 2.000000 mamografos alocados e atende as seguintes cidades: 
+Água Limpa(161.000000/161.000000)
+Caldas Novas(7244.000000/7244.000000)
+Corumbaíba(763.000000/763.000000)
+Marzagão(168.000000/168.000000)
+Morrinhos(3806.000000/3806.000000)
+Rio Quente(343.000000/343.000000)
+Taxa de utilizacao: 92.372004%
+Distancia total ate a sede: 217.263992
+Distancia media: 43.452797
+-------------------------------------------------------------
+Carmo do Rio Verde tem 1.000000 mamografos alocados e atende as seguintes cidades: 
+Carmo do Rio Verde(824.000000/824.000000)
+Ceres(2070.000000/2070.000000)
+Heitoraí(337.000000/337.000000)
+Itapuranga(492.000000/2362.000000)
+Nova América(211.000000/211.000000)
+Rialma(955.000000/955.000000)
+Rubiataba(1672.000000/1672.000000)
+São Patrício(197.000000/197.000000)
+Taxa de utilizacao: 100.000000%
+Distancia total ate a sede: 242.934311
+Distancia media: 34.704903
+-------------------------------------------------------------
+Catalão tem 2.000000 mamografos alocados e atende as seguintes cidades: 
+Anhanguera(105.000000/105.000000)
+Catalão(8018.000000/8018.000000)
+Cumari(244.000000/244.000000)
+Davinópolis(185.000000/185.000000)
+Goiandira(471.000000/471.000000)
+Nova Aurora(198.000000/198.000000)
+Ouvidor(505.000000/505.000000)
+Três Ranchos(256.000000/256.000000)
+Taxa de utilizacao: 73.853211%
+Distancia total ate a sede: 238.836105
+Distancia media: 34.119442
+-------------------------------------------------------------
+Córrego do Ouro tem 1.000000 mamografos alocados e atende as seguintes cidades: 
+Aurilândia(310.000000/310.000000)
+Buriti de Goiás(247.000000/247.000000)
+Córrego do Ouro(214.000000/214.000000)
+Firminópolis(1333.000000/1333.000000)
+Ivolândia(215.000000/215.000000)
+Moiporá(150.000000/150.000000)
+Mossâmedes(405.000000/405.000000)
+Novo Brasil(284.000000/284.000000)
+Sanclerlândia(667.000000/667.000000)
+São Luís de Montes Belos(2933.000000/2960.000000)
+Taxa de utilizacao: 100.000000%
+Distancia total ate a sede: 447.529907
+Distancia media: 49.725544
+-------------------------------------------------------------
+Corumbá de Goiás tem 1.000000 mamografos alocados e atende as seguintes cidades: 
+Abadiânia(681.000000/1427.000000)
+Alexânia(1980.000000/1980.000000)
+Cocalzinho de Goiás(1381.000000/1381.000000)
+Corumbá de Goiás(793.000000/793.000000)
+Pirenópolis(1923.000000/1923.000000)
+Taxa de utilizacao: 100.000000%
+Distancia total ate a sede: 129.130005
+Distancia media: 32.282501
+-------------------------------------------------------------
+Cromínia tem 1.000000 mamografos alocados e atende as seguintes cidades: 
+Aragoiânia(830.000000/830.000000)
+Cromínia(314.000000/314.000000)
+Hidrolândia(1536.000000/1536.000000)
+Mairipotaba(226.000000/226.000000)
+Piracanjuba(1972.000000/2212.000000)
+Pontalina(1583.000000/1583.000000)
+Professor Jamil(297.000000/297.000000)
+Taxa de utilizacao: 100.000000%
+Distancia total ate a sede: 221.297211
+Distancia media: 36.882870
+-------------------------------------------------------------
+Formosa tem 2.000000 mamografos alocados e atende as seguintes cidades: 
+Formosa(7961.000000/7961.000000)
+Planaltina(5555.000000/5578.000000)
+Taxa de utilizacao: 100.000000%
+Distancia total ate a sede: 38.351101
+Distancia media: 38.351101
+-------------------------------------------------------------
+Goianésia tem 1.000000 mamografos alocados e atende as seguintes cidades: 
+Barro Alto(676.000000/676.000000)
+Goianésia(5131.000000/5131.000000)
+Jaraguá(100.000000/3513.000000)
+Santa Isabel(366.000000/366.000000)
+Vila Propício(485.000000/485.000000)
+Taxa de utilizacao: 100.000000%
+Distancia total ate a sede: 184.022003
+Distancia media: 46.005501
+-------------------------------------------------------------
+Goiânia tem 19.000000 mamografos alocados e atende as seguintes cidades: 
+Brazabrantes(184.000000/344.000000)
+Goianápolis(849.000000/849.000000)
+Goiânia(124359.000000/124359.000000)
+Goianira(1080.000000/2676.000000)
+Guapó(1152.000000/1152.000000)
+Nova Veneza(778.000000/778.000000)
+Taxa de utilizacao: 100.000000%
+Distancia total ate a sede: 194.082001
+Distancia media: 38.816399
+-------------------------------------------------------------
+Goiás tem 1.000000 mamografos alocados e atende as seguintes cidades: 
+Goiás(2095.000000/2095.000000)
+Guaraíta(209.000000/209.000000)
+Itaberaí(2238.000000/3133.000000)
+Itapirapuã(406.000000/406.000000)
+Itapuranga(1810.000000/2362.000000)
+Taxa de utilizacao: 100.000000%
+Distancia total ate a sede: 210.684402
+Distancia media: 52.671101
+-------------------------------------------------------------
+Indiara tem 1.000000 mamografos alocados e atende as seguintes cidades: 
+Acreúna(1691.000000/1691.000000)
+Cezarina(676.000000/676.000000)
+Edealina(318.000000/318.000000)
+Indiara(1091.000000/1091.000000)
+Jandaia(565.000000/565.000000)
+Palmeiras de Goiás(1191.000000/2218.000000)
+Palminópolis(378.000000/378.000000)
+Paraúna(848.000000/848.000000)
+Taxa de utilizacao: 100.000000%
+Distancia total ate a sede: 321.809296
+Distancia media: 45.972755
+-------------------------------------------------------------
+Itaguaru tem 1.000000 mamografos alocados e atende as seguintes cidades: 
+Itaguari(394.000000/394.000000)
+Itaguaru(513.000000/513.000000)
+Jaraguá(3413.000000/3513.000000)
+Rianápolis(363.000000/363.000000)
+São Francisco de Goiás(544.000000/544.000000)
+Taquaral de Goiás(355.000000/355.000000)
+Uruana(1176.000000/1222.000000)
+Taxa de utilizacao: 100.000000%
+Distancia total ate a sede: 238.511200
+Distancia media: 39.751865
+-------------------------------------------------------------
+Itumbiara tem 2.000000 mamografos alocados e atende as seguintes cidades: 
+Buriti Alegre(753.000000/817.000000)
+Cachoeira Dourada(695.000000/695.000000)
+Goiatuba(2900.000000/2900.000000)
+Itumbiara(8946.000000/8946.000000)
+Panamá(222.000000/222.000000)
+Taxa de utilizacao: 100.000000%
+Distancia total ate a sede: 167.818802
+Distancia media: 41.954700
+-------------------------------------------------------------
+Jataí tem 2.000000 mamografos alocados e atende as seguintes cidades: 
+Jataí(7415.000000/7415.000000)
+Taxa de utilizacao: 54.860906%
+Distancia total ate a sede: 0.000000
+Distancia media: 0
+-------------------------------------------------------------
+Pires do Rio tem 1.000000 mamografos alocados e atende as seguintes cidades: 
+Cristianópolis(274.000000/274.000000)
+Ipameri(1688.000000/2201.000000)
+Orizona(1362.000000/1362.000000)
+Palmelo(228.000000/228.000000)
+Pires do Rio(2672.000000/2672.000000)
+Santa Cruz de Goiás(263.000000/263.000000)
+Urutaí(271.000000/271.000000)
+Taxa de utilizacao: 100.000000%
+Distancia total ate a sede: 206.223587
+Distancia media: 34.370598
+-------------------------------------------------------------
+Rio Verde tem 3.000000 mamografos alocados e atende as seguintes cidades: 
+Montividiu(927.000000/927.000000)
+Rio Verde(14392.000000/14392.000000)
+Santa Helena de Goiás(3111.000000/3111.000000)
+Santo Antônio da Barra(356.000000/356.000000)
+Taxa de utilizacao: 92.660550%
+Distancia total ate a sede: 131.929596
+Distancia media: 43.976532
+-------------------------------------------------------------
+Santa Bárbara de Goiás tem 1.000000 mamografos alocados e atende as seguintes cidades: 
+Abadia de Goiás(707.000000/707.000000)
+Adelândia(212.000000/212.000000)
+Americano do Brasil(461.000000/461.000000)
+Anicuns(1691.000000/1691.000000)
+Araçu(336.000000/336.000000)
+Avelinópolis(218.000000/218.000000)
+Campestre de Goiás(285.000000/285.000000)
+Goianira(990.000000/2676.000000)
+Nazário(749.000000/749.000000)
+Palmeiras de Goiás(199.000000/2218.000000)
+Santa Bárbara de Goiás(498.000000/498.000000)
+Turvânia(412.000000/428.000000)
+Taxa de utilizacao: 100.000000%
+Distancia total ate a sede: 450.127686
+Distancia media: 40.920700
+-------------------------------------------------------------
+Santa Rosa de Goiás tem 1.000000 mamografos alocados e atende as seguintes cidades: 
+Campo Limpo de Goiás(498.000000/498.000000)
+Caturaí(409.000000/409.000000)
+Damolândia(305.000000/305.000000)
+Itaberaí(895.000000/3133.000000)
+Itauçu(863.000000/863.000000)
+Jesúpolis(202.000000/202.000000)
+Nerópolis(2192.000000/2192.000000)
+Ouro Verde de Goiás(336.000000/336.000000)
+Petrolina de Goiás(826.000000/826.000000)
+Santa Rosa de Goiás(232.000000/232.000000)
+Taxa de utilizacao: 100.000000%
+Distancia total ate a sede: 397.459564
+Distancia media: 44.162174
+-------------------------------------------------------------
+São Luiz do Norte tem 1.000000 mamografos alocados e atende as seguintes cidades: 
+Guarinos(163.000000/163.000000)
+Hidrolina(317.000000/317.000000)
+Ipiranga de Goiás(271.000000/271.000000)
+Itapaci(1692.000000/1692.000000)
+Nova Glória(355.000000/723.000000)
+Pilar de Goiás(194.000000/194.000000)
+Santa Rita do Novo Destino(292.000000/292.000000)
+São Luiz do Norte(363.000000/363.000000)
+Uruaçu(3111.000000/3111.000000)
+Taxa de utilizacao: 100.000000%
+Distancia total ate a sede: 358.943298
+Distancia media: 44.867912
+-------------------------------------------------------------
+Senador Canedo tem 2.000000 mamografos alocados e atende as seguintes cidades: 
+Aparecida de Goiânia(3421.000000/39575.000000)
+Bela Vista de Goiás(2294.000000/2294.000000)
+Leopoldo de Bulhões(599.000000/599.000000)
+Senador Canedo(7202.000000/7202.000000)
+Taxa de utilizacao: 100.000000%
+Distancia total ate a sede: 134.376297
+Distancia media: 44.792099
+-------------------------------------------------------------
+Trindade tem 7.000000 mamografos alocados e atende as seguintes cidades: 
+Aparecida de Goiânia(36154.000000/39575.000000)
+Caldazinha(312.000000/312.000000)
+Palmeiras de Goiás(761.000000/2218.000000)
+Trindade(10079.000000/10079.000000)
+Taxa de utilizacao: 100.000000%
+Distancia total ate a sede: 159.915894
+Distancia media: 53.305298
+-------------------------------------------------------------
+Brasília tem 40.000000 mamografos alocados e atende as seguintes cidades: 
+Águas Lindas de Goiás(11133.000000/11133.000000)
+Cidade Ocidental(831.000000/4357.000000)
+Luziânia(12990.000000/12990.000000)
+Novo Gama(347.000000/6656.000000)
+Planaltina(23.000000/5578.000000)
+Santo Antônio do Descoberto(1265.000000/4345.000000)
+Valparaíso de Goiás(10094.000000/10094.000000)
+Brasília(233637.000000/233637.000000)
+Taxa de utilizacao: 100.000000%
+Distancia total ate a sede: 338.041412
+Distancia media: 48.291630
+
+
+
+Distancia da rota realizada pela MMU do deposito Águas Lindas de Goiás: 291.613708
+Distancia da rota realizada pela MMU do deposito Catalão: 286.591217
+Distancia da rota realizada pela MMU do deposito Goiânia: 233.610107
+Distancia da rota realizada pela MMU do deposito Itumbiara: 263.709106
+Distancia da rota realizada pela MMU do deposito Jataí: 394.178986
+Distancia da rota realizada pela MMU do deposito Brasília: 71.649902
+Distancia total: 1541.353027
+
+
+A carreta da cidade Águas Lindas de Goiás faz a seguinte rota: 
+
+Santo Antônio do Descoberto(1109.000000/4345.000000)
+Padre Bernardo(2252.000000/2252.000000)
+Niquelândia(3365.000000/3365.000000)
+taxa de utilizacao da MMU: 99.526489%
+-------------------------------------------
+A carreta da cidade Catalão faz a seguinte rota: 
+
+Campo Alegre de Goiás(48.000000/475.000000)
+Cristalina(3589.000000/3589.000000)
+Cidade Ocidental(3089.000000/4357.000000)
+taxa de utilizacao da MMU: 99.526489%
+-------------------------------------------
+A carreta da cidade Goiânia faz a seguinte rota: 
+
+Silvânia(1561.000000/1561.000000)
+Inhumas(4563.000000/4563.000000)
+Goianira(606.000000/2676.000000)
+taxa de utilizacao da MMU: 99.585678%
+-------------------------------------------
+A carreta da cidade Itumbiara faz a seguinte rota: 
+
+Bom Jesus de Goiás(1462.000000/1633.000000)
+Quirinópolis(3762.000000/3762.000000)
+São Simão(1504.000000/1504.000000)
+taxa de utilizacao da MMU: 99.556084%
+-------------------------------------------
+A carreta da cidade Jataí faz a seguinte rota: 
+
+Mineiros(4329.000000/4329.000000)
+Caiapônia(1655.000000/1655.000000)
+Iporá(735.000000/3021.000000)
+taxa de utilizacao da MMU: 99.422905%
+-------------------------------------------
+A carreta da cidade Brasília faz a seguinte rota: 
+
+Cidade Ocidental(436.000000/4357.000000)
+Novo Gama(6309.000000/6656.000000)
+taxa de utilizacao da MMU: 99.807640%
+-------------------------------------------

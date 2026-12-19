@@ -1,0 +1,888 @@
+Version identifier: 20.1.0.0 | 2020-11-10 | 9bedb6d68
+CPXPARAM_Threads                                 1
+CPXPARAM_TimeLimit                               3600
+Found incumbent of value 1095486.000000 after 34.71 sec. (17704.04 ticks)
+Presolve has eliminated 645 rows and 0 columns...
+Presolve has eliminated 268343495 rows and 235213276 columns...
+Presolve has improved bounds 590244 times...
+Presolve has eliminated 268483425 rows and 235213276 columns...
+Presolve has improved bounds 590276 times...
+Presolve has eliminated 268483425 rows and 235213276 columns...
+Presolve has improved bounds 590276 times...
+Aggregator has done 1 substitutions...
+Aggregator has done 2745 substitutions...
+Aggregator has done 2745 substitutions...
+Aggregator has done 2745 substitutions...
+Tried aggregator 2 times.
+Aggregator has done 2745 substitutions...
+MIP Presolve eliminated 268483426 rows and 235213276 columns.
+MIP Presolve modified 283490 coefficients.
+Aggregator did 2745 substitutions.
+Reduced MIP has 431815 rows, 566853 columns, and 2550394 nonzeros.
+Reduced MIP has 289011 binaries, 342 generals, 0 SOSs, and 0 indicators.
+Presolve time = 570.64 sec. (197100.83 ticks)
+Elapsed time = 28.11 sec. (10000.11 ticks) for 5% of probing (5229 vars fixed)
+Elapsed time = 50.93 sec. (20000.38 ticks) for 10% of probing (6614 vars fixed)
+Probing fixed 7762 vars, tightened 7762 bounds.
+Probing time = 69.07 sec. (28191.68 ticks)
+Tried aggregator 2 times.
+Detecting symmetries...
+MIP Presolve eliminated 12697 rows and 15543 columns.
+MIP Presolve modified 4068 coefficients.
+Aggregator did 1 substitutions.
+Reduced MIP has 419117 rows, 551309 columns, and 2478338 nonzeros.
+Reduced MIP has 281230 binaries, 341 generals, 0 SOSs, and 0 indicators.
+Presolve time = 7.30 sec. (3246.73 ticks)
+Probing time = 0.62 sec. (175.12 ticks)
+Clique table members: 1709141.
+MIP emphasis: balance optimality and feasibility.
+MIP search method: dynamic search.
+Parallel mode: none, using 1 thread.
+Root relaxation solution time = 583.32 sec. (551234.93 ticks)
+
+        Nodes                                         Cuts/
+   Node  Left     Objective  IInf  Best Integer    Best Bound    ItCnt     Gap
+
+*     0+    0                      1095486.0000   5.07088e+07              --- 
+      0     0  2973479.4830   204  1095486.0000  2973479.4830   169424  171.43%
+*     0+    0                      2858563.0000  2973479.4830             4.02%
+      0     0  2973477.4551   631  2858563.0000     Cuts: 269   268347    4.02%
+      0     0  2973474.5819   537  2858563.0000     Cuts: 175   283403    4.02%
+      0     0  2973472.5737   620  2858563.0000     Cuts: 132   325816    4.02%
+*     0+    0                      2937523.0000  2973472.5737             1.22%
+      0     0        cutoff        2937523.0000  2973472.5737   325816    1.22%
+
+Cover cuts applied:  3
+Implied bound cuts applied:  49
+Flow cuts applied:  28
+Mixed integer rounding cuts applied:  146
+Zero-half cuts applied:  7
+Gomory fractional cuts applied:  13
+
+Root node processing (before b&c):
+  Real time             = 3648.27 sec. (3097694.57 ticks)
+Sequential b&c:
+  Real time             =    0.00 sec. (0.00 ticks)
+                          ------------
+Total (root+branch&cut) = 3648.27 sec. (3097694.57 ticks)
+Demanda total do estado:  3787297.000000
+Demanda atendida = 2937523.000000
+
+-------------------------------------------------------------
+Arealva tem 1.000000 mamografos alocados e atende as seguintes cidades: 
+Arealva(764.000000)
+Bocaina(930.000000)
+Ibitinga(4869.000000)
+Taxa de utilizacao: 97.114531%
+Distancia total ate a sede: 100.620201
+Distancia media: 50.310101
+-------------------------------------------------------------
+Assis tem 2.000000 mamografos alocados e atende as seguintes cidades: 
+Assis(9218.000000)
+Borá(60.000000)
+Cruzália(213.000000)
+Florínea(258.000000)
+Palmital(2002.000000)
+Pedrinhas Paulista(309.000000)
+Platina(261.000000)
+Tarumã(1134.000000)
+Taxa de utilizacao: 99.548683%
+Distancia total ate a sede: 281.931213
+Distancia media: 40.275887
+-------------------------------------------------------------
+Atibaia tem 3.000000 mamografos alocados e atende as seguintes cidades: 
+Atibaia(12377.000000)
+Jarinu(2272.000000)
+Joanópolis(1137.000000)
+Pinhalzinho(1358.000000)
+Piracaia(2353.000000)
+Taxa de utilizacao: 96.167505%
+Distancia total ate a sede: 153.277191
+Distancia media: 38.319298
+-------------------------------------------------------------
+Auriflama tem 1.000000 mamografos alocados e atende as seguintes cidades: 
+Auriflama(1326.000000)
+Dirce Reis(157.000000)
+Floreal(318.000000)
+General Salgado(1021.000000)
+Magda(290.000000)
+Marinópolis(200.000000)
+Nova Castilho(108.000000)
+Palmeira d'Oeste(896.000000)
+Pontalinda(336.000000)
+Santo Antônio do Aracanguá(717.000000)
+São João das Duas Pontes(233.000000)
+São João de Iracema(181.000000)
+Taxa de utilizacao: 85.572655%
+Distancia total ate a sede: 451.315308
+Distancia media: 41.028664
+-------------------------------------------------------------
+Bauru tem 7.000000 mamografos alocados e atende as seguintes cidades: 
+Agudos(2990.000000)
+Bauru(32928.000000)
+Boracéia(353.000000)
+Borebi(217.000000)
+Iacanga(862.000000)
+Itaju(240.000000)
+Itapuí(1051.000000)
+Macatuba(1382.000000)
+Pederneiras(3497.000000)
+Taxa de utilizacao: 91.996787%
+Distancia total ate a sede: 368.948608
+Distancia media: 46.118576
+-------------------------------------------------------------
+Bernardino de Campos tem 1.000000 mamografos alocados e atende as seguintes cidades: 
+Bernardino de Campos(943.000000)
+Cerqueira César(1501.000000)
+Iaras(302.000000)
+Óleo(243.000000)
+Piraju(2699.000000)
+Sarutaiá(294.000000)
+Tejupá(319.000000)
+Timburi(246.000000)
+Taxa de utilizacao: 96.877774%
+Distancia total ate a sede: 254.289902
+Distancia media: 36.327129
+-------------------------------------------------------------
+Birigui tem 5.000000 mamografos alocados e atende as seguintes cidades: 
+Araçatuba(18276.000000)
+Avanhandava(794.000000)
+Barbosa(594.000000)
+Birigui(11013.000000)
+Brejo Alegre(224.000000)
+Buritama(1479.000000)
+Coroados(495.000000)
+Gabriel Monteiro(287.000000)
+Glicério(381.000000)
+Zacarias(233.000000)
+Taxa de utilizacao: 99.958568%
+Distancia total ate a sede: 315.380585
+Distancia media: 35.042286
+-------------------------------------------------------------
+Borborema tem 1.000000 mamografos alocados e atende as seguintes cidades: 
+Borborema(1344.000000)
+Itápolis(3663.000000)
+Reginópolis(435.000000)
+Tabatinga(1221.000000)
+Taxa de utilizacao: 98.594259%
+Distancia total ate a sede: 147.065109
+Distancia media: 49.021702
+-------------------------------------------------------------
+Botucatu tem 4.000000 mamografos alocados e atende as seguintes cidades: 
+Anhembi(489.000000)
+Areiópolis(736.000000)
+Barra Bonita(3451.000000)
+Bofete(1064.000000)
+Botucatu(12165.000000)
+Conchas(1472.000000)
+Itatinga(1344.000000)
+Lençóis Paulista(5404.000000)
+Pardinho(512.000000)
+Pratânia(349.000000)
+Taxa de utilizacao: 99.829831%
+Distancia total ate a sede: 405.868225
+Distancia media: 45.096470
+-------------------------------------------------------------
+Bragança Paulista tem 4.000000 mamografos alocados e atende as seguintes cidades: 
+Bom Jesus dos Perdões(1873.000000)
+Bragança Paulista(14234.000000)
+Louveira(2990.000000)
+Monte Alegre do Sul(720.000000)
+Morungaba(1054.000000)
+Pedra Bela(469.000000)
+Socorro(3656.000000)
+Tuiuti(587.000000)
+Vargem(819.000000)
+Taxa de utilizacao: 97.669429%
+Distancia total ate a sede: 295.452789
+Distancia media: 36.931599
+-------------------------------------------------------------
+Cafelândia tem 2.000000 mamografos alocados e atende as seguintes cidades: 
+Cafelândia(1484.000000)
+Guaiçara(918.000000)
+Júlio Mesquita(382.000000)
+Lins(6777.000000)
+Pongaí(330.000000)
+Presidente Alves(350.000000)
+Promissão(3118.000000)
+Uru(115.000000)
+Taxa de utilizacao: 99.689257%
+Distancia total ate a sede: 287.013611
+Distancia media: 41.001945
+-------------------------------------------------------------
+Campos do Jordão tem 1.000000 mamografos alocados e atende as seguintes cidades: 
+Campos do Jordão(4153.000000)
+Monteiro Lobato(384.000000)
+Santo Antônio do Pinhal(572.000000)
+São Bento do Sapucaí(966.000000)
+Taxa de utilizacao: 89.893460%
+Distancia total ate a sede: 112.333794
+Distancia media: 37.444599
+-------------------------------------------------------------
+Cândido Mota tem 1.000000 mamografos alocados e atende as seguintes cidades: 
+Cândido Mota(2774.000000)
+Lutécia(214.000000)
+Paraguaçu Paulista(3623.000000)
+Taxa de utilizacao: 97.824800%
+Distancia total ate a sede: 96.893700
+Distancia media: 48.446850
+-------------------------------------------------------------
+Capão Bonito tem 1.000000 mamografos alocados e atende as seguintes cidades: 
+Buri(1350.000000)
+Capão Bonito(3573.000000)
+Guapiara(1338.000000)
+Taquarivaí(413.000000)
+Taxa de utilizacao: 98.757029%
+Distancia total ate a sede: 117.833702
+Distancia media: 39.277901
+-------------------------------------------------------------
+Caraguatatuba tem 2.000000 mamografos alocados e atende as seguintes cidades: 
+Caraguatatuba(9887.000000)
+Ilhabela(2491.000000)
+Taxa de utilizacao: 91.580349%
+Distancia total ate a sede: 42.763802
+Distancia media: 42.763802
+-------------------------------------------------------------
+Cedral tem 7.000000 mamografos alocados e atende as seguintes cidades: 
+Bady Bassitt(1528.000000)
+Cedral(803.000000)
+Ipiguá(487.000000)
+Irapuã(584.000000)
+Mirassolândia(414.000000)
+São José do Rio Preto(42233.000000)
+Urupês(1247.000000)
+Taxa de utilizacao: 99.978861%
+Distancia total ate a sede: 220.353210
+Distancia media: 36.725536
+-------------------------------------------------------------
+Cerquilho tem 2.000000 mamografos alocados e atende as seguintes cidades: 
+Boituva(4438.000000)
+Cerquilho(4027.000000)
+Mombuca(267.000000)
+Porto Feliz(4181.000000)
+Torre de Pedra(196.000000)
+Taxa de utilizacao: 96.988754%
+Distancia total ate a sede: 165.059402
+Distancia media: 41.264851
+-------------------------------------------------------------
+Cesário Lange tem 2.000000 mamografos alocados e atende as seguintes cidades: 
+Capela do Alto(1477.000000)
+Cesário Lange(1248.000000)
+Guareí(881.000000)
+Iperó(2346.000000)
+Jumirim(236.000000)
+Laranjal Paulista(2356.000000)
+Pereiras(664.000000)
+Porangaba(877.000000)
+Quadra(282.000000)
+Taxa de utilizacao: 76.701687%
+Distancia total ate a sede: 261.017700
+Distancia media: 32.627213
+-------------------------------------------------------------
+Charqueada tem 1.000000 mamografos alocados e atende as seguintes cidades: 
+Charqueada(1211.000000)
+Ipeúna(486.000000)
+Iracemápolis(1873.000000)
+São Pedro(3187.000000)
+Taxa de utilizacao: 99.985203%
+Distancia total ate a sede: 86.846901
+Distancia media: 28.948967
+-------------------------------------------------------------
+Clementina tem 2.000000 mamografos alocados e atende as seguintes cidades: 
+Braúna(419.000000)
+Clementina(516.000000)
+Penápolis(5667.000000)
+Rinópolis(850.000000)
+Tupã(6042.000000)
+Taxa de utilizacao: 99.837230%
+Distancia total ate a sede: 167.447800
+Distancia media: 41.861950
+-------------------------------------------------------------
+Cosmópolis tem 9.000000 mamografos alocados e atende as seguintes cidades: 
+Artur Nogueira(4144.000000)
+Cordeirópolis(1819.000000)
+Cosmópolis(5051.000000)
+Limeira(26290.000000)
+Monte Mor(4337.000000)
+Rio Claro(17412.000000)
+Santo Antônio de Posse(1707.000000)
+Taxa de utilizacao: 99.898063%
+Distancia total ate a sede: 229.878601
+Distancia media: 38.313099
+-------------------------------------------------------------
+Cotia tem 9.000000 mamografos alocados e atende as seguintes cidades: 
+Alumínio(1308.000000)
+Cotia(19295.000000)
+Itapevi(15916.000000)
+Juquitiba(2347.000000)
+Mairinque(3791.000000)
+São Caetano do Sul(16485.000000)
+São Lourenço da Serra(1292.000000)
+Taxa de utilizacao: 99.362073%
+Distancia total ate a sede: 225.032608
+Distancia media: 37.505436
+-------------------------------------------------------------
+Cruzeiro tem 2.000000 mamografos alocados e atende as seguintes cidades: 
+Cachoeira Paulista(2769.000000)
+Cruzeiro(6974.000000)
+Lavrinhas(531.000000)
+Piquete(1273.000000)
+Potim(1322.000000)
+Silveiras(482.000000)
+Taxa de utilizacao: 98.779225%
+Distancia total ate a sede: 153.025192
+Distancia media: 30.605038
+-------------------------------------------------------------
+Divinolândia tem 3.000000 mamografos alocados e atende as seguintes cidades: 
+Águas da Prata(798.000000)
+Caconde(1561.000000)
+Divinolândia(1046.000000)
+Mococa(5957.000000)
+São João da Boa Vista(8570.000000)
+São Sebastião da Grama(960.000000)
+Tapiratiba(1188.000000)
+Taxa de utilizacao: 99.043109%
+Distancia total ate a sede: 233.452209
+Distancia media: 38.908703
+-------------------------------------------------------------
+Dourado tem 4.000000 mamografos alocados e atende as seguintes cidades: 
+Boa Esperança do Sul(1115.000000)
+Dois Córregos(1938.000000)
+Dourado(780.000000)
+Gavião Peixoto(337.000000)
+Ribeirão Bonito(931.000000)
+São Carlos(21735.000000)
+Trabiju(136.000000)
+Taxa de utilizacao: 99.778041%
+Distancia total ate a sede: 212.233200
+Distancia media: 35.372200
+-------------------------------------------------------------
+Duartina tem 1.000000 mamografos alocados e atende as seguintes cidades: 
+Avaí(431.000000)
+Cabrália Paulista(327.000000)
+Duartina(1139.000000)
+Espírito Santo do Turvo(363.000000)
+Fernão(132.000000)
+Garça(3848.000000)
+Lucianópolis(190.000000)
+Paulistânia(142.000000)
+Taxa de utilizacao: 97.247706%
+Distancia total ate a sede: 207.137894
+Distancia media: 29.591127
+-------------------------------------------------------------
+Eldorado tem 1.000000 mamografos alocados e atende as seguintes cidades: 
+Cajati(1963.000000)
+Eldorado(1069.000000)
+Jacupiranga(1350.000000)
+Pariquera-Açu(1533.000000)
+Taxa de utilizacao: 87.525895%
+Distancia total ate a sede: 106.792702
+Distancia media: 35.597569
+-------------------------------------------------------------
+Elias Fausto tem 2.000000 mamografos alocados e atende as seguintes cidades: 
+Elias Fausto(1338.000000)
+Paulínia(8390.000000)
+Tietê(3253.000000)
+Taxa de utilizacao: 96.041728%
+Distancia total ate a sede: 97.787498
+Distancia media: 48.893749
+-------------------------------------------------------------
+Flórida Paulista tem 2.000000 mamografos alocados e atende as seguintes cidades: 
+Adamantina(3414.000000)
+Dracena(4249.000000)
+Flórida Paulista(937.000000)
+Inúbia Paulista(327.000000)
+Irapuru(537.000000)
+Junqueirópolis(1643.000000)
+Lucélia(1731.000000)
+Sagres(206.000000)
+Salmourão(393.000000)
+Taxa de utilizacao: 99.415508%
+Distancia total ate a sede: 279.724792
+Distancia media: 34.965599
+-------------------------------------------------------------
+Francisco Morato tem 11.000000 mamografos alocados e atende as seguintes cidades: 
+Embu das Artes(20029.000000)
+Francisco Morato(11972.000000)
+Franco da Rocha(10543.000000)
+Itatiba(9878.000000)
+Jandira(9152.000000)
+Pirapora do Bom Jesus(1263.000000)
+Santana de Parnaíba(11011.000000)
+Taxa de utilizacao: 99.340849%
+Distancia total ate a sede: 245.214401
+Distancia media: 40.869068
+-------------------------------------------------------------
+Gália tem 1.000000 mamografos alocados e atende as seguintes cidades: 
+Álvaro de Carvalho(285.000000)
+Alvinlândia(241.000000)
+Gália(560.000000)
+Lupércio(380.000000)
+Ocauçu(334.000000)
+Pirajuí(1966.000000)
+Piratininga(1200.000000)
+Ubirajara(365.000000)
+Vera Cruz(957.000000)
+Taxa de utilizacao: 93.045280%
+Distancia total ate a sede: 351.764221
+Distancia media: 43.970528
+-------------------------------------------------------------
+Guaraçaí tem 1.000000 mamografos alocados e atende as seguintes cidades: 
+Castilho(1673.000000)
+Guaraçaí(773.000000)
+Mirandópolis(2385.000000)
+Nova Independência(238.000000)
+Valparaíso(1644.000000)
+Taxa de utilizacao: 99.334123%
+Distancia total ate a sede: 174.346497
+Distancia media: 43.586624
+-------------------------------------------------------------
+Guararema tem 1.000000 mamografos alocados e atende as seguintes cidades: 
+Biritiba Mirim(2419.000000)
+Guararema(2368.000000)
+Salesópolis(1313.000000)
+Taxa de utilizacao: 90.263392%
+Distancia total ate a sede: 85.449997
+Distancia media: 42.724998
+-------------------------------------------------------------
+Guaratinguetá tem 9.000000 mamografos alocados e atende as seguintes cidades: 
+Canas(327.000000)
+Guaratinguetá(11019.000000)
+Lagoinha(416.000000)
+Lorena(7394.000000)
+Pindamonhangaba(13736.000000)
+Queluz(897.000000)
+Roseira(851.000000)
+Taubaté(25937.000000)
+Taxa de utilizacao: 99.597185%
+Distancia total ate a sede: 248.767303
+Distancia media: 35.538185
+-------------------------------------------------------------
+Guariba tem 2.000000 mamografos alocados e atende as seguintes cidades: 
+Dobrada(559.000000)
+Dumont(691.000000)
+Guariba(2773.000000)
+Matão(7278.000000)
+Motuca(405.000000)
+Rincão(788.000000)
+Taiaçu(487.000000)
+Vista Alegre do Alto(526.000000)
+Taxa de utilizacao: 99.933412%
+Distancia total ate a sede: 288.015686
+Distancia media: 41.145100
+-------------------------------------------------------------
+Hortolândia tem 15.000000 mamografos alocados e atende as seguintes cidades: 
+Americana(21470.000000)
+Capivari(4120.000000)
+Hortolândia(17050.000000)
+Jaguariúna(4535.000000)
+Jundiaí(36222.000000)
+Nova Odessa(5028.000000)
+Rafard(716.000000)
+Valinhos(11651.000000)
+Taxa de utilizacao: 99.429812%
+Distancia total ate a sede: 254.878693
+Distancia media: 36.411243
+-------------------------------------------------------------
+Ibaté tem 4.000000 mamografos alocados e atende as seguintes cidades: 
+Américo Brasiliense(2835.000000)
+Araraquara(20987.000000)
+Ibaté(2407.000000)
+Santa Lúcia(623.000000)
+Taxa de utilizacao: 99.334123%
+Distancia total ate a sede: 121.433594
+Distancia media: 40.477863
+-------------------------------------------------------------
+Ibirá tem 4.000000 mamografos alocados e atende as seguintes cidades: 
+Catanduva(11014.000000)
+Catiguá(645.000000)
+Elisiário(263.000000)
+Guapiaçu(1764.000000)
+Ibirá(983.000000)
+Itajobi(1398.000000)
+Marapoama(252.000000)
+Mendonça(429.000000)
+Nova Aliança(578.000000)
+Novais(251.000000)
+Novo Horizonte(3367.000000)
+Palmares Paulista(686.000000)
+Pindorama(1354.000000)
+Potirendaba(1422.000000)
+Sales(577.000000)
+Tabapuã(1041.000000)
+Uchoa(870.000000)
+Taxa de utilizacao: 99.489494%
+Distancia total ate a sede: 606.910950
+Distancia media: 37.931934
+-------------------------------------------------------------
+Indaiatuba tem 5.000000 mamografos alocados e atende as seguintes cidades: 
+Cabreúva(3418.000000)
+Indaiatuba(20127.000000)
+Salto(10087.000000)
+Taxa de utilizacao: 99.532406%
+Distancia total ate a sede: 67.922302
+Distancia media: 33.961151
+-------------------------------------------------------------
+Ipaussu tem 1.000000 mamografos alocados e atende as seguintes cidades: 
+Águas de Santa Bárbara(528.000000)
+Ipaussu(1082.000000)
+Manduri(791.000000)
+Santa Cruz do Rio Pardo(3960.000000)
+Taxa de utilizacao: 94.125481%
+Distancia total ate a sede: 111.068100
+Distancia media: 37.022701
+-------------------------------------------------------------
+Ipuã tem 1.000000 mamografos alocados e atende as seguintes cidades: 
+Guaíra(3415.000000)
+Ipuã(1091.000000)
+Miguelópolis(1652.000000)
+São José da Bela Vista(554.000000)
+Taxa de utilizacao: 99.319325%
+Distancia total ate a sede: 147.018097
+Distancia media: 49.006031
+-------------------------------------------------------------
+Itaí tem 1.000000 mamografos alocados e atende as seguintes cidades: 
+Arandu(525.000000)
+Itaí(1781.000000)
+Paranapanema(1469.000000)
+Taguaí(907.000000)
+Taquarituba(1858.000000)
+Taxa de utilizacao: 96.774194%
+Distancia total ate a sede: 177.792389
+Distancia media: 44.448097
+-------------------------------------------------------------
+Itapetininga tem 2.000000 mamografos alocados e atende as seguintes cidades: 
+Alambari(429.000000)
+Itapetininga(12317.000000)
+Sarapuí(752.000000)
+Taxa de utilizacao: 99.866825%
+Distancia total ate a sede: 55.896900
+Distancia media: 27.948450
+-------------------------------------------------------------
+Itapeva tem 2.000000 mamografos alocados e atende as seguintes cidades: 
+Itaberá(1418.000000)
+Itapeva(7052.000000)
+Itararé(3947.000000)
+Ribeirão Branco(1063.000000)
+Taxa de utilizacao: 99.733649%
+Distancia total ate a sede: 128.159393
+Distancia media: 42.719799
+-------------------------------------------------------------
+Itapira tem 3.000000 mamografos alocados e atende as seguintes cidades: 
+Águas de Lindóia(1698.000000)
+Amparo(6355.000000)
+Holambra(1233.000000)
+Itapira(6610.000000)
+Lindóia(639.000000)
+Serra Negra(2801.000000)
+Estiva Gerbi(907.000000)
+Taxa de utilizacao: 99.847095%
+Distancia total ate a sede: 216.060501
+Distancia media: 36.010082
+-------------------------------------------------------------
+Itaquaquecetuba tem 13.000000 mamografos alocados e atende as seguintes cidades: 
+Ferraz de Vasconcelos(14211.000000)
+Itaquaquecetuba(25771.000000)
+Mauá(36843.000000)
+Ribeirão Pires(10892.000000)
+Taxa de utilizacao: 99.844059%
+Distancia total ate a sede: 93.935600
+Distancia media: 31.311867
+-------------------------------------------------------------
+Jaborandi tem 3.000000 mamografos alocados e atende as seguintes cidades: 
+Barretos(10647.000000)
+Bebedouro(6820.000000)
+Colina(1535.000000)
+Jaborandi(514.000000)
+Taquaral(250.000000)
+Taxa de utilizacao: 97.494328%
+Distancia total ate a sede: 150.580399
+Distancia media: 37.645100
+-------------------------------------------------------------
+Jacareí tem 9.000000 mamografos alocados e atende as seguintes cidades: 
+Arujá(7148.000000)
+Caçapava(7702.000000)
+Igaratá(797.000000)
+Jacareí(19918.000000)
+Jambeiro(472.000000)
+Paraibuna(1466.000000)
+Suzano(23267.000000)
+Taxa de utilizacao: 99.914505%
+Distancia total ate a sede: 262.907104
+Distancia media: 43.817852
+-------------------------------------------------------------
+Leme tem 2.000000 mamografos alocados e atende as seguintes cidades: 
+Aguaí(2656.000000)
+Descalvado(2892.000000)
+Leme(7731.000000)
+Taxa de utilizacao: 98.246523%
+Distancia total ate a sede: 110.157303
+Distancia media: 55.078651
+-------------------------------------------------------------
+Macaubal tem 1.000000 mamografos alocados e atende as seguintes cidades: 
+Gastão Vidigal(304.000000)
+Lourdes(209.000000)
+Macaubal(718.000000)
+Monções(220.000000)
+Monte Aprazível(2037.000000)
+Neves Paulista(877.000000)
+Nhandeara(1097.000000)
+Nova Luzitânia(292.000000)
+Planalto(369.000000)
+Poloni(440.000000)
+Turiúba(180.000000)
+Taxa de utilizacao: 99.778041%
+Distancia total ate a sede: 349.324768
+Distancia media: 34.932476
+-------------------------------------------------------------
+Martinópolis tem 1.000000 mamografos alocados e atende as seguintes cidades: 
+Caiabu(356.000000)
+João Ramalho(358.000000)
+Mariápolis(316.000000)
+Martinópolis(2167.000000)
+Osvaldo Cruz(2992.000000)
+Taciba(513.000000)
+Taxa de utilizacao: 99.171352%
+Distancia total ate a sede: 227.046494
+Distancia media: 45.409298
+-------------------------------------------------------------
+Mirante do Paranapanema tem 1.000000 mamografos alocados e atende as seguintes cidades: 
+Marabá Paulista(301.000000)
+Mirante do Paranapanema(1531.000000)
+Narandiba(355.000000)
+Pirapozinho(2377.000000)
+Sandovalina(327.000000)
+Teodoro Sampaio(1739.000000)
+Taxa de utilizacao: 98.105949%
+Distancia total ate a sede: 218.908508
+Distancia media: 43.781700
+-------------------------------------------------------------
+Mongaguá tem 7.000000 mamografos alocados e atende as seguintes cidades: 
+Cubatão(9544.000000)
+Mongaguá(5310.000000)
+São Vicente(30390.000000)
+Taxa de utilizacao: 95.641145%
+Distancia total ate a sede: 76.806198
+Distancia media: 38.403099
+-------------------------------------------------------------
+Orlândia tem 1.000000 mamografos alocados e atende as seguintes cidades: 
+Morro Agudo(2162.000000)
+Nuporanga(621.000000)
+Orlândia(3646.000000)
+Taxa de utilizacao: 95.131696%
+Distancia total ate a sede: 54.503998
+Distancia media: 27.251999
+-------------------------------------------------------------
+Ourinhos tem 3.000000 mamografos alocados e atende as seguintes cidades: 
+Campos Novos Paulista(370.000000)
+Canitar(337.000000)
+Ibirarema(581.000000)
+Ourinhos(9883.000000)
+Ribeirão do Sul(395.000000)
+Salto Grande(789.000000)
+São Pedro do Turvo(554.000000)
+Chavantes(1004.000000)
+Taxa de utilizacao: 68.624840%
+Distancia total ate a sede: 206.080994
+Distancia media: 29.440142
+-------------------------------------------------------------
+Pedregulho tem 1.000000 mamografos alocados e atende as seguintes cidades: 
+Guará(1505.000000)
+Igarapava(2360.000000)
+Patrocínio Paulista(1115.000000)
+Pedregulho(1232.000000)
+Restinga(523.000000)
+Taxa de utilizacao: 99.659663%
+Distancia total ate a sede: 212.074890
+Distancia media: 53.018723
+-------------------------------------------------------------
+Pereira Barreto tem 1.000000 mamografos alocados e atende as seguintes cidades: 
+Aparecida d'Oeste(425.000000)
+Guzolândia(420.000000)
+Ilha Solteira(2622.000000)
+Itapura(390.000000)
+Pereira Barreto(2202.000000)
+Sud Mennucci(635.000000)
+Taxa de utilizacao: 99.052974%
+Distancia total ate a sede: 222.094711
+Distancia media: 44.418941
+-------------------------------------------------------------
+Pirangi tem 1.000000 mamografos alocados e atende as seguintes cidades: 
+Ariranha(727.000000)
+Fernando Prestes(492.000000)
+Monte Alto(4534.000000)
+Pirangi(993.000000)
+Taxa de utilizacao: 99.822433%
+Distancia total ate a sede: 86.443100
+Distancia media: 28.814367
+-------------------------------------------------------------
+Pontal tem 1.000000 mamografos alocados e atende as seguintes cidades: 
+Jardinópolis(3300.000000)
+Pontal(2585.000000)
+Terra Roxa(724.000000)
+Taxa de utilizacao: 97.795206%
+Distancia total ate a sede: 95.901596
+Distancia media: 47.950798
+-------------------------------------------------------------
+Porto Ferreira tem 2.000000 mamografos alocados e atende as seguintes cidades: 
+Analândia(385.000000)
+Casa Branca(2375.000000)
+Porto Ferreira(4603.000000)
+Santa Cruz da Conceição(406.000000)
+Santa Cruz das Palmeiras(2364.000000)
+Santa Rita do Passa Quatro(2615.000000)
+Taxa de utilizacao: 94.317846%
+Distancia total ate a sede: 189.255798
+Distancia media: 37.851158
+-------------------------------------------------------------
+Presidente Bernardes tem 1.000000 mamografos alocados e atende as seguintes cidades: 
+Alfredo Marcondes(388.000000)
+Anhumas(349.000000)
+Indiana(423.000000)
+Presidente Bernardes(1325.000000)
+Regente Feijó(1784.000000)
+Ribeirão dos Índios(226.000000)
+Santo Anastácio(1921.000000)
+Santo Expedito(296.000000)
+Taxa de utilizacao: 99.319325%
+Distancia total ate a sede: 256.905792
+Distancia media: 36.700829
+-------------------------------------------------------------
+Presidente Epitácio tem 1.000000 mamografos alocados e atende as seguintes cidades: 
+Caiuá(526.000000)
+Panorama(1181.000000)
+Piquerobi(340.000000)
+Presidente Epitácio(3815.000000)
+Taxa de utilizacao: 86.741640%
+Distancia total ate a sede: 135.463593
+Distancia media: 45.154530
+-------------------------------------------------------------
+Ribeirão Preto tem 11.000000 mamografos alocados e atende as seguintes cidades: 
+Barrinha(2046.000000)
+Cravinhos(2795.000000)
+Guatapará(555.000000)
+Luís Antônio(985.000000)
+Pitangueiras(2565.000000)
+Pradópolis(1501.000000)
+Ribeirão Preto(58856.000000)
+Sales Oliveira(1012.000000)
+Santa Cruz da Esperança(180.000000)
+Serra Azul(622.000000)
+Serrana(3068.000000)
+Taxa de utilizacao: 99.794183%
+Distancia total ate a sede: 434.515076
+Distancia media: 43.451508
+-------------------------------------------------------------
+Santo André tem 22.000000 mamografos alocados e atende as seguintes cidades: 
+Barueri(21241.000000)
+Embu-Guaçu(5217.000000)
+Osasco(57296.000000)
+Santo André(64290.000000)
+Taxa de utilizacao: 99.574915%
+Distancia total ate a sede: 126.395798
+Distancia media: 42.131931
+-------------------------------------------------------------
+São José do Rio Pardo tem 1.000000 mamografos alocados e atende as seguintes cidades: 
+Itobi(624.000000)
+São José do Rio Pardo(4964.000000)
+Taxa de utilizacao: 82.687186%
+Distancia total ate a sede: 18.875200
+Distancia media: 18.875200
+-------------------------------------------------------------
+São Paulo tem 154.000000 mamografos alocados e atende as seguintes cidades: 
+São Paulo(1036157.000000)
+Vargem Grande Paulista(4182.000000)
+Taxa de utilizacao: 99.962238%
+Distancia total ate a sede: 44.522900
+Distancia media: 44.522900
+-------------------------------------------------------------
+Sorocaba tem 9.000000 mamografos alocados e atende as seguintes cidades: 
+Araçariguama(1433.000000)
+Araçoiaba da Serra(2891.000000)
+Sorocaba(56104.000000)
+Taxa de utilizacao: 99.352208%
+Distancia total ate a sede: 71.459702
+Distancia media: 35.729851
+-------------------------------------------------------------
+Sumaré tem 19.000000 mamografos alocados e atende as seguintes cidades: 
+Campinas(103068.000000)
+Engenheiro Coelho(1137.000000)
+Saltinho(708.000000)
+Santa Gertrudes(1668.000000)
+Sumaré(21240.000000)
+Taxa de utilizacao: 99.547515%
+Distancia total ate a sede: 200.775589
+Distancia media: 50.193897
+-------------------------------------------------------------
+Taboão da Serra tem 21.000000 mamografos alocados e atende as seguintes cidades: 
+Guarulhos(106060.000000)
+Rio Grande da Serra(3682.000000)
+Taboão da Serra(22776.000000)
+Várzea Paulista(9104.000000)
+Taxa de utilizacao: 99.791429%
+Distancia total ate a sede: 156.842499
+Distancia media: 52.280834
+-------------------------------------------------------------
+Urânia tem 1.000000 mamografos alocados e atende as seguintes cidades: 
+Dolcinópolis(203.000000)
+Jales(4780.000000)
+Santa Clara d'Oeste(198.000000)
+Santa Rita d'Oeste(248.000000)
+São Francisco(258.000000)
+Turmalina(190.000000)
+Urânia(828.000000)
+Taxa de utilizacao: 99.215744%
+Distancia total ate a sede: 182.588104
+Distancia media: 30.431351
+-------------------------------------------------------------
+Votuporanga tem 2.000000 mamografos alocados e atende as seguintes cidades: 
+Álvares Florence(368.000000)
+Bálsamo(856.000000)
+Cardoso(1113.000000)
+Estrela d'Oeste(734.000000)
+Macedônia(365.000000)
+Pedranópolis(226.000000)
+Valentim Gentil(1075.000000)
+Votuporanga(8774.000000)
+Taxa de utilizacao: 99.963007%
+Distancia total ate a sede: 263.893402
+Distancia media: 37.699059
+
+
+
+Distancia da rota realizada pela MMU do deposito Campinas: 17.858200
+Distancia da rota realizada pela MMU do deposito Ribeirão Preto: 59.408600
+Distancia da rota realizada pela MMU do deposito São José do Rio Preto: 81.597099
+Distancia da rota realizada pela MMU do deposito São Paulo: 104.961205
+Distancia da rota realizada pela MMU do deposito Sorocaba: 47.765202
+Distancia total: 311.590302
+
+
+A carreta da cidade Campinas faz a seguinte rota: 
+
+Vinhedo(6483.000000)
+Taxa de utilizacao da MMU: 95.930748%
+-------------------------------------------
+A carreta da cidade Ribeirão Preto faz a seguinte rota: 
+
+Jaboticabal(6705.000000)
+Taxa de utilizacao da MMU: 99.215744%
+-------------------------------------------
+A carreta da cidade São José do Rio Preto faz a seguinte rota: 
+
+Olímpia(4543.000000)
+Severínia(1202.000000)
+Cajobi(880.000000)
+Taxa de utilizacao da MMU: 98.031960%
+-------------------------------------------
+A carreta da cidade São Paulo faz a seguinte rota: 
+
+Santa Isabel(4635.000000)
+Nazaré Paulista(1535.000000)
+Taxa de utilizacao da MMU: 91.299202%
+-------------------------------------------
+A carreta da cidade Sorocaba faz a seguinte rota: 
+
+Ibiúna(6032.000000)
+Taxa de utilizacao da MMU: 89.257172%
+-------------------------------------------

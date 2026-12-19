@@ -1,0 +1,242 @@
+Açailândia tem 1 mamografos fixos e atende os municipios:
+
+Açailândia (6211/6211) 
+São Francisco do Brejão (547/627) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Bacabal tem 1 mamografos fixos e atende os municipios:
+
+Bacabal (6720/6720) 
+São Luís Gonzaga do Maranhão (38/1075) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Caxias tem 2 mamografos fixos e atende os municipios:
+
+Aldeias Altas (1188/1188) 
+Caxias (10631/10631) 
+Taxa de utilizacao 87.4445%
+
+-------------------------------------------------
+Chapadinha tem 1 mamografos fixos e atende os municipios:
+
+Afonso Cunha (250/303) 
+Anapurus (770/770) 
+Chapadinha (4090/4090) 
+Mata Roma (785/785) 
+São Benedito do Rio Preto (863/863) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Codó tem 2 mamografos fixos e atende os municipios:
+
+Codó (7399/7399) 
+Timbiras (1595/1595) 
+Taxa de utilizacao 66.5434%
+
+-------------------------------------------------
+Imperatriz tem 3 mamografos fixos e atende os municipios:
+
+Davinópolis (687/687) 
+Governador Edison Lobão (91/1001) 
+Imperatriz (17187/17187) 
+João Lisboa (1465/1465) 
+Senador La Rocque (844/844) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Paço do Lumiar tem 2 mamografos fixos e atende os municipios:
+
+Paço do Lumiar (7937/7937) 
+Taxa de utilizacao 58.723%
+
+-------------------------------------------------
+Pedreiras tem 1 mamografos fixos e atende os municipios:
+
+Bernardo do Mearim (361/361) 
+Igarapé Grande (788/788) 
+Lima Campos (847/847) 
+Pedreiras (2691/2691) 
+Poção de Pedras (692/1194) 
+Trizidela do Vale (1379/1379) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Pinheiro tem 1 mamografos fixos e atende os municipios:
+
+Palmeirândia (1168/1168) 
+Peri Mirim (232/863) 
+Pinheiro (5358/5358) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Presidente Dutra tem 1 mamografos fixos e atende os municipios:
+
+Gonçalves Dias (1104/1104) 
+Presidente Dutra (3057/3057) 
+São José dos Basílios (234/502) 
+Tuntum (2363/2363) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Rosário tem 1 mamografos fixos e atende os municipios:
+
+Axixá (670/670) 
+Cachoeira Grande (423/423) 
+Icatu (658/1210) 
+Presidente Juscelino (521/521) 
+Rosário (2458/2458) 
+Santa Rita (2028/2028) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Santa Inês tem 1 mamografos fixos e atende os municipios:
+
+Pindaré-Mirim (1380/1917) 
+Santa Inês (5378/5378) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+São José de Ribamar tem 2 mamografos fixos e atende os municipios:
+
+São José de Ribamar (11426/11426) 
+Taxa de utilizacao 84.5368%
+
+-------------------------------------------------
+São Luís tem 13 mamografos fixos e atende os municipios:
+
+Bacabeira (855/855) 
+Raposa (1653/1653) 
+São Luís (82574/82574) 
+Taxa de utilizacao 96.8448%
+
+-------------------------------------------------
+Timon tem 2 mamografos fixos e atende os municipios:
+
+Timon (11081/11081) 
+Taxa de utilizacao 81.9843%
+
+-------------------------------------------------
+Viana tem 1 mamografos fixos e atende os municipios:
+
+Cajari (935/935) 
+Matinha (1386/1386) 
+Penalva (1459/1903) 
+Viana (2978/2978) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+
+Cobertura possivel 269658 exames
+
+
+
+Cobertura provavel de 265776.620978 exames
+
+Distância da rota realizada pela MMU 1 da sede de MMUs Açailândia: 738.838600
+Distância da rota realizada pela MMU 1 da sede de MMUs Bacabal: 219.042400
+Distância da rota realizada pela MMU 1 da sede de MMUs Balsas: 258.077600
+Distância da rota realizada pela MMU 1 da sede de MMUs Caxias: 512.471800
+Distância da rota realizada pela MMU 1 da sede de MMUs Codó: 371.814400
+Distância da rota realizada pela MMU 1 da sede de MMUs Imperatriz: 671.888900
+Distância da rota realizada pela MMU 1 da sede de MMUs São Luís: 357.005000
+Distância da rota realizada pela MMU 1 da sede de MMUs Timon: 532.124800
+Distância total: 3661.263500
+
+
+============================================================
+ROTAS DAS MMUs (exames realizados pela MMU / demanda do municipio)
+============================================================
+A MMU 1 do municipio Açailândia faz a seguinte rota:
+  Açailândia (base)
+  Vila Nova dos Martírios (557/557)
+  São Pedro da Água Branca (624/624)
+  Cidelândia (809/809)
+  Campestre do Maranhão (740/740)
+  Ribamar Fiquene (445/445)
+  Montes Altos (524/524)
+  Governador Edison Lobão (910/1001)
+  São Francisco do Brejão (80/627)
+  Itinga do Maranhão (1596/1596)
+  Açailândia (base)
+Distância: 738.84 km  |  Utilizacao: 94.19% (capacidade efetiva: 6672.74)
+============================================================
+A MMU 1 do municipio Bacabal faz a seguinte rota:
+  Bacabal (base)
+  Lago do Junco (625/625)
+  Lago dos Rodrigues (604/604)
+  Poção de Pedras (502/1194)
+  Lago da Pedra (2898/2898)
+  Bom Lugar (812/812)
+  São Luís Gonzaga do Maranhão (1037/1075)
+  Bacabal (base)
+Distância: 219.04 km  |  Utilizacao: 96.41% (capacidade efetiva: 6719.40)
+============================================================
+A MMU 1 do municipio Balsas faz a seguinte rota:
+  Balsas (base)
+  Fortaleza dos Nogueiras (654/654)
+  Nova Colinas (286/286)
+  Riachão (1198/1198)
+  Balsas (4425/4425)
+  Balsas (base)
+Distância: 258.08 km  |  Utilizacao: 97.59% (capacidade efetiva: 6724.79)
+============================================================
+A MMU 1 do municipio Caxias faz a seguinte rota:
+  Caxias (base)
+  Senador Alexandre Costa (572/572)
+  Governador Eugênio Barros (845/845)
+  São José dos Basílios (268/502)
+  Graça Aranha (413/413)
+  São Domingos do Maranhão (2008/2008)
+  Fortuna (1051/1051)
+  Governador Luiz Rocha (465/465)
+  São João do Soter (1002/1002)
+  Caxias (base)
+Distância: 512.47 km  |  Utilizacao: 98.99% (capacidade efetiva: 6691.84)
+============================================================
+A MMU 1 do municipio Codó faz a seguinte rota:
+  Codó (base)
+  Afonso Cunha (53/303)
+  Coroatá (3818/3818)
+  Alto Alegre do Maranhão (1412/1412)
+  Peritoró (1294/1294)
+  Codó (base)
+Distância: 371.81 km  |  Utilizacao: 97.91% (capacidade efetiva: 6717.21)
+============================================================
+A MMU 1 do municipio Imperatriz faz a seguinte rota:
+  Imperatriz (base)
+  Porto Franco (1387/1387)
+  São Pedro dos Crentes (262/262)
+  São João do Paraíso (627/627)
+  Lajeado Novo (435/435)
+  Sítio Novo (1008/1008)
+  Amarante do Maranhão (1903/1903)
+  Buritirana (880/880)
+  Imperatriz (base)
+Distância: 671.89 km  |  Utilizacao: 97.26% (capacidade efetiva: 6685.21)
+============================================================
+A MMU 1 do municipio São Luís faz a seguinte rota:
+  São Luís (base)
+  São Bento (2872/2872)
+  Olinda Nova do Maranhão (784/784)
+  Cajapió (556/556)
+  Bacurituba (313/313)
+  Peri Mirim (631/863)
+  Bequimão (1380/1380)
+  São Luís (base)
+Distância: 357.00 km  |  Utilizacao: 97.40% (capacidade efetiva: 6710.20)
+============================================================
+A MMU 1 do municipio Timon faz a seguinte rota:
+  Timon (base)
+  Parnarama (2004/2004)
+  São Francisco do Maranhão (793/793)
+  Lagoa do Mato (619/619)
+  Buriti Bravo (1470/1470)
+  Matões (1772/1772)
+  Timon (base)
+Distância: 532.12 km  |  Utilizacao: 99.34% (capacidade efetiva: 6702.53)
+============================================================
+
+SOLUCAO VIAVEL: todas as restricoes foram satisfeitas.
+

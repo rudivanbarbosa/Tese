@@ -1,0 +1,384 @@
+
+=====================================================
+Executando modelo com L = 1
+=====================================================
+
+Version identifier: 20.1.0.0 | 2020-11-10 | 9bedb6d68
+CPXPARAM_TimeLimit                               10800
+Tried aggregator 2 times.
+MIP Presolve eliminated 215300 rows and 109005 columns.
+MIP Presolve modified 80825 coefficients.
+Aggregator did 2097 substitutions.
+Reduced MIP has 124524 rows, 83680 columns, and 466540 nonzeros.
+Reduced MIP has 29207 binaries, 1189 generals, 0 SOSs, and 0 indicators.
+Presolve time = 1.40 sec. (885.50 ticks)
+Found incumbent of value 187365.074009 after 2.29 sec. (1449.95 ticks)
+Probing time = 3.77 sec. (250.44 ticks)
+Tried aggregator 1 time.
+Detecting symmetries...
+MIP Presolve modified 55 coefficients.
+Reduced MIP has 124524 rows, 83680 columns, and 466540 nonzeros.
+Reduced MIP has 29207 binaries, 1189 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.56 sec. (300.10 ticks)
+Probing time = 1.26 sec. (148.70 ticks)
+Clique table members: 303245.
+MIP emphasis: balance optimality and feasibility.
+MIP search method: dynamic search.
+Parallel mode: deterministic, using up to 32 threads.
+Root relaxation solution time = 16.25 sec. (8402.24 ticks)
+
+        Nodes                                         Cuts/
+   Node  Left     Objective  IInf  Best Integer    Best Bound    ItCnt     Gap
+
+*     0+    0                       187365.0740  2371438.0950              --- 
+*     0+    0                       197206.1270  2371438.0950              --- 
+*     0+    0                       197301.2581  2371438.0950              --- 
+*     0+    0                       197396.3892  2371438.0950              --- 
+*     0+    0                       197491.5203  2371438.0950              --- 
+*     0+    0                       197586.6514  2371438.0950              --- 
+*     0+    0                       197681.7826  2371438.0950              --- 
+*     0+    0                       197776.9137  2371438.0950              --- 
+*     0+    0                       197872.0448  2371438.0950              --- 
+*     0+    0                       197967.1759  2371438.0950              --- 
+      0     0   276963.6264   174   197967.1759   276963.6264    31949   39.90%
+*     0+    0                       266571.1874   276963.6264             3.90%
+      0     0   272229.2690   226   266571.1874     Cuts: 120    39434    2.12%
+      0     0   272189.3271   284   266571.1874      Cuts: 74    57827    2.11%
+      0     0   272137.3666   328   266571.1874      Cuts: 68    61932    2.09%
+*     0+    0                       268050.5166   272137.3666             1.52%
+*     0+    0                       269756.1164   272137.3666             0.88%
+*     0+    0                       269827.1164   272137.3666             0.86%
+*     0+    0                       270643.0038   272137.3666             0.55%
+*     0+    0                       270644.0038   272137.3666             0.55%
+*     0+    0                       270645.0038   272137.3666             0.55%
+*     0+    0                       270646.0038   272137.3666             0.55%
+      0     0        cutoff         270646.0038   272137.3666    61932    0.55%
+      0     0   272135.1702   367   270646.0038      Cuts: 68    64385    0.55%
+      0     0   272134.1742   345   270646.0038      Cuts: 65    66101    0.55%
+Detecting symmetries...
+      0     0   272133.4316   383   270646.0038      Cuts: 59    67842    0.55%
+Heuristic still looking.
+Detecting symmetries...
+      0     2   272133.4316   383   270646.0038   272133.4316    67842    0.55%
+Elapsed time = 203.10 sec. (128448.28 ticks, tree = 0.02 MB, solutions = 18)
+      1     3   270872.1423   409   270646.0038   272033.7852    68830    0.51%
+      3     3   271982.3509   382   270646.0038   272033.7852    67917    0.51%
+      4     5   270806.9243   350   270646.0038   272033.7852    69168    0.51%
+      6     5   270753.6136   363   270646.0038   271978.0507    69746    0.49%
+      7     5   270660.4501   383   270646.0038   271978.0507    70687    0.49%
+     10     7   270680.5384   327   270646.0038   271978.0507    71375    0.49%
+     14     7   270752.8726   327   270646.0038   271978.0507    71444    0.49%
+     17     6   271772.0354   354   270646.0038   271978.0507    71142    0.49%
+     19     6   270718.1642   347   270646.0038   271746.6139    76700    0.41%
+     23     9   270679.3126   323   270646.0038   271745.4267    79169    0.41%
+Elapsed time = 220.54 sec. (138837.57 ticks, tree = 1.01 MB, solutions = 18)
+     26     8   270679.1316   323   270646.0038   271745.4267    80296    0.41%
+     29    11   270779.2634   342   270646.0038   271282.9838    91656    0.24%
+     35    12   270678.9154   310   270646.0038   271282.9838    99446    0.24%
+     40    15   270678.1829   268   270646.0038   271282.9838   105180    0.24%
+     46    13   270678.1757   268   270646.0038   271282.9838   127490    0.24%
+     75    10   270676.5822   311   270646.0038   271282.9838    91921    0.24%
+*    85+   33                       270647.0038   271282.9838             0.23%
+     91    31   270672.9794   182   270647.0038   271282.9838   147062    0.23%
+    111    35   270676.5026   285   270647.0038   271282.9838   148259    0.23%
+    130    57   270670.0380   133   270647.0038   271282.9838   165052    0.23%
+    147    30   270673.6738   234   270647.0038   271282.9838   147712    0.23%
+Elapsed time = 278.97 sec. (151303.95 ticks, tree = 1.06 MB, solutions = 18)
+    171    78   270674.0123   228   270647.0038   270853.6762   178702    0.08%
+    188   109   270671.0758   141   270647.0038   270853.6762   214477    0.08%
+    208   151   270666.3998   125   270647.0038   270853.6762   249496    0.08%
+    234   134   270663.7801   114   270647.0038   270853.6285   235716    0.08%
+    261   180   270672.8071   185   270647.0038   270853.6285   275685    0.08%
+    297   220   270650.9292   125   270647.0038   270853.6285   310796    0.08%
+    325   179   270663.6152    82   270647.0038   270853.6285   275215    0.08%
+    358   251   270658.7434    88   270647.0038   270853.6285   336387    0.08%
+    400   269   270668.0628   136   270647.0038   270853.6285   352019    0.08%
+    443   270   270666.8732   131   270647.0038   270852.3183   352623    0.08%
+Elapsed time = 348.10 sec. (161094.85 ticks, tree = 75.27 MB, solutions = 19)
+    511   335        cutoff         270647.0038   270852.3183   393615    0.08%
+    578   298   270674.7499   204   270647.0038   270852.3183   373609    0.08%
+    625   396   270648.8520   107   270647.0038   270852.3183   427774    0.08%
+    686   386        cutoff         270647.0038   270852.3183   417897    0.08%
+    721   470   270651.6344    69   270647.0038   270851.6020   470580    0.08%
+    746   473   270651.5154    52   270647.0038   270851.6020   470955    0.08%
+    776   515   270647.6739    98   270647.0038   270851.6020   495157    0.08%
+    809   486   270676.1737   257   270647.0038   270851.6020   478835    0.08%
+    847   492   270660.1476   134   270647.0038   270851.6020   483189    0.08%
+    870   545   270661.5672   231   270647.0038   270851.6020   511089    0.08%
+Elapsed time = 407.11 sec. (170831.49 ticks, tree = 165.78 MB, solutions = 19)
+    892   542   270671.3113   151   270647.0038   270851.6020   506437    0.08%
+    923   577   270659.0391    94   270647.0038   270678.8526   526006    0.01%
+    955   562   270657.3163   144   270647.0038   270678.8526   519273    0.01%
+    988   632   270668.2422   176   270647.0038   270678.8526   571628    0.01%
+   1029   616   270655.9979   109   270647.0038   270678.8526   564997    0.01%
+   1075   645   270663.1436   199   270647.0038   270678.8526   572909    0.01%
+   1152   656   270672.7512   186   270647.0038   270678.8526   583472    0.01%
+   1201   701        cutoff         270647.0038   270678.8526   605918    0.01%
+   1261   766        cutoff         270647.0038   270678.8526   626595    0.01%
+   1345   770        cutoff         270647.0038   270678.7174   634201    0.01%
+Elapsed time = 466.47 sec. (180554.46 ticks, tree = 184.72 MB, solutions = 19)
+   1420   750   270655.4674   128   270647.0038   270678.7174   618606    0.01%
+   1492   773   270672.3110   210   270647.0038   270678.7174   629446    0.01%
+   1552   942   270654.1586   179   270647.0038   270678.7174   696030    0.01%
+   1620   815   270675.3906   257   270647.0038   270678.7174   656170    0.01%
+   1667   875   270667.9395   208   270647.0038   270678.7174   690759    0.01%
+   1724  1094   270652.8635   157   270647.0038   270678.7174   772323    0.01%
+   1796  1082   270668.2371   221   270647.0038   270678.7174   756901    0.01%
+   1885  1094   270667.7049   233   270647.0038   270678.7174   757567    0.01%
+   1957  1007   270667.2351   222   270647.0038   270678.7174   734508    0.01%
+   2032  1326   270666.5268   209   270647.0038   270678.7174   843032    0.01%
+Elapsed time = 540.11 sec. (190194.04 ticks, tree = 338.60 MB, solutions = 19)
+   2130  1284   270663.7429   126   270647.0038   270678.7174   839369    0.01%
+   2233  1387   270667.4962   234   270647.0038   270678.7174   881894    0.01%
+   2327  1273   270666.8255   256   270647.0038   270678.7174   833424    0.01%
+   2414  1598   270666.7444   237   270647.0038   270678.7174   930295    0.01%
+   2513  1353   270675.5683   300   270647.0038   270678.7174   861477    0.01%
+   2602  1631   270657.7939    90   270647.0038   270678.7174   934612    0.01%
+   2688  1754   270656.2071   195   270647.0038   270678.7174   970911    0.01%
+   2783  1773   270668.3499   200   270647.0038   270678.7174   977752    0.01%
+   2854  1853   270656.8905   166   270647.0038   270678.7174   993673    0.01%
+   2970  1834   270675.0325   293   270647.0038   270678.7174   987888    0.01%
+Elapsed time = 618.80 sec. (199916.13 ticks, tree = 821.50 MB, solutions = 19)
+   3045  2013   270665.0915   259   270647.0038   270678.7174  1009696    0.01%
+   3144  2079   270677.6764   303   270647.0038   270678.7174  1031837    0.01%
+   3229  1860   270674.1177   275   270647.0038   270678.7174   989231    0.01%
+   3324  2094   270647.5398    83   270647.0038   270678.7174  1038811    0.01%
+   3381  2129   270660.3796   105   270647.0038   270678.7174  1058526    0.01%
+   3456  2419   270663.3092   293   270647.0038   270678.7174  1110673    0.01%
+   3551  2439   270657.0558   181   270647.0038   270678.7174  1114108    0.01%
+   3624  2495   270674.2949   285   270647.0038   270678.7174  1119503    0.01%
+   3689  2399   270656.6154   292   270647.0038   270678.7174  1109357    0.01%
+   3761  2236   270663.8234   292   270647.0038   270678.7174  1071092    0.01%
+Elapsed time = 694.78 sec. (209543.78 ticks, tree = 1201.32 MB, solutions = 19)
+   3862  2407   270655.8026   280   270647.0038   270678.7174  1110064    0.01%
+   3981  2704   270675.8264   266   270647.0038   270678.7174  1160739    0.01%
+   4085  2799        cutoff         270647.0038   270678.7174  1170698    0.01%
+   4199  2555   270676.3665   277   270647.0038   270678.7174  1137549    0.01%
+   4302  2737   270669.9919   246   270647.0038   270678.7174  1165382    0.01%
+   4419  3188   270651.0489   178   270647.0038   270678.5011  1218222    0.01%
+   4555  3159   270673.6227   301   270647.0038   270678.5011  1211464    0.01%
+   4701  2698   270664.5464   235   270647.0038   270678.5011  1156237    0.01%
+   4816  3260   270675.4044   261   270647.0038   270678.5011  1224817    0.01%
+   4910  3373   270672.2377   333   270647.0038   270678.4019  1235300    0.01%
+Elapsed time = 776.35 sec. (219183.93 ticks, tree = 2260.77 MB, solutions = 19)
+Nodefile size = 182.30 MB (109.84 MB after compression)
+   4980  3460   270663.9854   227   270647.0038   270678.4019  1248390    0.01%
+*  5033+ 3304                       270649.0038   270678.4019             0.01%
+   5054  3428   270667.9011   231   270649.0038   270678.4019  1245158    0.01%
+   5116  3431   270667.1933   238   270649.0038   270678.4019  1245678    0.01%
+   5160  3517   270673.7109   239   270649.0038   270678.4019  1251384    0.01%
+   5189  3863   270663.0287   311   270649.0038   270678.4019  1312049    0.01%
+   5221  3963   270657.9152   166   270649.0038   270678.4019  1322899    0.01%
+   5248  4001   270662.2451   145   270649.0038   270678.4019  1330117    0.01%
+   5270  3965   270657.6618   178   270649.0038   270678.4019  1323517    0.01%
+   5288  4044   270672.4946   207   270649.0038   270678.4019  1336043    0.01%
+   5328  4045   270662.1007   173   270649.0038   270678.4019  1341718    0.01%
+Elapsed time = 818.98 sec. (232099.88 ticks, tree = 2858.31 MB, solutions = 20)
+Nodefile size = 804.36 MB (489.46 MB after compression)
+   5330  3826   270665.6193   225   270649.0038   270678.4019  1304159    0.01%
+
+Performing restart 1
+
+Repeating presolve.
+Tried aggregator 1 time.
+MIP Presolve eliminated 30 rows and 26 columns.
+MIP Presolve modified 44802 coefficients.
+Reduced MIP has 124494 rows, 83654 columns, and 453100 nonzeros.
+Reduced MIP has 29191 binaries, 1179 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.51 sec. (361.27 ticks)
+Tried aggregator 1 time.
+Reduced MIP has 124494 rows, 83654 columns, and 453100 nonzeros.
+Reduced MIP has 29191 binaries, 1179 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.58 sec. (322.91 ticks)
+Represolve time = 17.71 sec. (3678.17 ticks)
+   5331     0   271913.5227   450   270649.0038     Cuts: 136  1434750    0.01%
+   5331     0   271740.6899   492   270649.0038     Cuts: 154  1441817    0.01%
+   5331     0   271479.2334   446   270649.0038     Cuts: 153  1448552    0.01%
+*  5331+    0                       270650.0038   270678.4019             0.01%
+   5331     0   271346.6162   383   270650.0038     Cuts: 175  1453325    0.01%
+   5331     0   271216.1297   435   270650.0038     Cuts: 142  1454873    0.01%
+   5331     0   271187.8555   543   270650.0038     Cuts: 143  1460452    0.01%
+   5331     0   271183.7058   487   270650.0038     Cuts: 143  1462991    0.01%
+   5331     0   271181.7331   635   270650.0038     Cuts: 142  1465888    0.01%
+   5331     0   271175.4922   558   270650.0038     Cuts: 134  1468224    0.01%
+*  5331+    0                       270651.0038   270678.4019             0.01%
+   5331     0        cutoff         270651.0038   270678.4019  1468224    0.01%
+   5331     0   271172.2003   622   270651.0038     Cuts: 132  1471229    0.01%
+   5331     0   271158.4066   578   270651.0038     Cuts: 103  1474717    0.01%
+   5331     0   271157.2915   677   270651.0038     Cuts: 101  1476975    0.01%
+*  5331+    0                       270652.0038   270678.4019             0.01%
+   5331     0        cutoff         270652.0038   270678.4019  1476975    0.01%
+
+GUB cover cuts applied:  3
+Clique cuts applied:  1
+Cover cuts applied:  2
+Implied bound cuts applied:  4
+Flow cuts applied:  221
+Mixed integer rounding cuts applied:  166
+Zero-half cuts applied:  16
+Lift and project cuts applied:  28
+
+Root node processing (before b&c):
+  Real time             =  195.86 sec. (124918.37 ticks)
+Parallel b&c, 32 threads:
+  Real time             = 1064.74 sec. (487379.00 ticks)
+  Sync time (average)   =  205.82 sec.
+  Wait time (average)   =    0.00 sec.
+                          ------------
+Total (root+branch&cut) = 1260.60 sec. (612297.37 ticks)
+Demanda total do estado:  313013
+Capacidade de atendimento = 270320
+Demanda provavelmente atendida = 270652.003842
+Demanda maxima possivel de atender = 276887
+
+1 mamografo(s) adquirido(s) e localizado(s) no municipio Cachoeiro de Itapemirim como MMU(s)
+-------------------------------------------------------------
+Aracruz tem 2 mamografos alocados e atende aos seguintes municipios: 
+Aracruz (7155/7155)
+Fundão (1650/1650)
+Ibiraçu (986/986)
+João Neiva (1438/1438)
+Santa Leopoldina (291/954)
+Santa Teresa (1996/1996)
+Taxa de utilizacao: 100.000000%
+Distancia total ate a sede: 177.694702
+Distancia media: 35.538940
+-------------------------------------------------------------
+Cachoeiro de Itapemirim tem 3 mamografos alocados e atende aos seguintes municipios: 
+Atílio Vivácqua (884/884)
+Cachoeiro de Itapemirim (16810/16810)
+Muqui (89/1263)
+Rio Novo do Sul (925/925)
+Vargem Alta (1566/1566)
+Taxa de utilizacao: 100.000000%
+Distancia total ate a sede: 113.032097
+Distancia media: 28.258024
+-------------------------------------------------------------
+Colatina tem 2 mamografos alocados e atende aos seguintes municipios: 
+Baixo Guandu (610/2540)
+Colatina (10763/10763)
+Marilândia (1129/1129)
+São Roque do Canaã (1014/1014)
+Taxa de utilizacao: 100.000000%
+Distancia total ate a sede: 106.622200
+Distancia media: 35.540733
+-------------------------------------------------------------
+Guarapari tem 2 mamografos alocados e atende aos seguintes municipios: 
+Anchieta (2234/2234)
+Guarapari (10447/10447)
+Piúma (835/1822)
+Taxa de utilizacao: 100.000000%
+Distancia total ate a sede: 60.386101
+Distancia media: 30.193050
+-------------------------------------------------------------
+Linhares tem 2 mamografos alocados e atende aos seguintes municipios: 
+Linhares (11612/11612)
+Rio Bananal (225/1432)
+Sooretama (1679/1679)
+Taxa de utilizacao: 100.000000%
+Distancia total ate a sede: 70.002304
+Distancia media: 35.001152
+-------------------------------------------------------------
+São Mateus tem 2 mamografos alocados e atende aos seguintes municipios: 
+Conceição da Barra (2091/2091)
+Jaguaré (1666/1999)
+São Mateus (9759/9759)
+Taxa de utilizacao: 100.000000%
+Distancia total ate a sede: 70.230400
+Distancia media: 35.115200
+-------------------------------------------------------------
+Serra tem 6 mamografos alocados e atende aos seguintes municipios: 
+Cariacica (2848/28642)
+Santa Leopoldina (663/954)
+Serra (37037/37037)
+Taxa de utilizacao: 100.000000%
+Distancia total ate a sede: 77.216797
+Distancia media: 38.608398
+-------------------------------------------------------------
+Vila Velha tem 7 mamografos alocados e atende aos seguintes municipios: 
+Cariacica (3726/28642)
+Viana (1699/5485)
+Vila Velha (41881/41881)
+Taxa de utilizacao: 100.000000%
+Distancia total ate a sede: 56.684299
+Distancia media: 28.342150
+-------------------------------------------------------------
+Vitória tem 8 mamografos alocados e atende aos seguintes municipios: 
+Cariacica (22068/28642)
+Vitória (31996/31996)
+Taxa de utilizacao: 100.000000%
+Distancia total ate a sede: 17.276501
+Distancia media: 17.276501
+
+
+
+Distância da rota realizada pela MMU 1 da sede de MMUs Cachoeiro de Itapemirim: 254.943300
+Distância da rota realizada pela MMU 2 da sede de MMUs Cachoeiro de Itapemirim: 235.636100
+Distância da rota realizada pela MMU 1 da sede de MMUs Colatina: 215.380400
+Distância da rota realizada pela MMU 1 da sede de MMUs Guarapari: 130.483000
+Distância da rota realizada pela MMU 1 da sede de MMUs Linhares: 367.737900
+Distância da rota realizada pela MMU 1 da sede de MMUs São Mateus: 188.146500
+Distância da rota realizada pela MMU 1 da sede de MMUs Vitória: 105.461000
+Distância total: 1497.788208
+
+
+============================================================
+ROTAS DAS MMUs (exames realizados pela MMU / demanda do municipio)
+============================================================
+A MMU 1 do municipio Cachoeiro de Itapemirim faz a seguinte rota:
+  Cachoeiro de Itapemirim (base)
+  Venda Nova do Imigrante (1723/1965)
+  Ibatiba (1866/1866)
+  Castelo (3140/3140)
+  Cachoeiro de Itapemirim (base)
+Distância: 254.94 km  |  Utilizacao: 99.57%
+------------------------------------------------------------
+A MMU 2 do municipio Cachoeiro de Itapemirim faz a seguinte rota:
+  Cachoeiro de Itapemirim (base)
+  Guaçuí (2002/2493)
+  Alegre (2516/2516)
+  Mimoso do Sul (2212/2212)
+  Cachoeiro de Itapemirim (base)
+Distância: 235.64 km  |  Utilizacao: 99.59%
+============================================================
+A MMU 1 do municipio Colatina faz a seguinte rota:
+  Colatina (base)
+  Baixo Guandu (1739/2540)
+  Itaguaçu (1272/1272)
+  Itarana (902/902)
+  Santa Maria de Jetibá (2814/2814)
+  Colatina (base)
+Distância: 215.38 km  |  Utilizacao: 99.54%
+============================================================
+A MMU 1 do municipio Guarapari faz a seguinte rota:
+  Guarapari (base)
+  Itapemirim (2579/2594)
+  Marataízes (3171/3171)
+  Piúma (987/1822)
+  Guarapari (base)
+Distância: 130.48 km  |  Utilizacao: 99.69%
+============================================================
+A MMU 1 do municipio Linhares faz a seguinte rota:
+  Linhares (base)
+  Vila Valério (1024/1024)
+  São Gabriel da Palha (2275/2885)
+  Barra de São Francisco (3422/3422)
+  Linhares (base)
+Distância: 367.74 km  |  Utilizacao: 99.45%
+============================================================
+A MMU 1 do municipio São Mateus faz a seguinte rota:
+  São Mateus (base)
+  Pinheiros (1675/1827)
+  Boa Esperança (1122/1122)
+  Nova Venécia (3936/3936)
+  São Mateus (base)
+Distância: 188.15 km  |  Utilizacao: 99.63%
+============================================================
+A MMU 1 do municipio Vitória faz a seguinte rota:
+  Vitória (base)
+  Marechal Floriano (1284/1284)
+  Domingos Martins (1668/2633)
+  Viana (3786/5485)
+  Vitória (base)
+Distância: 105.46 km  |  Utilizacao: 99.70%
+============================================================

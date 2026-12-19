@@ -1,0 +1,934 @@
+Version identifier: 20.1.0.0 | 2020-11-10 | 9bedb6d68
+CPXPARAM_Threads                                 1
+CPXPARAM_TimeLimit                               3600
+Tried aggregator 2 times.
+MIP Presolve eliminated 2287645 rows and 1505585 columns.
+MIP Presolve modified 540 coefficients.
+Aggregator did 10208 substitutions.
+Reduced MIP has 125737 rows, 164462 columns, and 664028 nonzeros.
+Reduced MIP has 81007 binaries, 6649 generals, 0 SOSs, and 0 indicators.
+Presolve time = 5.65 sec. (2334.32 ticks)
+Found incumbent of value 1036157.000000 after 8.76 sec. (3713.41 ticks)
+Probing fixed 44 vars, tightened 44 bounds.
+Probing time = 1.38 sec. (351.88 ticks)
+Tried aggregator 1 time.
+Detecting symmetries...
+MIP Presolve eliminated 92 rows and 95 columns.
+MIP Presolve modified 351 coefficients.
+Reduced MIP has 125645 rows, 164367 columns, and 663624 nonzeros.
+Reduced MIP has 80956 binaries, 6649 generals, 0 SOSs, and 0 indicators.
+Presolve time = 1.61 sec. (620.21 ticks)
+Probing time = 0.12 sec. (40.73 ticks)
+Clique table members: 46001.
+MIP emphasis: balance optimality and feasibility.
+MIP search method: dynamic search.
+Parallel mode: none, using 1 thread.
+Root relaxation solution time = 12.05 sec. (8300.43 ticks)
+
+        Nodes                                         Cuts/
+   Node  Left     Objective  IInf  Best Integer    Best Bound    ItCnt     Gap
+
+*     0+    0                      1036157.0000   4.03569e+07              --- 
+      0     0  2973208.2473   313  1036157.0000  2973208.2473    10602  186.95%
+      0     0  2969314.6438   424  1036157.0000     Cuts: 346    16028  186.57%
+      0     0  2962599.7193   575  1036157.0000     Cuts: 274    22757  185.92%
+      0     0  2962599.7193   690  1036157.0000     Cuts: 106    30477  185.92%
+      0     0  2962599.7193   316  1036157.0000       Cuts: 5    36690  185.92%
+      0     0  2962599.7193   380  1036157.0000      Cuts: 59    46019  185.92%
+Heuristic still looking.
+*     0+    0                      2936170.8816  2962599.7193             0.90%
+      0     0        cutoff        2936170.8816  2962599.7193    46019    0.90%
+      0     2  2962599.7193   228  2936170.8816  2962565.4140    46019    0.90%
+Elapsed time = 199.72 sec. (118433.59 ticks, tree = 0.01 MB, solutions = 2)
+      6     8  2962179.5757   218  2936170.8816  2962302.4706    46057    0.89%
+     10    12  2961957.6495   216  2936170.8816  2962302.4706    46100    0.89%
+     13    15  2961594.9359   348  2936170.8816  2962302.4706    64025    0.89%
+     15    17  2961395.3046   328  2936170.8816  2962302.4706    76332    0.89%
+     20    22  2961483.3257   275  2936170.8816  2962302.4706    82907    0.89%
+     21    23  2960898.5274   248  2936170.8816  2962302.4706    86998    0.89%
+     22    24  2961476.7414   291  2936170.8816  2962302.4706    88240    0.89%
+     25    27  2961205.7326   327  2936170.8816  2962302.4706    97660    0.89%
+     27    29  2961216.1544   282  2936170.8816  2962302.4706   102132    0.89%
+     30    32  2960941.4770   257  2936170.8816  2962302.4706   113259    0.89%
+Elapsed time = 289.57 sec. (173885.94 ticks, tree = 1.88 MB, solutions = 2)
+     36    38  2960929.7427   243  2936170.8816  2962302.4706   117793    0.89%
+     45    47  2960686.3637   207  2936170.8816  2962302.4706   119412    0.89%
+     55    57  2960647.5463   189  2936170.8816  2962302.4706   121142    0.89%
+     63    65  2959988.2563   189  2936170.8816  2962302.4706   122851    0.89%
+     66    68  2960530.7378   156  2936170.8816  2962302.4706   127906    0.89%
+     71    73  2960530.7378   134  2936170.8816  2962302.4706   130861    0.89%
+     74    76  2960530.7378   128  2936170.8816  2962302.4706   135888    0.89%
+     79    81  2960530.7378   125  2936170.8816  2962302.4706   139703    0.89%
+     82    84  2960530.7378   122  2936170.8816  2962302.4706   143352    0.89%
+     86    88  2960530.7378   122  2936170.8816  2962302.4706   153088    0.89%
+Elapsed time = 311.62 sec. (184748.40 ticks, tree = 5.80 MB, solutions = 2)
+     91    93  2960530.7378   123  2936170.8816  2962302.4706   157544    0.89%
+     98   100  2960530.7378   108  2936170.8816  2962302.4706   161185    0.89%
+    104   106  2960530.7378   108  2936170.8816  2962302.4706   164257    0.89%
+    108   110  2960530.7378   119  2936170.8816  2962302.4706   173704    0.89%
+    114   116  2960530.7378   102  2936170.8816  2962302.4706   178925    0.89%
+    118   120  2960530.7378   104  2936170.8816  2962302.4706   190023    0.89%
+    122   124  2960530.7378   103  2936170.8816  2962302.4706   194711    0.89%
+    127   129  2960530.7378   110  2936170.8816  2962302.4706   201715    0.89%
+    130   132  2960530.7378   134  2936170.8816  2962302.4706   206851    0.89%
+    135   137  2960530.7378    98  2936170.8816  2962302.4706   215788    0.89%
+Elapsed time = 336.37 sec. (196187.09 ticks, tree = 9.32 MB, solutions = 2)
+    138   140  2960530.7378   180  2936170.8816  2962302.4706   234359    0.89%
+    142   144  2960530.7378   118  2936170.8816  2962302.4706   252359    0.89%
+    148   150  2960530.7378    85  2936170.8816  2962302.4706   262609    0.89%
+    152   154  2960530.7378    85  2936170.8816  2962302.4706   269728    0.89%
+    156   158  2960530.7378    96  2936170.8816  2962302.4706   278186    0.89%
+    161   163  2960530.7378    94  2936170.8816  2962302.4706   282689    0.89%
+    166   166  2960530.7378    72  2936170.8816  2962302.4706   291935    0.89%
+    172   172  2960530.7378    68  2936170.8816  2962302.4706   304213    0.89%
+    177   177  2960530.7378    60  2936170.8816  2962302.4706   319387    0.89%
+    180   180  2960530.7378    80  2936170.8816  2962302.4706   325953    0.89%
+Elapsed time = 382.30 sec. (220671.11 ticks, tree = 12.41 MB, solutions = 2)
+    184   184  2960530.7378    60  2936170.8816  2962302.4706   339491    0.89%
+    190   190  2960530.7378    62  2936170.8816  2962302.4706   349452    0.89%
+    193   193  2960530.7378    57  2936170.8816  2962302.4706   362636    0.89%
+    200   198  2960530.7378    58  2936170.8816  2962302.4706   365273    0.89%
+    205   201  2960530.7378    70  2936170.8816  2962302.4706   375302    0.89%
+    209   205  2960530.7378    58  2936170.8816  2962302.4706   390766    0.89%
+    213   209  2960530.7378    60  2936170.8816  2962302.4706   404459    0.89%
+    219   215  2960530.7378    46  2936170.8816  2962302.4706   417843    0.89%
+    224   220  2960530.7378    58  2936170.8816  2962302.4706   428695    0.89%
+    229   225  2960530.7378    51  2936170.8816  2962302.4706   444533    0.89%
+Elapsed time = 407.09 sec. (232771.10 ticks, tree = 15.68 MB, solutions = 2)
+    236   232  2960530.7378    28  2936170.8816  2962302.4706   467443    0.89%
+    240   234  2960530.7378    28  2936170.8816  2962302.4706   476309    0.89%
+    246   240  2960530.7378    40  2936170.8816  2962302.4706   481761    0.89%
+    249   243  2960530.7378    33  2936170.8816  2962302.4706   490023    0.89%
+    254   248  2960530.7378    30  2936170.8816  2962302.4706   497222    0.89%
+    261   255  2960530.7378    34  2936170.8816  2962302.4706   505030    0.89%
+    264   258  2960530.7378    31  2936170.8816  2962302.4706   518780    0.89%
+    270   264  2960530.7378    34  2936170.8816  2962302.4706   522578    0.89%
+    273   267  2960530.7378    23  2936170.8816  2962302.4706   534754    0.89%
+    277   271  2960530.7378    22  2936170.8816  2962302.4706   544861    0.89%
+Elapsed time = 431.05 sec. (244317.99 ticks, tree = 19.14 MB, solutions = 2)
+    279   273  2960530.7378    21  2936170.8816  2962302.4706   559011    0.89%
+    280   274  2960530.7378    20  2936170.8816  2962302.4706   559102    0.89%
+    283   277  2960530.7378    21  2936170.8816  2962302.4706   573173    0.89%
+    289   283  2960530.7378    31  2936170.8816  2962302.4706   582774    0.89%
+    292   286  2960530.7378    34  2936170.8816  2962302.4706   602186    0.89%
+    297   291  2960530.7378    17  2936170.8816  2962302.4706   609859    0.89%
+    300   294  2960530.7378    15  2936170.8816  2962302.4706   612738    0.89%
+    305   299  2960530.7378     7  2936170.8816  2962302.4706   622898    0.89%
+    309   303  2960530.7378     7  2936170.8816  2962302.4706   636728    0.89%
+    314   308  2960530.7378    16  2936170.8816  2962302.4706   647516    0.89%
+Elapsed time = 480.33 sec. (270998.32 ticks, tree = 21.87 MB, solutions = 2)
+    319   312  2960530.7378    14  2936170.8816  2962302.4706   661710    0.89%
+    328   319  2960530.7378    14  2936170.8816  2962302.4706   668675    0.89%
+    332   323  2960530.7378    11  2936170.8816  2962302.4706   679120    0.89%
+    339   330  2960530.7378     8  2936170.8816  2962302.4706   685307    0.89%
+    344   335  2960530.7378    20  2936170.8816  2962302.4706   690250    0.89%
+    351   342  2960530.7378     6  2936170.8816  2962302.4706   693698    0.89%
+    358   349  2960530.7378    19  2936170.8816  2962302.4706   699946    0.89%
+    363   354  2960530.7378    13  2936170.8816  2962302.4706   705447    0.89%
+    368   359  2960530.7378    10  2936170.8816  2962302.4706   712384    0.89%
+    373   364  2960530.7378    22  2936170.8816  2962302.4706   716479    0.89%
+Elapsed time = 501.53 sec. (281804.87 ticks, tree = 25.97 MB, solutions = 2)
+    378   369  2960530.7378     7  2936170.8816  2962302.4706   720628    0.89%
+    384   373  2960530.7378    15  2936170.8816  2962302.4706   725044    0.89%
+    392   381  2960530.7378    31  2936170.8816  2962302.4706   732070    0.89%
+    399   388  2960530.7378    12  2936170.8816  2962302.4706   736039    0.89%
+    400   389  2960530.7378    14  2936170.8816  2962302.4706   736316    0.89%
+    405   394  2960530.7378    12  2936170.8816  2962302.4706   743395    0.89%
+    410   399  2960530.7378    15  2936170.8816  2962302.4706   750295    0.89%
+    416   405  2960530.7378    25  2936170.8816  2962302.4706   757586    0.89%
+    422   411  2960530.7378    27  2936170.8816  2962302.4706   762244    0.89%
+    430   419  2960530.7378    33  2936170.8816  2962302.4706   766613    0.89%
+Elapsed time = 523.36 sec. (296255.00 ticks, tree = 30.13 MB, solutions = 2)
+    437   426  2960530.7378    23  2936170.8816  2962302.4706   770658    0.89%
+    441   430  2960530.7378    25  2936170.8816  2962302.4706   777037    0.89%
+    446   435  2960530.7378    21  2936170.8816  2962302.4706   783738    0.89%
+    453   442  2960530.7378    20  2936170.8816  2962302.4706   788129    0.89%
+    459   448  2960530.7378    20  2936170.8816  2962302.4706   792613    0.89%
+    463   452  2960530.7378    18  2936170.8816  2962302.4706   798455    0.89%
+    468   457  2960530.7378    30  2936170.8816  2962302.4706   807109    0.89%
+    473   462  2960530.7378    29  2936170.8816  2962302.4706   811689    0.89%
+    477   466  2960530.7378    35  2936170.8816  2962302.4706   819737    0.89%
+    480   469  2960530.7378    25  2936170.8816  2962302.4706   821104    0.89%
+Elapsed time = 548.51 sec. (310185.68 ticks, tree = 33.95 MB, solutions = 2)
+
+Performing restart 1
+
+Repeating presolve.
+Tried aggregator 1 time.
+MIP Presolve eliminated 584 rows and 790 columns.
+MIP Presolve modified 124551 coefficients.
+Reduced MIP has 125061 rows, 163577 columns, and 619723 nonzeros.
+Reduced MIP has 80561 binaries, 6649 generals, 0 SOSs, and 0 indicators.
+Presolve time = 1.43 sec. (669.41 ticks)
+Tried aggregator 1 time.
+Reduced MIP has 125061 rows, 163577 columns, and 619723 nonzeros.
+Reduced MIP has 80561 binaries, 6649 generals, 0 SOSs, and 0 indicators.
+Presolve time = 1.38 sec. (646.80 ticks)
+Represolve time = 6.40 sec. (2254.27 ticks)
+    481     0  2962309.3057   237  2936170.8816      Cuts: 77   847974    0.89%
+    481     0  2962073.5094   269  2936170.8816     Cuts: 138   859488    0.88%
+    481     0  2961994.4696   362  2936170.8816     Cuts: 131   882948    0.88%
+*   481+    0                      2949325.4444  2961994.4696             0.43%
+*   481+    0                      2952353.8901  2961994.4696             0.33%
+*   481+    0                      2952784.0303  2961994.4696             0.31%
+    481     0        cutoff        2952784.0303  2961994.4696   882948    0.31%
+    481     0  2961880.4119   418  2952784.0303     Cuts: 154   949517    0.31%
+    481     0  2961806.0031   508  2952784.0303     Cuts: 154   994897    0.31%
+    481     0  2961749.7850   409  2952784.0303     Cuts: 166  1077601    0.30%
+*   481+    0                      2956173.8097  2961749.7850             0.19%
+*   481+    0                      2957075.9564  2961749.7850             0.16%
+*   481+    0                      2957131.9787  2961749.7850             0.16%
+    481     0        cutoff        2957131.9787  2961749.7850  1077601    0.16%
+    481     0  2961724.4514   428  2957131.9787     Cuts: 127  1172428    0.16%
+    481     0  2961650.6425   286  2957131.9787     Cuts: 144  1235583    0.15%
+    481     0  2961609.7049   311  2957131.9787     Cuts: 105  1251442    0.15%
+*   481+    0                      2957387.4932  2961609.7049             0.14%
+    481     0        cutoff        2957387.4932  2961609.7049  1251442    0.14%
+    481     0  2961594.3284   346  2957387.4932     Cuts: 134  1276354    0.14%
+    481     0  2961552.2100   316  2957387.4932     Cuts: 115  1299929    0.14%
+    481     0  2961495.1614   347  2957387.4932      Cuts: 99  1324283    0.14%
+*   481+    0                      2959801.8891  2961495.1614             0.06%
+*   481+    0                      2959814.3497  2961495.1614             0.06%
+*   481+    0                      2960228.5953  2961495.1614             0.04%
+*   481+    0                      2960496.0708  2961495.1614             0.03%
+*   481+    0                      2960497.8422  2961495.1614             0.03%
+*   481+    0                      2960499.0378  2961495.1614             0.03%
+*   481+    0                      2960500.3218  2961495.1614             0.03%
+
+Clique cuts applied:  19
+Cover cuts applied:  1
+Implied bound cuts applied:  327
+Flow cuts applied:  396
+Mixed integer rounding cuts applied:  593
+Zero-half cuts applied:  2
+Gomory fractional cuts applied:  4
+
+Root node processing (before b&c):
+  Real time             =  194.21 sec. (116142.90 ticks)
+Sequential b&c:
+  Real time             = 3406.28 sec. (1584541.95 ticks)
+                          ------------
+Total (root+branch&cut) = 3600.48 sec. (1700684.85 ticks)
+
+Demanda total do estado:  3787297
+Demanda atendida = 2973520
+Demanda atendida pelos mamografos fixos = 2939730
+Demanda atendida pelas MMUs = 33790
+-------------------------------------------------------------
+Americana tem 4 mamografos alocados e atende as seguintes cidades: 
+Americana(21470/21470)
+Santa Bárbara d'Oeste(5562/17232)
+Taxa de utilizacao: 100%
+Distancia total ate a sede: 10
+Distancia media: 10
+-------------------------------------------------------------
+Amparo tem 1 mamografos alocados e atende as seguintes cidades: 
+Amparo(6355/6355)
+Monte Alegre do Sul(403/720)
+Taxa de utilizacao: 100%
+Distancia total ate a sede: 15
+Distancia media: 15
+-------------------------------------------------------------
+Andradina tem 1 mamografos alocados e atende as seguintes cidades: 
+Andradina(5203/5203)
+Castilho(1555/1673)
+Taxa de utilizacao: 100%
+Distancia total ate a sede: 19
+Distancia media: 19
+-------------------------------------------------------------
+Araçatuba tem 3 mamografos alocados e atende as seguintes cidades: 
+Araçatuba(18276/18276)
+Birigui(1998/11013)
+Taxa de utilizacao: 100%
+Distancia total ate a sede: 16
+Distancia media: 16
+-------------------------------------------------------------
+Araraquara tem 4 mamografos alocados e atende as seguintes cidades: 
+Américo Brasiliense(2835/2835)
+Araraquara(20987/20987)
+Ibaté(2407/2407)
+Rincão(180/788)
+Santa Lúcia(623/623)
+Taxa de utilizacao: 100%
+Distancia total ate a sede: 93
+Distancia media: 23
+-------------------------------------------------------------
+Araras tem 2 mamografos alocados e atende as seguintes cidades: 
+Araras(11368/11368)
+Cordeirópolis(1111/1819)
+Leme(1037/7731)
+Taxa de utilizacao: 100%
+Distancia total ate a sede: 43
+Distancia media: 22
+-------------------------------------------------------------
+Artur Nogueira tem 1 mamografos alocados e atende as seguintes cidades: 
+Artur Nogueira(4144/4144)
+Cosmópolis(2614/5051)
+Taxa de utilizacao: 100%
+Distancia total ate a sede: 11
+Distancia media: 11
+-------------------------------------------------------------
+Assis tem 2 mamografos alocados e atende as seguintes cidades: 
+Assis(9218/9218)
+Cândido Mota(2774/2774)
+Maracaí(129/1204)
+Platina(261/261)
+Tarumã(1134/1134)
+Taxa de utilizacao: 100%
+Distancia total ate a sede: 87
+Distancia media: 22
+-------------------------------------------------------------
+Atibaia tem 2 mamografos alocados e atende as seguintes cidades: 
+Atibaia(12377/12377)
+Bom Jesus dos Perdões(1139/1873)
+Taxa de utilizacao: 100%
+Distancia total ate a sede: 14
+Distancia media: 14
+-------------------------------------------------------------
+Barra Bonita tem 1 mamografos alocados e atende as seguintes cidades: 
+Barra Bonita(3451/3451)
+Igaraçu do Tietê(2045/2045)
+Macatuba(197/1382)
+Mineiros do Tietê(1065/1065)
+Taxa de utilizacao: 100%
+Distancia total ate a sede: 38
+Distancia media: 13
+-------------------------------------------------------------
+Barueri tem 4 mamografos alocados e atende as seguintes cidades: 
+Barueri(21241/21241)
+Carapicuíba(997/30232)
+Jandira(4794/9152)
+Taxa de utilizacao: 100%
+Distancia total ate a sede: 14
+Distancia media: 7
+-------------------------------------------------------------
+Batatais tem 1 mamografos alocados e atende as seguintes cidades: 
+Batatais(5216/5216)
+Brodowski(1542/1999)
+Taxa de utilizacao: 100%
+Distancia total ate a sede: 13
+Distancia media: 13
+-------------------------------------------------------------
+Bauru tem 5 mamografos alocados e atende as seguintes cidades: 
+Bauru(32928/32928)
+Piratininga(862/1200)
+Taxa de utilizacao: 100%
+Distancia total ate a sede: 12
+Distancia media: 12
+-------------------------------------------------------------
+Boituva tem 1 mamografos alocados e atende as seguintes cidades: 
+Boituva(4438/4438)
+Iperó(2320/2346)
+Taxa de utilizacao: 100%
+Distancia total ate a sede: 8
+Distancia media: 8
+-------------------------------------------------------------
+Botucatu tem 2 mamografos alocados e atende as seguintes cidades: 
+Botucatu(12165/12165)
+São Manuel(1351/3394)
+Taxa de utilizacao: 100%
+Distancia total ate a sede: 25
+Distancia media: 25
+-------------------------------------------------------------
+Cajamar tem 1 mamografos alocados e atende as seguintes cidades: 
+Caieiras(1621/7996)
+Cajamar(5137/5137)
+Taxa de utilizacao: 100%
+Distancia total ate a sede: 22
+Distancia media: 22
+-------------------------------------------------------------
+Campinas tem 16 mamografos alocados e atende as seguintes cidades: 
+Campinas(103068/103068)
+Valinhos(5060/11651)
+Taxa de utilizacao: 100%
+Distancia total ate a sede: 11
+Distancia media: 11
+-------------------------------------------------------------
+Capivari tem 1 mamografos alocados e atende as seguintes cidades: 
+Capivari(4120/4120)
+Mombuca(267/267)
+Rafard(716/716)
+Rio das Pedras(1655/2440)
+Taxa de utilizacao: 100%
+Distancia total ate a sede: 37
+Distancia media: 12
+-------------------------------------------------------------
+Catanduva tem 2 mamografos alocados e atende as seguintes cidades: 
+Catanduva(11014/11014)
+Catiguá(645/645)
+Elisiário(263/263)
+Novais(240/251)
+Pindorama(1354/1354)
+Taxa de utilizacao: 100%
+Distancia total ate a sede: 61
+Distancia media: 15
+-------------------------------------------------------------
+Cerquilho tem 1 mamografos alocados e atende as seguintes cidades: 
+Cerquilho(4027/4027)
+Tietê(2731/3253)
+Taxa de utilizacao: 100%
+Distancia total ate a sede: 9
+Distancia media: 9
+-------------------------------------------------------------
+Cotia tem 3 mamografos alocados e atende as seguintes cidades: 
+Cotia(19295/19295)
+Vargem Grande Paulista(979/4182)
+Taxa de utilizacao: 100%
+Distancia total ate a sede: 13
+Distancia media: 13
+-------------------------------------------------------------
+Cubatão tem 2 mamografos alocados e atende as seguintes cidades: 
+Cubatão(9544/9544)
+São Vicente(3972/30390)
+Taxa de utilizacao: 100%
+Distancia total ate a sede: 14
+Distancia media: 14
+-------------------------------------------------------------
+Diadema tem 5 mamografos alocados e atende as seguintes cidades: 
+Diadema(33352/33352)
+São Caetano do Sul(438/16485)
+Taxa de utilizacao: 100%
+Distancia total ate a sede: 12
+Distancia media: 12
+-------------------------------------------------------------
+Embu das Artes tem 3 mamografos alocados e atende as seguintes cidades: 
+Carapicuíba(245/30232)
+Embu das Artes(20029/20029)
+Taxa de utilizacao: 100%
+Distancia total ate a sede: 20
+Distancia media: 20
+-------------------------------------------------------------
+Fernandópolis tem 1 mamografos alocados e atende as seguintes cidades: 
+Fernandópolis(6526/6526)
+Meridiano(6/354)
+Pedranópolis(226/226)
+Taxa de utilizacao: 100%
+Distancia total ate a sede: 32
+Distancia media: 16
+-------------------------------------------------------------
+Ferraz de Vasconcelos tem 3 mamografos alocados e atende as seguintes cidades: 
+Ferraz de Vasconcelos(14211/14211)
+Poá(6063/9411)
+Taxa de utilizacao: 100%
+Distancia total ate a sede: 3
+Distancia media: 3
+-------------------------------------------------------------
+Franca tem 5 mamografos alocados e atende as seguintes cidades: 
+Cristais Paulista(668/668)
+Franca(29110/29110)
+Itirapuã(457/457)
+Patrocínio Paulista(1115/1115)
+Pedregulho(1053/1232)
+Restinga(523/523)
+Ribeirão Corrente(310/310)
+São José da Bela Vista(554/554)
+Taxa de utilizacao: 100%
+Distancia total ate a sede: 177
+Distancia media: 25
+-------------------------------------------------------------
+Francisco Morato tem 2 mamografos alocados e atende as seguintes cidades: 
+Caieiras(1544/7996)
+Francisco Morato(11972/11972)
+Taxa de utilizacao: 100%
+Distancia total ate a sede: 12
+Distancia media: 12
+-------------------------------------------------------------
+Franco da Rocha tem 2 mamografos alocados e atende as seguintes cidades: 
+Caieiras(2973/7996)
+Franco da Rocha(10543/10543)
+Taxa de utilizacao: 100%
+Distancia total ate a sede: 7
+Distancia media: 7
+-------------------------------------------------------------
+Guaratinguetá tem 2 mamografos alocados e atende as seguintes cidades: 
+Aparecida(2497/3214)
+Guaratinguetá(11019/11019)
+Taxa de utilizacao: 100%
+Distancia total ate a sede: 9
+Distancia media: 9
+-------------------------------------------------------------
+Guarujá tem 4 mamografos alocados e atende as seguintes cidades: 
+Guarujá(25337/25337)
+São Vicente(1695/30390)
+Taxa de utilizacao: 100%
+Distancia total ate a sede: 18
+Distancia media: 18
+-------------------------------------------------------------
+Guarulhos tem 16 mamografos alocados e atende as seguintes cidades: 
+Guarulhos(106060/106060)
+Mairiporã(2068/7895)
+Taxa de utilizacao: 100%
+Distancia total ate a sede: 25
+Distancia media: 25
+-------------------------------------------------------------
+Hortolândia tem 3 mamografos alocados e atende as seguintes cidades: 
+Hortolândia(17050/17050)
+Paulínia(3224/8390)
+Taxa de utilizacao: 100%
+Distancia total ate a sede: 16
+Distancia media: 16
+-------------------------------------------------------------
+Ibiúna tem 1 mamografos alocados e atende as seguintes cidades: 
+Alumínio(726/1308)
+Ibiúna(6032/6032)
+Taxa de utilizacao: 100%
+Distancia total ate a sede: 25
+Distancia media: 25
+-------------------------------------------------------------
+Indaiatuba tem 3 mamografos alocados e atende as seguintes cidades: 
+Indaiatuba(20127/20127)
+Salto(147/10087)
+Taxa de utilizacao: 100%
+Distancia total ate a sede: 20
+Distancia media: 20
+-------------------------------------------------------------
+Itapecerica da Serra tem 2 mamografos alocados e atende as seguintes cidades: 
+Embu-Guaçu(1201/5217)
+Itapecerica da Serra(12315/12315)
+Taxa de utilizacao: 100%
+Distancia total ate a sede: 17
+Distancia media: 17
+-------------------------------------------------------------
+Itapetininga tem 2 mamografos alocados e atende as seguintes cidades: 
+Alambari(429/429)
+Guareí(18/881)
+Itapetininga(12317/12317)
+Sarapuí(752/752)
+Taxa de utilizacao: 100%
+Distancia total ate a sede: 94
+Distancia media: 31
+-------------------------------------------------------------
+Itapevi tem 3 mamografos alocados e atende as seguintes cidades: 
+Itapevi(15916/15916)
+Jandira(4358/9152)
+Taxa de utilizacao: 100%
+Distancia total ate a sede: 9
+Distancia media: 9
+-------------------------------------------------------------
+Itapira tem 1 mamografos alocados e atende as seguintes cidades: 
+Itapira(6610/6610)
+Mogi Mirim(148/8231)
+Taxa de utilizacao: 100%
+Distancia total ate a sede: 17
+Distancia media: 17
+-------------------------------------------------------------
+Itaquaquecetuba tem 4 mamografos alocados e atende as seguintes cidades: 
+Arujá(1261/7148)
+Itaquaquecetuba(25771/25771)
+Taxa de utilizacao: 100%
+Distancia total ate a sede: 13
+Distancia media: 13
+-------------------------------------------------------------
+Itu tem 3 mamografos alocados e atende as seguintes cidades: 
+Itu(14035/14035)
+Salto(6239/10087)
+Taxa de utilizacao: 100%
+Distancia total ate a sede: 9
+Distancia media: 9
+-------------------------------------------------------------
+Jaboticabal tem 1 mamografos alocados e atende as seguintes cidades: 
+Jaboticabal(6705/6705)
+Monte Alto(53/4534)
+Taxa de utilizacao: 100%
+Distancia total ate a sede: 20
+Distancia media: 20
+-------------------------------------------------------------
+Jacareí tem 3 mamografos alocados e atende as seguintes cidades: 
+Jacareí(19918/19918)
+Santa Branca(356/1267)
+Taxa de utilizacao: 100%
+Distancia total ate a sede: 17
+Distancia media: 17
+-------------------------------------------------------------
+Jaguariúna tem 1 mamografos alocados e atende as seguintes cidades: 
+Holambra(1233/1233)
+Jaguariúna(4535/4535)
+Pedreira(990/3948)
+Taxa de utilizacao: 100%
+Distancia total ate a sede: 27
+Distancia media: 13
+-------------------------------------------------------------
+Jales tem 1 mamografos alocados e atende as seguintes cidades: 
+Estrela d'Oeste(734/734)
+Jales(4780/4780)
+Santa Salete(139/139)
+São Francisco(121/258)
+Urânia(828/828)
+Vitória Brasil(156/156)
+Taxa de utilizacao: 100%
+Distancia total ate a sede: 87
+Distancia media: 17
+-------------------------------------------------------------
+Jaú tem 2 mamografos alocados e atende as seguintes cidades: 
+Bocaina(930/930)
+Itapuí(37/1051)
+Jaú(12549/12549)
+Taxa de utilizacao: 100%
+Distancia total ate a sede: 46
+Distancia media: 23
+-------------------------------------------------------------
+Jundiaí tem 6 mamografos alocados e atende as seguintes cidades: 
+Campo Limpo Paulista(1336/6797)
+Jundiaí(36222/36222)
+Louveira(2990/2990)
+Taxa de utilizacao: 100%
+Distancia total ate a sede: 29
+Distancia media: 14
+-------------------------------------------------------------
+Lençóis Paulista tem 1 mamografos alocados e atende as seguintes cidades: 
+Areiópolis(169/736)
+Lençóis Paulista(5404/5404)
+Macatuba(1185/1382)
+Taxa de utilizacao: 100%
+Distancia total ate a sede: 39
+Distancia media: 19
+-------------------------------------------------------------
+Limeira tem 4 mamografos alocados e atende as seguintes cidades: 
+Iracemápolis(742/1873)
+Limeira(26290/26290)
+Taxa de utilizacao: 100%
+Distancia total ate a sede: 15
+Distancia media: 15
+-------------------------------------------------------------
+Mauá tem 6 mamografos alocados e atende as seguintes cidades: 
+Mauá(36843/36843)
+Rio Grande da Serra(1058/3682)
+São Caetano do Sul(2647/16485)
+Taxa de utilizacao: 100%
+Distancia total ate a sede: 28
+Distancia media: 14
+-------------------------------------------------------------
+Mirassol tem 1 mamografos alocados e atende as seguintes cidades: 
+Bálsamo(856/856)
+Jaci(545/545)
+Mirassol(5350/5350)
+Neves Paulista(7/877)
+Taxa de utilizacao: 100%
+Distancia total ate a sede: 44
+Distancia media: 15
+-------------------------------------------------------------
+Mococa tem 1 mamografos alocados e atende as seguintes cidades: 
+Mococa(5957/5957)
+São José do Rio Pardo(801/4964)
+Taxa de utilizacao: 100%
+Distancia total ate a sede: 23
+Distancia media: 23
+-------------------------------------------------------------
+Mogi das Cruzes tem 6 mamografos alocados e atende as seguintes cidades: 
+Arujá(2274/7148)
+Biritiba Mirim(2419/2419)
+Mogi das Cruzes(35855/35855)
+Taxa de utilizacao: 100%
+Distancia total ate a sede: 45
+Distancia media: 22
+-------------------------------------------------------------
+Mogi Guaçu tem 2 mamografos alocados e atende as seguintes cidades: 
+Mogi Guaçu(12716/12716)
+Mogi Mirim(800/8231)
+Taxa de utilizacao: 100%
+Distancia total ate a sede: 10
+Distancia media: 10
+-------------------------------------------------------------
+Osasco tem 11 mamografos alocados e atende as seguintes cidades: 
+Carapicuíba(17042/30232)
+Osasco(57296/57296)
+Taxa de utilizacao: 100%
+Distancia total ate a sede: 7
+Distancia media: 7
+-------------------------------------------------------------
+Penápolis tem 1 mamografos alocados e atende as seguintes cidades: 
+Alto Alegre(297/349)
+Avanhandava(794/794)
+Penápolis(5667/5667)
+Taxa de utilizacao: 100%
+Distancia total ate a sede: 39
+Distancia media: 19
+-------------------------------------------------------------
+Peruíbe tem 1 mamografos alocados e atende as seguintes cidades: 
+Itariri(622/1145)
+Peruíbe(6136/6136)
+Taxa de utilizacao: 100%
+Distancia total ate a sede: 20
+Distancia media: 20
+-------------------------------------------------------------
+Piracicaba tem 5 mamografos alocados e atende as seguintes cidades: 
+Piracicaba(33589/33589)
+Saltinho(201/708)
+Taxa de utilizacao: 100%
+Distancia total ate a sede: 15
+Distancia media: 15
+-------------------------------------------------------------
+Pirassununga tem 1 mamografos alocados e atende as seguintes cidades: 
+Pirassununga(6639/6639)
+Porto Ferreira(119/4603)
+Taxa de utilizacao: 100%
+Distancia total ate a sede: 22
+Distancia media: 22
+-------------------------------------------------------------
+Praia Grande tem 5 mamografos alocados e atende as seguintes cidades: 
+Praia Grande(28290/28290)
+São Vicente(5500/30390)
+Taxa de utilizacao: 100%
+Distancia total ate a sede: 8
+Distancia media: 8
+-------------------------------------------------------------
+Presidente Prudente tem 4 mamografos alocados e atende as seguintes cidades: 
+Álvares Machado(2178/2178)
+Pirapozinho(2073/2377)
+Presidente Prudente(20997/20997)
+Regente Feijó(1784/1784)
+Taxa de utilizacao: 100%
+Distancia total ate a sede: 57
+Distancia media: 19
+-------------------------------------------------------------
+Ribeirão Pires tem 2 mamografos alocados e atende as seguintes cidades: 
+Ribeirão Pires(10892/10892)
+Rio Grande da Serra(2624/3682)
+Taxa de utilizacao: 100%
+Distancia total ate a sede: 7
+Distancia media: 7
+-------------------------------------------------------------
+Ribeirão Preto tem 9 mamografos alocados e atende as seguintes cidades: 
+Dumont(691/691)
+Ribeirão Preto(58856/58856)
+Sertãozinho(1275/9683)
+Taxa de utilizacao: 100%
+Distancia total ate a sede: 44
+Distancia media: 22
+-------------------------------------------------------------
+Rio Claro tem 3 mamografos alocados e atende as seguintes cidades: 
+Cordeirópolis(708/1819)
+Ipeúna(486/486)
+Rio Claro(17412/17412)
+Santa Gertrudes(1668/1668)
+Taxa de utilizacao: 100%
+Distancia total ate a sede: 51
+Distancia media: 17
+-------------------------------------------------------------
+Santa Isabel tem 1 mamografos alocados e atende as seguintes cidades: 
+Arujá(2123/7148)
+Santa Isabel(4635/4635)
+Taxa de utilizacao: 100%
+Distancia total ate a sede: 16
+Distancia media: 16
+-------------------------------------------------------------
+Santana de Parnaíba tem 2 mamografos alocados e atende as seguintes cidades: 
+Carapicuíba(1242/30232)
+Pirapora do Bom Jesus(1263/1263)
+Santana de Parnaíba(11011/11011)
+Taxa de utilizacao: 100%
+Distancia total ate a sede: 30
+Distancia media: 15
+-------------------------------------------------------------
+Santo André tem 10 mamografos alocados e atende as seguintes cidades: 
+Santo André(64290/64290)
+São Caetano do Sul(3290/16485)
+Taxa de utilizacao: 100%
+Distancia total ate a sede: 8
+Distancia media: 8
+-------------------------------------------------------------
+Santos tem 7 mamografos alocados e atende as seguintes cidades: 
+Santos(43830/43830)
+São Vicente(3476/30390)
+Taxa de utilizacao: 100%
+Distancia total ate a sede: 8
+Distancia media: 8
+-------------------------------------------------------------
+São Bernardo do Campo tem 11 mamografos alocados e atende as seguintes cidades: 
+São Bernardo do Campo(71754/71754)
+São Caetano do Sul(2584/16485)
+Taxa de utilizacao: 100%
+Distancia total ate a sede: 13
+Distancia media: 13
+-------------------------------------------------------------
+São José do Rio Preto tem 7 mamografos alocados e atende as seguintes cidades: 
+Bady Bassitt(1528/1528)
+Cedral(803/803)
+Guapiaçu(1587/1764)
+Ipiguá(487/487)
+Mirassolândia(414/414)
+Nova Aliança(254/578)
+São José do Rio Preto(42233/42233)
+Taxa de utilizacao: 100%
+Distancia total ate a sede: 128
+Distancia media: 21
+-------------------------------------------------------------
+São José dos Campos tem 9 mamografos alocados e atende as seguintes cidades: 
+Caçapava(978/7702)
+São José dos Campos(59844/59844)
+Taxa de utilizacao: 100%
+Distancia total ate a sede: 23
+Distancia media: 23
+-------------------------------------------------------------
+São Paulo tem 154 mamografos alocados e atende as seguintes cidades: 
+São Caetano do Sul(4575/16485)
+São Paulo(1036157/1036157)
+Taxa de utilizacao: 100%
+Distancia total ate a sede: 15
+Distancia media: 15
+-------------------------------------------------------------
+São Roque tem 2 mamografos alocados e atende as seguintes cidades: 
+Alumínio(582/1308)
+Araçariguama(1117/1433)
+Mairinque(3791/3791)
+São Roque(8026/8026)
+Taxa de utilizacao: 100%
+Distancia total ate a sede: 38
+Distancia media: 13
+-------------------------------------------------------------
+São Sebastião tem 1 mamografos alocados e atende as seguintes cidades: 
+Ilhabela(341/2491)
+São Sebastião(6417/6417)
+Taxa de utilizacao: 100%
+Distancia total ate a sede: 12
+Distancia media: 12
+-------------------------------------------------------------
+Sorocaba tem 9 mamografos alocados e atende as seguintes cidades: 
+Sorocaba(56104/56104)
+Votorantim(4718/9315)
+Taxa de utilizacao: 100%
+Distancia total ate a sede: 7
+Distancia media: 7
+-------------------------------------------------------------
+Sumaré tem 4 mamografos alocados e atende as seguintes cidades: 
+Monte Mor(3/4337)
+Nova Odessa(5028/5028)
+Santa Bárbara d'Oeste(761/17232)
+Sumaré(21240/21240)
+Taxa de utilizacao: 100%
+Distancia total ate a sede: 42
+Distancia media: 14
+-------------------------------------------------------------
+Suzano tem 4 mamografos alocados e atende as seguintes cidades: 
+Arujá(417/7148)
+Poá(3348/9411)
+Suzano(23267/23267)
+Taxa de utilizacao: 100%
+Distancia total ate a sede: 29
+Distancia media: 14
+-------------------------------------------------------------
+Taboão da Serra tem 4 mamografos alocados e atende as seguintes cidades: 
+Carapicuíba(4256/30232)
+Taboão da Serra(22776/22776)
+Taxa de utilizacao: 100%
+Distancia total ate a sede: 18
+Distancia media: 18
+-------------------------------------------------------------
+Taubaté tem 4 mamografos alocados e atende as seguintes cidades: 
+Taubaté(25937/25937)
+Tremembé(1095/3525)
+Taxa de utilizacao: 100%
+Distancia total ate a sede: 7
+Distancia media: 7
+-------------------------------------------------------------
+Tupã tem 1 mamografos alocados e atende as seguintes cidades: 
+Herculândia(716/768)
+Tupã(6042/6042)
+Taxa de utilizacao: 100%
+Distancia total ate a sede: 17
+Distancia media: 17
+-------------------------------------------------------------
+Várzea Paulista tem 2 mamografos alocados e atende as seguintes cidades: 
+Campo Limpo Paulista(4412/6797)
+Várzea Paulista(9104/9104)
+Taxa de utilizacao: 100%
+Distancia total ate a sede: 5
+Distancia media: 5
+-------------------------------------------------------------
+Vinhedo tem 1 mamografos alocados e atende as seguintes cidades: 
+Valinhos(275/11651)
+Vinhedo(6483/6483)
+Taxa de utilizacao: 100%
+Distancia total ate a sede: 8
+Distancia media: 8
+
+
+A carreta da cidade Campinas faz a seguinte rota: 
+
+Guararapes(1936/2974)
+Pacaembu(103/1022)
+Piacatu(47/468)
+Avaí(431/431)
+Ubarana(44/439)
+Uchoa(87/870)
+Ariranha(146/727)
+Dourado(78/780)
+Viradouro(147/1470)
+Novo Horizonte(3367/3367)
+Barrinha(205/2046)
+Monte Azul Paulista(167/1664)
+Taxa de utilizacao da MMU: 100%
+Distancia da rota da MMU: 1352
+-------------------------------------------
+A carreta da cidade Ribeirão Preto faz a seguinte rota: 
+
+Votuporanga(6758/8774)
+Taxa de utilizacao da MMU: 100%
+Distancia da rota da MMU: 0
+-------------------------------------------
+A carreta da cidade São José do Rio Preto faz a seguinte rota: 
+
+São Lourenço da Serra(994/1292)
+Monte Mor(434/4337)
+Torre de Pedra(20/196)
+Santa Cruz do Rio Pardo(2103/3960)
+Tejupá(32/319)
+Timburi(25/246)
+Itaporanga(127/1266)
+Taquarituba(186/1858)
+Piraju(2699/2699)
+Ubirajara(37/365)
+Chavantes(101/1004)
+Taxa de utilizacao da MMU: 100%
+Distancia da rota da MMU: 956
+-------------------------------------------
+A carreta da cidade São Paulo faz a seguinte rota: 
+
+São João de Iracema(19/181)
+Nipoã(43/321)
+Nova Castilho(108/108)
+Santa Rita d'Oeste(25/248)
+Lourdes(21/209)
+Flórida Paulista(94/937)
+Nova Independência(216/238)
+Monte Castelo(40/393)
+Suzanápolis(33/324)
+Valentim Gentil(108/1075)
+Mesópolis(16/160)
+Nova Luzitânia(30/292)
+Guapiaçu(177/1764)
+União Paulista(12/116)
+Brejo Alegre(23/224)
+Monções(22/220)
+Auriflama(133/1326)
+Zacarias(24/233)
+Glicério(39/381)
+Guaraçaí(78/773)
+General Salgado(103/1021)
+Lins(914/6777)
+Itaju(24/240)
+Manduri(80/791)
+Ribeirão do Sul(40/395)
+Oscar Bressane(28/274)
+Tarabai(59/588)
+Dracena(4249/4249)
+Taxa de utilizacao da MMU: 100%
+Distancia da rota da MMU: 3149
+-------------------------------------------
+A carreta da cidade Sorocaba faz a seguinte rota: 
+
+Santo Antônio do Jardim(52/511)
+Aguaí(482/2656)
+Jarinu(2272/2272)
+Saltinho(71/708)
+Vargem Grande Paulista(419/4182)
+Nazaré Paulista(154/1535)
+Pinhalzinho(136/1358)
+Carapicuíba(3024/30232)
+Capela do Alto(148/1477)
+Taxa de utilizacao da MMU: 100%
+Distancia da rota da MMU: 927
+-------------------------------------------
+
+
+Distancia total das rotas: 6384

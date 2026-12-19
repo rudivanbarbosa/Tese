@@ -1,0 +1,211 @@
+Version identifier: 20.1.0.0 | 2020-11-10 | 9bedb6d68
+CPXPARAM_Threads                                 1
+CPXPARAM_TimeLimit                               3600
+Tried aggregator 2 times.
+MIP Presolve eliminated 24255 rows and 14596 columns.
+MIP Presolve modified 291 coefficients.
+Aggregator did 477 substitutions.
+Reduced MIP has 4186 rows, 5405 columns, and 21850 nonzeros.
+Reduced MIP has 3072 binaries, 113 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.09 sec. (50.66 ticks)
+Found incumbent of value 193499.751953 after 0.17 sec. (98.71 ticks)
+Probing time = 0.03 sec. (11.89 ticks)
+Tried aggregator 1 time.
+Detecting symmetries...
+MIP Presolve eliminated 6 rows and 3 columns.
+MIP Presolve modified 69 coefficients.
+Reduced MIP has 4180 rows, 5402 columns, and 21833 nonzeros.
+Reduced MIP has 3069 binaries, 113 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.04 sec. (20.21 ticks)
+Probing time = 0.01 sec. (4.47 ticks)
+Clique table members: 14706.
+MIP emphasis: balance optimality and feasibility.
+MIP search method: dynamic search.
+Parallel mode: none, using 1 thread.
+Root relaxation solution time = 0.15 sec. (107.14 ticks)
+
+        Nodes                                         Cuts/
+   Node  Left     Objective  IInf  Best Integer    Best Bound    ItCnt     Gap
+
+*     0+    0                       193499.7520  1195417.1023           517.79%
+      0     0   268743.4704   155   193499.7520   268743.4704     1566   38.89%
+      0     0   261972.9701    78   193499.7520      Cuts: 54     2859   35.39%
+      0     0   261402.7060   147   193499.7520      Cuts: 46     4747   35.09%
+      0     0   261290.1656   192   193499.7520      Cuts: 66     6558   35.03%
+*     0+    0                       259735.5179   261290.1656             0.60%
+*     0+    0                       260317.5179   261290.1656             0.37%
+      0     0        cutoff         260317.5179   261290.1656     6558    0.37%
+      0     0   261052.6323   224   260317.5179      Cuts: 75     7608    0.28%
+      0     0   260902.3168   187   260317.5179      Cuts: 78     9071    0.22%
+      0     0   260734.6323   177   260317.5179      Cuts: 71    10504    0.16%
+*     0+    0                       260466.2225   260734.6323             0.10%
+      0     0        cutoff         260466.2225   260734.6323    10504    0.10%
+      0     0   260670.5453   169   260466.2225      Cuts: 49    11396    0.08%
+      0     0   260641.5773   170   260466.2225      Cuts: 62    12303    0.07%
+      0     0   260596.6584   173   260466.2225      Cuts: 54    14287    0.05%
+      0     0   260575.5086   185   260466.2225      Cuts: 71    16394    0.04%
+      0     0   260571.1506    68   260466.2225       Cuts: 6    16840    0.04%
+      0     0   260569.4851    97   260466.2225      Cuts: 20    17531    0.04%
+      0     2   260569.4851    63   260466.2225   260567.7485    17531    0.04%
+Elapsed time = 7.29 sec. (5049.55 ticks, tree = 0.01 MB, solutions = 4)
+
+Clique cuts applied:  5
+Implied bound cuts applied:  125
+Flow cuts applied:  99
+Mixed integer rounding cuts applied:  49
+Zero-half cuts applied:  5
+Gomory fractional cuts applied:  6
+
+Root node processing (before b&c):
+  Real time             =    7.24 sec. (5025.08 ticks)
+Sequential b&c:
+  Real time             =    0.06 sec. (31.43 ticks)
+                          ------------
+Total (root+branch&cut) =    7.30 sec. (5056.50 ticks)
+
+Demanda total do estado:  313013
+Demanda provavelmente atendida = 260466
+Demanda maxima possivel de atender = 269164
+Demanda atendida pelos mamografos fixos = 219918
+Demanda atendida pelas MMUs = 40548
+-------------------------------------------------------------
+Cachoeiro de Itapemirim tem 3 mamografos alocados e atende as seguintes cidades: 
+Atílio Vivácqua(884)
+Cachoeiro de Itapemirim(16810)
+Rio Novo do Sul(925)
+Vargem Alta(1566)
+Taxa de utilizacao: 100%
+Distancia total ate a sede: 78
+Distancia media: 26
+-------------------------------------------------------------
+Colatina tem 2 mamografos alocados e atende as seguintes cidades: 
+Colatina(10763)
+João Neiva(1438)
+Marilândia(1129)
+Taxa de utilizacao: 99%
+Distancia total ate a sede: 86
+Distancia media: 43
+-------------------------------------------------------------
+Guarapari tem 2 mamografos alocados e atende as seguintes cidades: 
+Guarapari(10447)
+Iconha(1183)
+Piúma(1822)
+Taxa de utilizacao: 100%
+Distancia total ate a sede: 85
+Distancia media: 42
+-------------------------------------------------------------
+Linhares tem 2 mamografos alocados e atende as seguintes cidades: 
+Linhares(11612)
+Sooretama(1679)
+Taxa de utilizacao: 98%
+Distancia total ate a sede: 24
+Distancia media: 24
+-------------------------------------------------------------
+São Mateus tem 2 mamografos alocados e atende as seguintes cidades: 
+Jaguaré(1999)
+Pedro Canário(1670)
+São Mateus(9759)
+Taxa de utilizacao: 99%
+Distancia total ate a sede: 93
+Distancia media: 46
+-------------------------------------------------------------
+Serra tem 7 mamografos alocados e atende as seguintes cidades: 
+Aracruz(7155)
+Ibiraçu(986)
+Santa Teresa(1996)
+Serra(37037)
+Taxa de utilizacao: 100%
+Distancia total ate a sede: 147
+Distancia media: 49
+-------------------------------------------------------------
+Vila Velha tem 7 mamografos alocados e atende as seguintes cidades: 
+Domingos Martins(2633)
+Fundão(1650)
+Santa Leopoldina(954)
+Vila Velha(41881)
+Taxa de utilizacao: 100%
+Distancia total ate a sede: 168
+Distancia media: 56
+-------------------------------------------------------------
+Vitória tem 9 mamografos alocados e atende as seguintes cidades: 
+Cariacica(28642)
+Vitória(31996)
+Taxa de utilizacao: 100%
+Distancia total ate a sede: 17
+Distancia media: 17
+
+
+A carreta da cidade Cachoeiro de Itapemirim faz a seguinte rota: 
+
+Ponto Belo(63/623)
+Conceição da Barra(1816/2091)
+Pinheiros(1827/1827)
+Águia Branca(712/712)
+Alto Rio Novo(64/636)
+São Domingos do Norte(650/650)
+Vila Valério(103/1024)
+Itaguaçu(340/1272)
+Conceição do Castelo(959/959)
+Anchieta(224/2234)
+Taxa de utilizacao da MMU: 100%
+Distancia da rota da MMU: 913
+-------------------------------------------
+A carreta da cidade Colatina faz a seguinte rota: 
+
+São Gabriel da Palha(2885/2885)
+Nova Venécia(394/3936)
+Vila Pavão(66/659)
+Barra de São Francisco(1481/3422)
+Montanha(145/1445)
+Ecoporanga(1787/1787)
+Taxa de utilizacao da MMU: 100%
+Distancia da rota da MMU: 356
+-------------------------------------------
+A carreta da cidade Guarapari faz a seguinte rota: 
+
+Ibitirama(608/608)
+Iúna(1863/2111)
+Laranja da Terra(964/964)
+Guaçuí(2493/2493)
+Bom Jesus do Norte(830/830)
+Taxa de utilizacao da MMU: 100%
+Distancia da rota da MMU: 372
+-------------------------------------------
+A carreta da cidade Linhares faz a seguinte rota: 
+
+Boa Esperança(1122/1122)
+Mucurici(440/440)
+Água Doce do Norte(84/836)
+Pancas(1500/1665)
+Baixo Guandu(254/2540)
+Ibatiba(187/1866)
+Marataízes(3171/3171)
+Taxa de utilizacao da MMU: 100%
+Distancia da rota da MMU: 681
+-------------------------------------------
+A carreta da cidade São Mateus faz a seguinte rota: 
+
+Brejetuba(752/752)
+São José do Calçado(900/900)
+Irupi(933/933)
+Dores do Rio Preto(487/487)
+Venda Nova do Imigrante(268/1965)
+Itarana(902/902)
+Alegre(2516/2516)
+Taxa de utilizacao da MMU: 100%
+Distancia da rota da MMU: 750
+-------------------------------------------
+A carreta da cidade Vitória faz a seguinte rota: 
+
+Governador Lindenberg(920/920)
+Santa Maria de Jetibá(282/2814)
+Castelo(3140/3140)
+Presidente Kennedy(844/844)
+Mimoso do Sul(1250/2212)
+Divino de São Lourenço(322/322)
+Taxa de utilizacao da MMU: 100%
+Distancia da rota da MMU: 490
+-------------------------------------------
+
+
+Distancia total das rotas: 3562

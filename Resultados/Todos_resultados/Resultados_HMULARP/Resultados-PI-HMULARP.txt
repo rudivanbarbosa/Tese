@@ -1,0 +1,349 @@
+Barras tem 1 mamografos fixos e atende os municipios:
+
+Barras (2884/2884) 
+Boa Hora (386/386) 
+Boqueirão do Piauí (409/433) 
+Taxa de utilizacao 54.4392%
+
+-------------------------------------------------
+Campo Maior tem 2 mamografos fixos e atende os municipios:
+
+Boqueirão do Piauí (24/433) 
+Cabeceiras do Piauí (728/728) 
+Campo Maior (3800/3800) 
+Cocal de Telha (184/362) 
+Coivaras (268/268) 
+Jatobá do Piauí (348/348) 
+José de Freitas (1371/2517) 
+Nossa Senhora de Nazaré (383/383) 
+Taxa de utilizacao 52.5747%
+
+-------------------------------------------------
+Cocal tem 1 mamografos fixos e atende os municipios:
+
+Buriti dos Lopes (1148/1213) 
+Caraúbas do Piauí (318/318) 
+Caxingó (263/263) 
+Cocal (1597/1597) 
+Cocal dos Alves (401/401) 
+Taxa de utilizacao 55.1495%
+
+-------------------------------------------------
+Esperantina tem 2 mamografos fixos e atende os municipios:
+
+Batalha (1766/1766) 
+Campo Largo do Piauí (345/345) 
+Esperantina (2609/2609) 
+Joaquim Pires (838/838) 
+Matias Olímpio (621/621) 
+Morro do Chapéu do Piauí (407/407) 
+Nossa Senhora dos Remédios (486/486) 
+São João do Arraial (449/449) 
+Taxa de utilizacao 55.6452%
+
+-------------------------------------------------
+Floriano tem 1 mamografos fixos e atende os municipios:
+
+Floriano (4519/4519) 
+Francisco Ayres (363/363) 
+Nazaré do Piauí (547/547) 
+Taxa de utilizacao 80.3344%
+
+-------------------------------------------------
+Fronteiras tem 1 mamografos fixos e atende os municipios:
+
+Alagoinha do Piauí (590/590) 
+Caldeirão Grande do Piauí (367/367) 
+Fronteiras (849/849) 
+Marcolândia (509/509) 
+Pio IX (1227/1227) 
+São Julião (493/493) 
+Taxa de utilizacao 59.707%
+
+-------------------------------------------------
+Jaicós tem 2 mamografos fixos e atende os municipios:
+
+Alegrete do Piauí (345/345) 
+Belém do Piauí (238/238) 
+Campo Grande do Piauí (428/428) 
+Francisco Macedo (209/209) 
+Francisco Santos (676/676) 
+Itainópolis (1032/1032) 
+Jaicós (1306/1306) 
+Massapê do Piauí (446/446) 
+Monsenhor Hipólito (604/604) 
+Padre Marcos (587/587) 
+Patos do Piauí (473/473) 
+Santo Antônio de Lisboa (163/492) 
+Vera Mendes (252/252) 
+Vila Nova do Piauí (251/251) 
+Taxa de utilizacao 51.8645%
+
+-------------------------------------------------
+Miguel Alves tem 1 mamografos fixos e atende os municipios:
+
+Miguel Alves (1864/1864) 
+Porto (658/658) 
+União (2819/2819) 
+Taxa de utilizacao 79.0323%
+
+-------------------------------------------------
+Parnaíba tem 3 mamografos fixos e atende os municipios:
+
+Bom Princípio do Piauí (326/326) 
+Buriti dos Lopes (65/1213) 
+Ilha Grande (567/567) 
+Luís Correia (1789/1789) 
+Parnaíba (11095/11095) 
+Taxa de utilizacao 68.2746%
+
+-------------------------------------------------
+Picos tem 2 mamografos fixos e atende os municipios:
+
+Aroeiras do Itaim (191/191) 
+Bocaina (364/364) 
+Geminiano (394/394) 
+Picos (5779/5779) 
+Santana do Piauí (59/361) 
+Santo Antônio de Lisboa (329/492) 
+São João da Canabrava (361/361) 
+São José do Piauí (554/554) 
+São Luis do Piauí (198/198) 
+Sussuapara (526/526) 
+Taxa de utilizacao 64.7751%
+
+-------------------------------------------------
+Piripiri tem 2 mamografos fixos e atende os municipios:
+
+Brasileira (557/557) 
+Capitão de Campos (768/768) 
+Cocal de Telha (178/362) 
+Lagoa de São Francisco (433/433) 
+Pedro II (2860/2860) 
+Piracuruca (2009/2009) 
+Piripiri (4822/4822) 
+Taxa de utilizacao 86.024%
+
+-------------------------------------------------
+Rio Grande do Piauí tem 1 mamografos fixos e atende os municipios:
+
+Canto do Buriti (1529/1529) 
+Flores do Piauí (314/314) 
+Itaueira (807/807) 
+Pajeú do Piauí (286/286) 
+Pavussu (266/266) 
+Ribeira do Piauí (288/288) 
+Rio Grande do Piauí (484/484) 
+Taxa de utilizacao 58.8044%
+
+-------------------------------------------------
+Santa Cruz do Piauí tem 1 mamografos fixos e atende os municipios:
+
+Dom Expedito Lopes (549/549) 
+Oeiras (2684/2684) 
+Paquetá (295/295) 
+Santa Cruz do Piauí (494/494) 
+Santana do Piauí (302/361) 
+Santo Inácio do Piauí (316/316) 
+São João da Varjota (300/300) 
+Wall Ferraz (333/333) 
+Taxa de utilizacao 78.026%
+
+-------------------------------------------------
+São Miguel do Tapuio tem 1 mamografos fixos e atende os municipios:
+
+Assunção do Piauí (475/475) 
+Buriti dos Montes (507/507) 
+Castelo do Piauí (1514/1514) 
+São Miguel do Tapuio (1268/1268) 
+Taxa de utilizacao 55.697%
+
+-------------------------------------------------
+São Pedro do Piauí tem 2 mamografos fixos e atende os municipios:
+
+Agricolândia (400/400) 
+Água Branca (1193/1193) 
+Amarante (1260/1260) 
+Angical do Piauí (606/606) 
+Barro Duro (518/518) 
+Hugo Napoleão (274/274) 
+Jardim do Mulato (344/344) 
+Lagoinha do Piauí (208/208) 
+Miguel Leão (80/80) 
+Monsenhor Gil (755/755) 
+Olho D'Água do Piauí (168/168) 
+Passagem Franca do Piauí (256/256) 
+Regeneração (1274/1274) 
+Santo Antônio dos Milagres (138/138) 
+São Gonçalo do Piauí (343/343) 
+São Pedro do Piauí (955/955) 
+Taxa de utilizacao 64.9009%
+
+-------------------------------------------------
+São Raimundo Nonato tem 1 mamografos fixos e atende os municipios:
+
+Anísio de Abreu (584/584) 
+Bonfim do Piauí (397/397) 
+Coronel José Dias (330/330) 
+Dirceu Arcoverde (509/509) 
+São Braz do Piauí (305/305) 
+São Lourenço do Piauí (347/347) 
+São Raimundo Nonato (2231/2231) 
+Várzea Branca (303/303) 
+Taxa de utilizacao 74.0752%
+
+-------------------------------------------------
+Teresina tem 11 mamografos fixos e atende os municipios:
+
+Altos (2880/2880) 
+Demerval Lobão (986/986) 
+José de Freitas (1146/2517) 
+Lagoa do Piauí (256/256) 
+Nazária (574/574) 
+Pau D'Arco do Piauí (272/272) 
+Teresina (68224/68224) 
+Taxa de utilizacao 100%
+
+-------------------------------------------------
+Valença do Piauí tem 2 mamografos fixos e atende os municipios:
+
+Aroazes (452/452) 
+Barra D'Alcântara (292/292) 
+Elesbão Veloso (1169/1169) 
+Inhuma (1147/1147) 
+Ipiranga do Piauí (741/741) 
+Lagoa do Sítio (387/387) 
+Novo Oriente do Piauí (518/518) 
+Pimenteiras (863/863) 
+Valença do Piauí (1814/1814) 
+Taxa de utilizacao 54.6241%
+
+-------------------------------------------------
+
+Cobertura possivel 220376 exames
+
+
+
+Cobertura provavel de 206986.851346 exames
+
+Distância da rota realizada pela MMU 1 da sede de MMUs Floriano: 1082.111600
+Distância da rota realizada pela MMU 1 da sede de MMUs Miguel Alves: 1357.610900
+Distância da rota realizada pela MMU 1 da sede de MMUs Parnaíba: 1760.214800
+Distância da rota realizada pela MMU 1 da sede de MMUs Picos: 1042.344100
+Distância da rota realizada pela MMU 1 da sede de MMUs São Raimundo Nonato: 1144.880900
+Distância da rota realizada pela MMU 1 da sede de MMUs Teresina: 276.652500
+Distância total: 6663.814800
+
+
+============================================================
+ROTAS DAS MMUs (exames realizados pela MMU / demanda do municipio)
+============================================================
+A MMU 1 do municipio Floriano faz a seguinte rota:
+  Floriano (base)
+  Canavieira (257/257)
+  Manoel Emídio (347/347)
+  Colônia do Gurguéia (390/390)
+  Alvorada do Gurguéia (295/295)
+  Cristino Castro (642/642)
+  Palmeira do Piauí (316/316)
+  Eliseu Martins (339/339)
+  Bertolínia (367/367)
+  Sebastião Leal (261/261)
+  Landri Sales (395/395)
+  Porto Alegre do Piauí (156/156)
+  Antônio Almeida (231/231)
+  Uruçuí (1211/1211)
+  Marcos Parente (335/335)
+  Guadalupe (683/683)
+  Jerumenha (331/331)
+  Floriano (base)
+Distância: 1082.11 km  |  Utilizacao: 99.01% (capacidade efetiva: 6621.86)
+============================================================
+A MMU 1 do municipio Miguel Alves faz a seguinte rota:
+  Miguel Alves (base)
+  Luzilândia (1653/1653)
+  Murici dos Portelas (496/496)
+  Madeiro (434/434)
+  Joca Marques (274/274)
+  São José do Divino (350/350)
+  Lagoa Alegre (485/485)
+  Beneditinos (724/724)
+  Santa Cruz dos Milagres (304/304)
+  São Miguel da Baixa Grande (193/193)
+  Juazeiro do Piauí (342/342)
+  Novo Santo Antônio (251/251)
+  Alto Longá (1107/1107)
+  Miguel Alves (base)
+Distância: 1357.61 km  |  Utilizacao: 99.90% (capacidade efetiva: 6619.49)
+============================================================
+A MMU 1 do municipio Parnaíba faz a seguinte rota:
+  Parnaíba (base)
+  Milton Brandão (464/464)
+  São João da Serra (522/522)
+  Prata do Piauí (232/232)
+  Francinópolis (408/408)
+  Várzea Grande (366/366)
+  Arraial (358/358)
+  Cajazeiras do Piauí (214/214)
+  Santa Rosa do Piauí (393/393)
+  Floresta do Piauí (211/211)
+  Campinas do Piauí (421/421)
+  Colônia do Piauí (556/556)
+  Tanque do Piauí (204/204)
+  São Félix do Piauí (247/247)
+  Sigefredo Pacheco (733/733)
+  Domingos Mourão (275/275)
+  São João da Fronteira (362/362)
+  Cajueiro da Praia (451/451)
+  Parnaíba (base)
+Distância: 1760.21 km  |  Utilizacao: 97.63% (capacidade efetiva: 6572.65)
+============================================================
+A MMU 1 do municipio Picos faz a seguinte rota:
+  Picos (base)
+  Simplício Mendes (890/890)
+  Nova Santa Rita (267/267)
+  João Costa (198/198)
+  São João do Piauí (1377/1377)
+  Pedro Laurentino (152/152)
+  São Miguel do Fidalgo (179/179)
+  São Francisco do Piauí (466/466)
+  São José do Peixe (299/299)
+  Socorro do Piauí (332/332)
+  Paes Landim (307/307)
+  Bela Vista do Piauí (271/271)
+  São Francisco de Assis do Piauí (365/365)
+  Campo Alegre do Fidalgo (302/302)
+  Capitão Gervásio Oliveira (229/229)
+  Conceição do Canindé (341/341)
+  Isaías Coelho (546/546)
+  Picos (base)
+Distância: 1042.34 km  |  Utilizacao: 98.44% (capacidade efetiva: 6624.51)
+============================================================
+A MMU 1 do municipio São Raimundo Nonato faz a seguinte rota:
+  São Raimundo Nonato (base)
+  Avelino Lopes (775/775)
+  Curimatá (682/682)
+  Júlio Borges (334/334)
+  Parnaguá (551/551)
+  Cristalândia do Piauí (488/488)
+  São Gonçalo do Gurguéia (190/190)
+  Corrente (1527/1527)
+  Riacho Frio (231/231)
+  Morro Cabeça no Tempo (253/253)
+  Guaribas (246/246)
+  Caracol (596/596)
+  Jurema (285/285)
+  Fartura do Piauí (347/347)
+  São Raimundo Nonato (base)
+Distância: 1144.88 km  |  Utilizacao: 98.12% (capacidade efetiva: 6629.67)
+============================================================
+A MMU 1 do municipio Teresina faz a seguinte rota:
+  Teresina (base)
+  Palmeirais (928/928)
+  Curralinhos (254/254)
+  Teresina (base)
+Distância: 276.65 km  |  Utilizacao: 17.56% (capacidade efetiva: 6731.56)
+============================================================
+
+SOLUCAO VIAVEL: todas as restricoes foram satisfeitas.
+

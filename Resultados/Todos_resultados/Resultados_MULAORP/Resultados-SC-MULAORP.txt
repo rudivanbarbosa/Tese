@@ -1,0 +1,611 @@
+Version identifier: 20.1.0.0 | 2020-11-10 | 9bedb6d68
+CPXPARAM_Threads                                 1
+CPXPARAM_TimeLimit                               3600
+Found incumbent of value 24645.000000 after 0.07 sec. (36.99 ticks)
+Tried aggregator 2 times.
+MIP Presolve eliminated 372656 rows and 218470 columns.
+MIP Presolve modified 238 coefficients.
+Aggregator did 1400 substitutions.
+Reduced MIP has 35364 rows, 46250 columns, and 187264 nonzeros.
+Reduced MIP has 25148 binaries, 144 generals, 0 SOSs, and 0 indicators.
+Presolve time = 1.00 sec. (437.14 ticks)
+Probing fixed 752 vars, tightened 752 bounds.
+Probing time = 1.94 sec. (729.08 ticks)
+Tried aggregator 1 time.
+Detecting symmetries...
+MIP Presolve eliminated 1165 rows and 1523 columns.
+MIP Presolve modified 329 coefficients.
+Reduced MIP has 34199 rows, 44727 columns, and 181059 nonzeros.
+Reduced MIP has 24378 binaries, 143 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.40 sec. (188.57 ticks)
+Probing time = 0.05 sec. (14.44 ticks)
+Clique table members: 122916.
+MIP emphasis: balance optimality and feasibility.
+MIP search method: dynamic search.
+Parallel mode: none, using 1 thread.
+Root relaxation solution time = 1.98 sec. (1336.80 ticks)
+
+        Nodes                                         Cuts/
+   Node  Left     Objective  IInf  Best Integer    Best Bound    ItCnt     Gap
+
+*     0+    0                        24645.0000  5817182.0000              --- 
+      0     0   584380.0000   600    24645.0000   584380.0000     9501     --- 
+      0     0   584380.0000   102    24645.0000      Cuts: 62    10802     --- 
+      0     0   584380.0000   168    24645.0000      Cuts: 78    12498     --- 
+      0     0   584380.0000    29    24645.0000       Cuts: 3    12504     --- 
+*     0+    0                       584380.0000   584380.0000             0.00%
+      0     0        cutoff         584380.0000   584380.0000    12504    0.00%
+      0     0        cutoff         584380.0000   584380.0000    12504    0.00%
+Elapsed time = 15.30 sec. (8583.55 ticks, tree = 0.01 MB, solutions = 2)
+
+Implied bound cuts applied:  23
+Flow cuts applied:  23
+Mixed integer rounding cuts applied:  35
+Zero-half cuts applied:  1
+Gomory fractional cuts applied:  9
+
+Root node processing (before b&c):
+  Real time             =   15.32 sec. (8594.05 ticks)
+Sequential b&c:
+  Real time             =    0.00 sec. (0.00 ticks)
+                          ------------
+Total (root+branch&cut) =   15.32 sec. (8594.05 ticks)
+Demanda total do estado:  584380
+Demanda atendida = 584380
+Demanda atendida pelos mamografos fixos = 554376
+Demanda atendida pelas MMUs = 30004
+-------------------------------------------------------------
+Abelardo Luz tem 1 mamografos alocados e atende as seguintes cidades: 
+Abelardo Luz(1303)
+Ipuaçu(438)
+Xanxerê(4078)
+Taxa de utilizacao: 86%
+Distancia total ate a sede: 59
+Distancia media: 29
+-------------------------------------------------------------
+Armazém tem 1 mamografos alocados e atende as seguintes cidades: 
+Armazém(688)
+Grão-Pará(525)
+Laguna(4208)
+Rio Fortuna(414)
+Santa Rosa de Lima(180)
+São Bonifácio(257)
+Taxa de utilizacao: 93%
+Distancia total ate a sede: 220
+Distancia media: 44
+-------------------------------------------------------------
+Bom Jardim da Serra tem 1 mamografos alocados e atende as seguintes cidades: 
+Bom Jardim da Serra(355)
+Orleans(1895)
+São Joaquim(2179)
+Taxa de utilizacao: 66%
+Distancia total ate a sede: 94
+Distancia media: 47
+-------------------------------------------------------------
+Brusque tem 3 mamografos alocados e atende as seguintes cidades: 
+Brusque(10247)
+Penha(2870)
+São João Batista(2244)
+Taxa de utilizacao: 76%
+Distancia total ate a sede: 82
+Distancia media: 41
+-------------------------------------------------------------
+Caçador tem 1 mamografos alocados e atende as seguintes cidades: 
+Caçador(5884)
+Calmon(191)
+Macieira(138)
+Timbó Grande(461)
+Taxa de utilizacao: 99%
+Distancia total ate a sede: 130
+Distancia media: 43
+-------------------------------------------------------------
+Camboriú tem 3 mamografos alocados e atende as seguintes cidades: 
+Barra Velha(2606)
+Camboriú(5528)
+Itapema(6000)
+Balneário Piçarras(1968)
+Taxa de utilizacao: 79%
+Distancia total ate a sede: 103
+Distancia media: 34
+-------------------------------------------------------------
+Campo Alegre tem 2 mamografos alocados e atende as seguintes cidades: 
+Campo Alegre(975)
+São Bento do Sul(6770)
+Schroeder(1445)
+Taxa de utilizacao: 68%
+Distancia total ate a sede: 59
+Distancia media: 30
+-------------------------------------------------------------
+Campos Novos tem 2 mamografos alocados e atende as seguintes cidades: 
+Brunópolis(204)
+Campos Novos(2841)
+Herval d'Oeste(1920)
+Ibiam(188)
+Iomerê(270)
+Pinheiro Preto(312)
+Tangará(660)
+Vargem(194)
+Zortéa(267)
+Taxa de utilizacao: 51%
+Distancia total ate a sede: 348
+Distancia media: 43
+-------------------------------------------------------------
+Canelinha tem 4 mamografos alocados e atende as seguintes cidades: 
+Balneário Camboriú(13516)
+Bombinhas(1635)
+Canelinha(890)
+Guabiruba(1798)
+Major Gercino(246)
+Porto Belo(1902)
+Tijucas(2962)
+Taxa de utilizacao: 85%
+Distancia total ate a sede: 209
+Distancia media: 35
+-------------------------------------------------------------
+Canoinhas tem 1 mamografos alocados e atende as seguintes cidades: 
+Bela Vista do Toldo(438)
+Canoinhas(4360)
+Papanduva(1422)
+Taxa de utilizacao: 92%
+Distancia total ate a sede: 61
+Distancia media: 31
+-------------------------------------------------------------
+Capinzal tem 1 mamografos alocados e atende as seguintes cidades: 
+Alto Bela Vista(194)
+Capinzal(1888)
+Celso Ramos(230)
+Erval Velho(408)
+Luzerna(571)
+Presidente Castello Branco(169)
+Taxa de utilizacao: 51%
+Distancia total ate a sede: 228
+Distancia media: 46
+-------------------------------------------------------------
+Catanduvas tem 1 mamografos alocados e atende as seguintes cidades: 
+Catanduvas(856)
+Ibicaré(288)
+Joaçaba(2593)
+Salto Veloso(390)
+Taxa de utilizacao: 61%
+Distancia total ate a sede: 115
+Distancia media: 38
+-------------------------------------------------------------
+Concórdia tem 2 mamografos alocados e atende as seguintes cidades: 
+Concórdia(6565)
+Ipira(422)
+Itá(553)
+Taxa de utilizacao: 56%
+Distancia total ate a sede: 90
+Distancia media: 45
+-------------------------------------------------------------
+Cunha Porã tem 1 mamografos alocados e atende as seguintes cidades: 
+Águas de Chapecó(496)
+Águas Frias(202)
+Cunha Porã(1001)
+Cunhataí(171)
+Flor do Sertão(141)
+Maravilha(2142)
+Saudades(792)
+Taxa de utilizacao: 73%
+Distancia total ate a sede: 197
+Distancia media: 33
+-------------------------------------------------------------
+Descanso tem 1 mamografos alocados e atende as seguintes cidades: 
+Descanso(771)
+Princesa(219)
+São Miguel do Oeste(3582)
+Taxa de utilizacao: 68%
+Distancia total ate a sede: 69
+Distancia media: 34
+-------------------------------------------------------------
+Faxinal dos Guedes tem 1 mamografos alocados e atende as seguintes cidades: 
+Arvoredo(185)
+Bom Jesus(221)
+Coronel Freitas(892)
+Entre Rios(213)
+Faxinal dos Guedes(798)
+Marema(168)
+Xavantina(360)
+Xaxim(2377)
+Taxa de utilizacao: 77%
+Distancia total ate a sede: 322
+Distancia media: 46
+-------------------------------------------------------------
+Florianópolis tem 8 mamografos alocados e atende as seguintes cidades: 
+Águas Mornas(553)
+Florianópolis(45271)
+Santo Amaro da Imperatriz(1967)
+Taxa de utilizacao: 88%
+Distancia total ate a sede: 72
+Distancia media: 36
+-------------------------------------------------------------
+Forquilhinha tem 3 mamografos alocados e atende as seguintes cidades: 
+Balneário Arroio do Silva(1297)
+Cocal do Sul(1612)
+Ermo(170)
+Forquilhinha(1937)
+Içara(4615)
+Maracajá(585)
+Morro Grande(227)
+Siderópolis(1253)
+Treviso(345)
+Treze de Maio(613)
+Turvo(1084)
+Urussanga(2017)
+Taxa de utilizacao: 78%
+Distancia total ate a sede: 355
+Distancia media: 32
+-------------------------------------------------------------
+Fraiburgo tem 2 mamografos alocados e atende as seguintes cidades: 
+Curitibanos(3131)
+Fraiburgo(2761)
+Frei Rogério(177)
+Monte Carlo(708)
+Videira(4137)
+Taxa de utilizacao: 81%
+Distancia total ate a sede: 136
+Distancia media: 34
+-------------------------------------------------------------
+Imaruí tem 2 mamografos alocados e atende as seguintes cidades: 
+Garopaba(2077)
+Imaruí(954)
+Imbituba(4096)
+Paulo Lopes(628)
+São Martinho(262)
+Taxa de utilizacao: 59%
+Distancia total ate a sede: 173
+Distancia media: 43
+-------------------------------------------------------------
+Imbuia tem 2 mamografos alocados e atende as seguintes cidades: 
+Agronômica(417)
+Alfredo Wagner(802)
+Aurora(452)
+Chapadão do Lageado(213)
+Imbuia(478)
+Presidente Nereu(190)
+Rio do Sul(5670)
+Taxa de utilizacao: 61%
+Distancia total ate a sede: 262
+Distancia media: 44
+-------------------------------------------------------------
+Indaial tem 2 mamografos alocados e atende as seguintes cidades: 
+Apiúna(802)
+Benedito Novo(894)
+Ilhota(1011)
+Indaial(5106)
+Luiz Alves(851)
+Taxa de utilizacao: 64%
+Distancia total ate a sede: 158
+Distancia media: 40
+-------------------------------------------------------------
+Ipumirim tem 1 mamografos alocados e atende as seguintes cidades: 
+Arabutã(362)
+Ipumirim(638)
+Irani(797)
+Passos Maia(326)
+Seara(1511)
+Vargeão(275)
+Taxa de utilizacao: 58%
+Distancia total ate a sede: 169
+Distancia media: 34
+-------------------------------------------------------------
+Itaiópolis tem 1 mamografos alocados e atende as seguintes cidades: 
+Itaiópolis(1492)
+Mafra(4655)
+Monte Castelo(593)
+Taxa de utilizacao: 100%
+Distancia total ate a sede: 86
+Distancia media: 43
+-------------------------------------------------------------
+Itajaí tem 4 mamografos alocados e atende as seguintes cidades: 
+Itajaí(16273)
+Navegantes(6068)
+São João do Itaperiú(245)
+Taxa de utilizacao: 84%
+Distancia total ate a sede: 52
+Distancia media: 26
+-------------------------------------------------------------
+Itapiranga tem 1 mamografos alocados e atende as seguintes cidades: 
+Belmonte(215)
+Itapiranga(1272)
+Mondaí(849)
+Santa Helena(201)
+São João do Oeste(609)
+Tunápolis(405)
+Taxa de utilizacao: 53%
+Distancia total ate a sede: 207
+Distancia media: 41
+-------------------------------------------------------------
+Itapoá tem 2 mamografos alocados e atende as seguintes cidades: 
+Garuva(1278)
+Itapoá(2279)
+São Francisco do Sul(4448)
+Taxa de utilizacao: 59%
+Distancia total ate a sede: 69
+Distancia media: 34
+-------------------------------------------------------------
+Ituporanga tem 1 mamografos alocados e atende as seguintes cidades: 
+Agrolândia(785)
+Atalanta(282)
+Ibirama(1457)
+Ituporanga(1919)
+Laurentino(592)
+Rio do Oeste(614)
+Taxa de utilizacao: 84%
+Distancia total ate a sede: 187
+Distancia media: 37
+-------------------------------------------------------------
+Jacinto Machado tem 2 mamografos alocados e atende as seguintes cidades: 
+Araranguá(5534)
+Jacinto Machado(897)
+Passo de Torres(768)
+São João do Sul(625)
+Taxa de utilizacao: 58%
+Distancia total ate a sede: 123
+Distancia media: 41
+-------------------------------------------------------------
+Jaguaruna tem 2 mamografos alocados e atende as seguintes cidades: 
+Braço do Norte(2621)
+Capivari de Baixo(2173)
+Jaguaruna(1825)
+Nova Veneza(1221)
+Pedras Grandes(371)
+Pescaria Brava(878)
+Sangão(751)
+Balneário Rincão(1110)
+Taxa de utilizacao: 81%
+Distancia total ate a sede: 280
+Distancia media: 40
+-------------------------------------------------------------
+Joinville tem 8 mamografos alocados e atende as seguintes cidades: 
+Araquari(2306)
+Balneário Barra do Sul(1254)
+Guaramirim(2884)
+Joinville(47479)
+Taxa de utilizacao: 100%
+Distancia total ate a sede: 105
+Distancia media: 35
+-------------------------------------------------------------
+Lages tem 3 mamografos alocados e atende as seguintes cidades: 
+Lages(13031)
+Painel(184)
+São José do Cerrito(687)
+Urupema(220)
+Taxa de utilizacao: 70%
+Distancia total ate a sede: 122
+Distancia media: 41
+-------------------------------------------------------------
+Meleiro tem 4 mamografos alocados e atende as seguintes cidades: 
+Criciúma(18371)
+Meleiro(617)
+Santa Rosa do Sul(725)
+Taxa de utilizacao: 73%
+Distancia total ate a sede: 89
+Distancia media: 44
+-------------------------------------------------------------
+Morro da Fumaça tem 3 mamografos alocados e atende as seguintes cidades: 
+Gravatal(1039)
+Lauro Müller(1192)
+Morro da Fumaça(1439)
+São Ludgero(989)
+Tubarão(9713)
+Taxa de utilizacao: 71%
+Distancia total ate a sede: 199
+Distancia media: 50
+-------------------------------------------------------------
+Nova Erechim tem 1 mamografos alocados e atende as seguintes cidades: 
+Cordilheira Alta(353)
+Formosa do Sul(210)
+Guatambú(362)
+Iraceminha(350)
+Jardinópolis(150)
+Nova Erechim(420)
+Quilombo(846)
+Saltinho(300)
+Serra Alta(291)
+União do Oeste(220)
+Taxa de utilizacao: 52%
+Distancia total ate a sede: 391
+Distancia media: 43
+-------------------------------------------------------------
+Nova Trento tem 2 mamografos alocados e atende as seguintes cidades: 
+Gaspar(5566)
+Nova Trento(1197)
+Taxa de utilizacao: 50%
+Distancia total ate a sede: 51
+Distancia media: 51
+-------------------------------------------------------------
+Palhoça tem 4 mamografos alocados e atende as seguintes cidades: 
+Antônio Carlos(678)
+Biguaçu(5490)
+Governador Celso Ramos(1337)
+Palhoça(13422)
+São Pedro de Alcântara(301)
+Taxa de utilizacao: 79%
+Distancia total ate a sede: 120
+Distancia media: 30
+-------------------------------------------------------------
+Palma Sola tem 1 mamografos alocados e atende as seguintes cidades: 
+Anchieta(464)
+Barra Bonita(149)
+Dionísio Cerqueira(1245)
+Guaraciaba(934)
+Guarujá do Sul(492)
+Palma Sola(536)
+Romelândia(461)
+Santa Terezinha do Progresso(202)
+São Bernardino(197)
+São Miguel da Boa Vista(162)
+Taxa de utilizacao: 72%
+Distancia total ate a sede: 433
+Distancia media: 48
+-------------------------------------------------------------
+Porto União tem 1 mamografos alocados e atende as seguintes cidades: 
+Irineópolis(783)
+Porto União(2838)
+Taxa de utilizacao: 54%
+Distancia total ate a sede: 39
+Distancia media: 39
+-------------------------------------------------------------
+Praia Grande tem 1 mamografos alocados e atende as seguintes cidades: 
+Balneário Gaivota(1125)
+Praia Grande(585)
+Sombrio(2393)
+Taxa de utilizacao: 61%
+Distancia total ate a sede: 94
+Distancia media: 47
+-------------------------------------------------------------
+Rio do Campo tem 1 mamografos alocados e atende as seguintes cidades: 
+Dona Emma(315)
+Mirim Doce(191)
+Pouso Redondo(1224)
+Rio do Campo(481)
+Salete(631)
+Santa Terezinha(614)
+Taió(1452)
+Vitor Meireles(345)
+Witmarsum(307)
+Taxa de utilizacao: 82%
+Distancia total ate a sede: 332
+Distancia media: 42
+-------------------------------------------------------------
+Rio Negrinho tem 1 mamografos alocados e atende as seguintes cidades: 
+Corupá(1183)
+Rio Negrinho(3302)
+Taxa de utilizacao: 66%
+Distancia total ate a sede: 46
+Distancia media: 46
+-------------------------------------------------------------
+São Carlos tem 4 mamografos alocados e atende as seguintes cidades: 
+Caibi(544)
+Caxambu do Sul(330)
+Chapecó(16793)
+Palmitos(1442)
+Pinhalzinho(1507)
+São Carlos(940)
+Taxa de utilizacao: 80%
+Distancia total ate a sede: 162
+Distancia media: 32
+-------------------------------------------------------------
+São José tem 4 mamografos alocados e atende as seguintes cidades: 
+Angelina(403)
+São José(21512)
+Taxa de utilizacao: 81%
+Distancia total ate a sede: 50
+Distancia media: 50
+-------------------------------------------------------------
+São Lourenço do Oeste tem 1 mamografos alocados e atende as seguintes cidades: 
+Campo Erê(637)
+Coronel Martins(218)
+Irati(173)
+Novo Horizonte(216)
+São Domingos(783)
+São Lourenço do Oeste(1939)
+Taxa de utilizacao: 59%
+Distancia total ate a sede: 190
+Distancia media: 38
+-------------------------------------------------------------
+Timbó tem 8 mamografos alocados e atende as seguintes cidades: 
+Blumenau(30030)
+Doutor Pedrinho(332)
+Jaraguá do Sul(13097)
+Massaranduba(1342)
+Pomerode(2783)
+Rodeio(1041)
+Timbó(3773)
+Taxa de utilizacao: 97%
+Distancia total ate a sede: 212
+Distancia media: 35
+
+
+A carreta da cidade Blumenau faz a seguinte rota: 
+
+Rio das Antas(484)
+Ponte Serrada(897)
+Ouro Verde(172)
+Peritiba(287)
+Treze Tílias(569)
+Campo Belo do Sul(543)
+Ponte Alta(339)
+José Boiteux(338)
+Bom Retiro(718)
+Capão Alto(205)
+Rio Rufino(200)
+Ascurra(700)
+Taxa de utilizacao da MMU: 81%
+Distancia da rota da MMU: 1726
+-------------------------------------------
+A carreta da cidade Chapecó faz a seguinte rota: 
+
+Bocaina do Sul(280)
+Urubici(901)
+Lontras(845)
+Vidal Ramos(448)
+Palmeira(199)
+Braço do Trombudo(273)
+Correia Pinto(979)
+Abdon Batista(215)
+Água Doce(526)
+Cerro Negro(232)
+Vargem Bonita(327)
+Anita Garibaldi(582)
+Piratuba(375)
+Nova Itaberaba(369)
+Bom Jesus do Oeste(196)
+Taxa de utilizacao da MMU: 100%
+Distancia da rota da MMU: 1935
+-------------------------------------------
+A carreta da cidade Florianópolis faz a seguinte rota: 
+
+Jaborá(351)
+Ouro(644)
+Arroio Trinta(348)
+Lebon Régis(836)
+Otacílio Costa(1383)
+Botuverá(418)
+Leoberto Leal(240)
+Petrolândia(530)
+Rio dos Cedros(907)
+Rancho Queimado(239)
+Anitápolis(273)
+Timbé do Sul(454)
+Taxa de utilizacao da MMU: 98%
+Distancia da rota da MMU: 1595
+-------------------------------------------
+A carreta da cidade Joinville faz a seguinte rota: 
+
+Trombudo Central(613)
+Presidente Getúlio(1398)
+Santa Cecília(1120)
+Ponte Alta do Norte(243)
+Matos Costa(171)
+Major Vieira(608)
+Três Barras(1341)
+São Cristóvão do Sul(332)
+Lacerdópolis(209)
+Paial(133)
+Jupiá(174)
+Taxa de utilizacao da MMU: 94%
+Distancia da rota da MMU: 1377
+-------------------------------------------
+A carreta da cidade Tubarão faz a seguinte rota: 
+
+Sul Brasil(216)
+Lindóia do Sul(410)
+Santiago do Sul(116)
+Iporã do Oeste(784)
+Planalto Alegre(282)
+Tigrinhos(160)
+Riqueza(356)
+Lajeado Grande(143)
+Modelo(356)
+Bandeirante(239)
+Paraíso(319)
+São José do Cedro(1199)
+Galvão(260)
+Taxa de utilizacao da MMU: 72%
+Distancia da rota da MMU: 1822
+-------------------------------------------
+
+
+Distancia total das rotas: 8455

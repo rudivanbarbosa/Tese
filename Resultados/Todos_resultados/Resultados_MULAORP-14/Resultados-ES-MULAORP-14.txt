@@ -1,0 +1,213 @@
+Version identifier: 20.1.0.0 | 2020-11-10 | 9bedb6d68
+CPXPARAM_Threads                                 1
+CPXPARAM_TimeLimit                               3600
+Tried aggregator 2 times.
+MIP Presolve eliminated 1038487 rows and 961151 columns.
+MIP Presolve modified 7358 coefficients.
+Aggregator did 1261 substitutions.
+Reduced MIP has 62522 rows, 41616 columns, and 233714 nonzeros.
+Reduced MIP has 14195 binaries, 781 generals, 0 SOSs, and 0 indicators.
+Presolve time = 1.70 sec. (947.27 ticks)
+Found incumbent of value 206102.000000 after 2.47 sec. (1335.25 ticks)
+Probing time = 0.19 sec. (62.91 ticks)
+Tried aggregator 1 time.
+Detecting symmetries...
+MIP Presolve eliminated 11 rows and 9 columns.
+MIP Presolve modified 119 coefficients.
+Reduced MIP has 62511 rows, 41607 columns, and 233692 nonzeros.
+Reduced MIP has 14186 binaries, 781 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.43 sec. (213.65 ticks)
+Probing time = 0.03 sec. (13.38 ticks)
+Clique table members: 10587.
+MIP emphasis: balance optimality and feasibility.
+MIP search method: dynamic search.
+Parallel mode: none, using 1 thread.
+Root relaxation solution time = 6.09 sec. (3984.73 ticks)
+
+        Nodes                                         Cuts/
+   Node  Left     Objective  IInf  Best Integer    Best Bound    ItCnt     Gap
+
+*     0+    0                       206102.0000  1907883.0000           825.70%
+      0     0   270226.4803   147   206102.0000   270226.4803    11261   31.11%
+      0     0   270224.2110   176   206102.0000      Cuts: 95    13444   31.11%
+      0     0   270222.4365   206   206102.0000      Cuts: 52    15724   31.11%
+*     0+    0                       270191.0000   270222.4365             0.01%
+*     0+    0                       270193.0000   270222.4365             0.01%
+      0     0        cutoff         270193.0000   270222.4365    15724    0.01%
+Detecting symmetries...
+      0     2   270222.4365   206   270193.0000   270222.4365    15724    0.01%
+Elapsed time = 30.49 sec. (20835.18 ticks, tree = 0.01 MB, solutions = 3)
+     10    12   270221.9235   175   270193.0000   270222.4365    17036    0.01%
+     11    13   270220.3970   155   270193.0000   270222.4365    17962    0.01%
+     12    14   270218.9240   148   270193.0000   270222.4365    18919    0.01%
+     13    15   270218.6947   145   270193.0000   270222.4365    19271    0.01%
+     14    16   270218.4931   152   270193.0000   270222.4365    21072    0.01%
+     15    17   270218.5119   122   270193.0000   270222.4365    23823    0.01%
+     16    18   270218.1989   135   270193.0000   270222.4365    25525    0.01%
+     17    19   270214.6307   122   270193.0000   270222.4365    27192    0.01%
+     18    20   270214.1268   138   270193.0000   270222.4365    29064    0.01%
+     21    23   270212.4998   103   270193.0000   270222.4365    30696    0.01%
+Elapsed time = 41.79 sec. (28954.31 ticks, tree = 0.87 MB, solutions = 3)
+     22    24   270211.2698    76   270193.0000   270222.4365    32538    0.01%
+     24    26   270210.0347    79   270193.0000   270222.4365    33748    0.01%
+     27    29   270210.6224    66   270193.0000   270222.4365    35023    0.01%
+     28    30   270206.3826    76   270193.0000   270222.4365    36477    0.01%
+     29    31   270209.3746    56   270193.0000   270222.4365    38311    0.01%
+     32    34   270204.7366    65   270193.0000   270222.4365    39677    0.01%
+     37    37        cutoff         270193.0000   270222.4365    46986    0.01%
+     41    39   270194.5182    16   270193.0000   270222.4365    53288    0.01%
+     45    39   270222.2917   191   270193.0000   270222.4365    55057    0.01%
+     49    41   270219.7809   167   270193.0000   270222.4365    63792    0.01%
+Elapsed time = 57.14 sec. (40126.38 ticks, tree = 1.27 MB, solutions = 3)
+     52    44   270216.3104    85   270193.0000   270222.4365    65744    0.01%
+     53    45   270214.3262    90   270193.0000   270222.4365    74156    0.01%
+     56    48   270215.8232    93   270193.0000   270222.4365    75820    0.01%
+     60    52   270210.6886    61   270193.0000   270222.4365    77500    0.01%
+     61    53   270207.3859    58   270193.0000   270222.4365    80057    0.01%
+     62    54   270207.0007    54   270193.0000   270222.4365    81161    0.01%
+     64    56   270205.3512    61   270193.0000   270222.4365    82488    0.01%
+     70    58   270194.9467    29   270193.0000   270222.4365    85889    0.01%
+     84    58   270222.4148   200   270193.0000   270222.4365    89688    0.01%
+     97    70   270219.7809   176   270193.0000   270222.4365    90756    0.01%
+Elapsed time = 74.49 sec. (51965.97 ticks, tree = 1.85 MB, solutions = 3)
+*   100+   68                       270197.0000   270222.4365             0.01%
+
+Implied bound cuts applied:  51
+Flow cuts applied:  23
+Mixed integer rounding cuts applied:  33
+Zero-half cuts applied:  2
+Lift and project cuts applied:  1
+Gomory fractional cuts applied:  2
+
+Root node processing (before b&c):
+  Real time             =   29.86 sec. (20471.94 ticks)
+Sequential b&c:
+  Real time             =   45.31 sec. (31972.86 ticks)
+                          ------------
+Total (root+branch&cut) =   75.17 sec. (52444.79 ticks)
+Demanda total do estado:  313013
+Demanda atendida = 270197.000000
+
+-------------------------------------------------------------
+Aracruz tem 8.000000 mamografos alocados e atende as seguintes cidades: 
+Aracruz (7155.000000/7155.000000)
+Linhares (11612.000000/11612.000000)
+Serra (35297.000000/37037.000000)
+Taxa de utilizacao: 100.000000%
+Distancia total ate a sede: 116.215195
+Distancia media: 58.107597
+-------------------------------------------------------------
+Cachoeiro de Itapemirim tem 3.000000 mamografos alocados e atende as seguintes cidades: 
+Cachoeiro de Itapemirim (16810.000000/16810.000000)
+Iconha (1183.000000/1183.000000)
+Jerônimo Monteiro (697.000000/1059.000000)
+Muqui (1263.000000/1263.000000)
+Rio Novo do Sul (321.000000/925.000000)
+Taxa de utilizacao: 100.000000%
+Distancia total ate a sede: 146.098007
+Distancia media: 36.524502
+-------------------------------------------------------------
+Colatina tem 2.000000 mamografos alocados e atende as seguintes cidades: 
+Baixo Guandu (1739.000000/2540.000000)
+Colatina (10763.000000/10763.000000)
+São Roque do Canaã (1014.000000/1014.000000)
+Taxa de utilizacao: 100.000000%
+Distancia total ate a sede: 77.869499
+Distancia media: 38.934750
+-------------------------------------------------------------
+Guaçuí tem 1.000000 mamografos alocados e atende as seguintes cidades: 
+Alegre (2516.000000/2516.000000)
+Dores do Rio Preto (487.000000/487.000000)
+Guaçuí (2493.000000/2493.000000)
+Jerônimo Monteiro (362.000000/1059.000000)
+São José do Calçado (900.000000/900.000000)
+Taxa de utilizacao: 100.000000%
+Distancia total ate a sede: 141.220901
+Distancia media: 35.305225
+-------------------------------------------------------------
+Muniz Freire tem 1.000000 mamografos alocados e atende as seguintes cidades: 
+Brejetuba (752.000000/752.000000)
+Conceição do Castelo(959.000000/959.000000)
+Divino de São Lourenço (322.000000/322.000000)
+Ibatiba (1866.000000/1866.000000)
+Ibitirama (608.000000/608.000000)
+Irupi (933.000000/933.000000)
+Iúna (23.000000/2111.000000)
+Muniz Freire (1295.000000/1295.000000)
+Taxa de utilizacao: 100.000000%
+Distancia total ate a sede: 302.288300
+Distancia media: 43.184044
+-------------------------------------------------------------
+São Mateus
+ tem 2.000000 mamografos alocados e atende as seguintes cidades: 
+Conceição da Barra (2087.000000/2091.000000)
+Pedro Canário (1670.000000/1670.000000)
+São Mateus (9759.000000/9759.000000)
+Taxa de utilizacao: 100.000000%
+Distancia total ate a sede: 82.091904
+Distancia media: 41.045952
+-------------------------------------------------------------
+Vitória tem 17.000000 mamografos alocados e atende as seguintes cidades: 
+Cariacica (28642.000000/28642.000000)
+Fundão (180.000000/1650.000000)
+Guarapari (10447.000000/10447.000000)
+Serra (1740.000000/37037.000000)
+Vila Velha (41881.000000/41881.000000)
+Vitória (31996.000000/31996.000000)
+Taxa de utilizacao: 100.000000%
+Distancia total ate a sede: 170.433502
+Distancia media: 34.086700
+
+
+
+Distancia da rota realizada pela MMU do deposito Cachoeiro de Itapemirim: 129.089401
+Distancia da rota realizada pela MMU do deposito Colatina: 159.634094
+Distancia da rota realizada pela MMU do deposito Guarapari: 67.806503
+Distancia da rota realizada pela MMU do deposito Linhares: 141.866699
+Distancia da rota realizada pela MMU do deposito São Mateus: 173.933594
+Distancia da rota realizada pela MMU do deposito Vitória: 51.148598
+Distancia total: 723.478943
+
+
+A carreta da cidade Cachoeiro de Itapemirim faz a seguinte rota: 
+
+Castelo (3121.000000/3140.000000)
+Vargem Alta (1566.000000/1566.000000)
+Piúma (1822.000000/1822.000000)
+Anchieta (224.000000/2234.000000)
+taxa de utilizacao da MMU: 99.630066%
+-------------------------------------------
+A carreta da cidade Colatina faz a seguinte rota: 
+
+Santa Maria de Jetibá (2106.000000/2814.000000)
+Santa Teresa (1996.000000/1996.000000)
+Domingos Martins (2633.000000/2633.000000)
+taxa de utilizacao da MMU: 99.659660%
+-------------------------------------------
+A carreta da cidade Guarapari faz a seguinte rota: 
+
+Anchieta (2010.000000/2234.000000)
+Itapemirim (2594.000000/2594.000000)
+Marataízes (2137.000000/3171.000000)
+taxa de utilizacao da MMU: 99.748444%
+-------------------------------------------
+A carreta da cidade Linhares faz a seguinte rota: 
+
+Sooretama (1679.000000/1679.000000)
+São Gabriel da Palha (2884.000000/2885.000000)
+Nova Venécia (2173.000000/3936.000000)
+taxa de utilizacao da MMU: 99.674454%
+-------------------------------------------
+A carreta da cidade São Mateus faz a seguinte rota: 
+
+Jaguaré (1999.000000/1999.000000)
+Nova Venécia (1763.000000/3936.000000)
+Barra de São Francisco (2972.000000/3422.000000)
+taxa de utilizacao da MMU: 99.644867%
+-------------------------------------------
+A carreta da cidade Vitória faz a seguinte rota: 
+
+Viana (5462.000000/5485.000000)
+Marechal Floriano (1284.000000/1284.000000)
+taxa de utilizacao da MMU: 99.822433%
+-------------------------------------------
